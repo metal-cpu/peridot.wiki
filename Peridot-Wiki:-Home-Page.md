@@ -1,3 +1,3 @@
-Welcome to the peridot wiki!
+Welcome to the **Peridot Wiki** home page!
 
-The wiki page(s) are currently WIP.  Check back soon for any updates!
+* The wiki is currently WIP.  Check back soon for any updates!
