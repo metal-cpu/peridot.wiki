@@ -2,7 +2,7 @@ Welcome to the **Peridot Wiki** home page!
 
 * The wiki is currently WIP.  Check back soon for any updates!
 
-All 21 Jokers are available from the start.  In other words, they are already unlocked.
+All 21 Jokers are available from the start.  In other words, they are already unlocked!  Yay!!
 
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |----|----------------|--------|------|--------|------|-----|
