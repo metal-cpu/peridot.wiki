@@ -6,4 +6,4 @@ All 21 Jokers are available from the start.  In other words, they are already un
 
 | Nr | Joker | Effect | Cost | Rarity | Type | Act |
 |----|-------|--------|------|--------|------|-----|
-|1.  |Pi.    | asdf.  | $4.  | Common | +c +m| sdf |
+|1   |Pi     | asdf   | $4   | Common | +c +m| sdf |
