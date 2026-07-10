@@ -4,6 +4,26 @@ Welcome to the **Peridot Wiki** home page!
 
 All 21 Jokers are available from the start.  In other words, they are already unlocked.
 
-| Nr | Joker | Effect | Cost | Rarity | Type | Act |
-|----|-------|--------|------|--------|------|-----|
-|1   |Pi     | asdf   | $4   | Common | +c +m| sdf |
+| Nr | Joker          | Effect | Cost | Rarity | Type | Act |
+|----|----------------|--------|------|--------|------|-----|
+|PC1 |Pi              | asdf   | $4   | Common | +c +m| sdf |
+|PC2 |Monument        | asdf   | $4   | Common | +c +m| sdf |
+|PC3 |Coin Ship       | asdf   | $4   | Common | +c +m| sdf |
+|PC4 |Tangent Line    | asdf   | $4   | Common | +c +m| sdf |
+|PC5 |Virtual Joker   | asdf   | $4   | Common | +c +m| sdf |
+|PC6 |Sawtooth Wave   | asdf   | $4   | Common | +c +m| sdf |
+|PC7 |Ferris Wheel    | asdf   | $4   | Common | +c +m| sdf |
+|PU1 |Lightning       | asdf   | $4   | Common | +c +m| sdf |
+|PU2 |Slot Machine    | asdf   | $4   | Common | +c +m| sdf |
+|PU3 |Redline         | asdf   | $4   | Common | +c +m| sdf |
+|PU4 |Peridot         | asdf   | $4   | Common | +c +m| sdf |
+|PU5 |Standing Ovation| asdf   | $4   | Common | +c +m| sdf |
+|PU6 |Dart Board      | asdf   | $4   | Common | +c +m| sdf |
+|PU7 |Rising Tide     | asdf   | $4   | Common | +c +m| sdf |
+|PR1 |Afterimage      | asdf   | $4   | Common | +c +m| sdf |
+|PR2 |Prism           | asdf   | $4   | Common | +c +m| sdf |
+|PR3 |The Call        | asdf   | $4   | Common | +c +m| sdf |
+|PR4 |Flashlight      | asdf   | $4   | Common | +c +m| sdf |
+|PR5 |Golden Eagle    | asdf   | $4   | Common | +c +m| sdf |
+|PR6 |Sea Lion        | asdf   | $4   | Common | +c +m| sdf |
+|PR7 |Chameleon       | asdf   | $4   | Common | +c +m| sdf |
