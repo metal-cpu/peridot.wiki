@@ -20,10 +20,10 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PU5 |Standing Ovation| Retrigger all played cards of [suit]<br>Suit changes every round | $6 | Uncommon | ... | On Scored |
 |PU6 |Dart Board      | Earn $4 when a playing card<br>is destroyed | $5 | Uncommon | +$ | Indep. |
 |PU7 |Rising Tide     | Adds the number of times<br>the most played poker hand<br>has been played this run to Mult |$7|Uncommon|+m| Indep. |
-|PR1 |Afterimage      | asdf   | $4   | Rare | +c +m| sdf |
-|PR2 |Prism           | asdf   | $4   | Rare | +c +m| sdf |
-|PR3 |The Call        | asdf   | $4   | Rare | Xm | On Held |
-|PR4 |Flashlight      | asdf   | $4   | Rare | Xm | sdf |
-|PR5 |Golden Eagle    | asdf   | $4   | Rare | Xm | sdf |
+|PR1 |Afterimage      | Creates a Negative Fool card<br>when Blind is selected,<br>-1 hand each round | $10 | Rare | !! | On Blind Select |
+|PR2 |Prism           | Create a random Spectral card<br>after beating a Boss Blind<br>(Must have room) | $10 | Rare | !! | Indep. |
+|PR3 |The Call        | Each Wild card held in hand<br>gives X2 Mult | $8 | Rare | Xm | On Held |
+|PR4 |Flashlight      | Each played [rank] of [suit] gains X0.1 Mult<br>and scores accumulated Xmult<br>Card changes every round<br>(Currently X1 Mult) | $10 | Rare | Xm | On Scored |
+|PR5 |Golden Eagle    | This Joker gains X0.1 Mult per played Gold card<br>(Currently X1 Mult) | $8 | Rare | Xm | On Scored |
 |PR6 |Sea Lion        | asdf   | $4   | Rare | Xm | sdf |
 |PR7 |Chameleon       | asdf   | $4   | Rare | Xm | sdf |
