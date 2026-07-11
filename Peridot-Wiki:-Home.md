@@ -13,10 +13,10 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PC5 |Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
 |PC6 |Sawtooth Wave   | +4 Mult per scored [rank]<br>Rank increments every hand<br>Resets after highest rank | $4 | Common |+m| On Scored |
 |PC7 |Ferris Wheel    | Gains +1 Mult per hand played<br>with a scoring [face card]<br>Face card changes every round<br>(Currently +0 Mult)   | $6 | Common | +m| On Played |
-|PU1 |Lightning       | First played [rank] gives X2 Mult when scored<br>Rank changes every round | $6 | Uncommon | Xm | On Scored |
-|PU2 |Slot Machine    | asdf   | $4   | Uncommon | +c +m| sdf |
-|PU3 |Redline         | asdf   | $4   | Uncommon | +c +m| sdf |
-|PU4 |Peridot         | asdf   | $4   | Uncommon | Xm | sdf |
+|PU1 |Lightning       | First played [rank] gives<br>X2 Mult when scored<br>Rank changes every round | $6 | Uncommon | Xm | On Scored |
+|PU2 |Slot Machine    | 1 in 2 chance for each played 7<br>to create a random consumable<br>when scored<br>(Must have room) | $7 | Uncommon | !!| On Scored |
+|PU3 |Redline         | Each played 8 or 9 gives<br>+9 Chips and +9 Mult when scored | $6 | Uncommon | +c +m | On Scored |
+|PU4 |Peridot         | Each played 6 or 7 gives<br>X1.5 Mult when scored | $6 | Uncommon | Xm | On Scored |
 |PU5 |Standing Ovation| asdf   | $4   | Uncommon | +c +m| sdf |
 |PU6 |Dart Board      | asdf   | $4   | Uncommon | +c +m| sdf |
 |PU7 |Rising Tide     | asdf   | $4   | Uncommon | +c +m| sdf |
