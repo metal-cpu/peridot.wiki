@@ -7,8 +7,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
 |PC1 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" /><br>Pi              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
-|PC2 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" />
-<br>Monument        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
+|PC2 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" /><br>Monument        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
 |PC3 |Coin Ship       | Earn $1 every played hand | $5 | Common | +$ | N/A |
 |PC4 |Tangent Line    | Gains +5 Chips if next played poker hand<br>is not the previous hand<br>(Currently +0 Chips)|$5| Common |+c|On Played|
 |PC5 |Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
