@@ -13,17 +13,17 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PC5 |Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
 |PC6 |Sawtooth Wave   | +4 Mult per scored [rank]<br>Rank increments every hand<br>Resets after highest rank | $4 | Common |+m| On Scored |
 |PC7 |Ferris Wheel    | Gains +1 Mult per hand played<br>with a scoring [face card]<br>Face card changes every round<br>(Currently +0 Mult)   | $6 | Common | +m| On Played |
-|PU1 |Lightning       | asdf   | $4   | Common | +c +m| sdf |
-|PU2 |Slot Machine    | asdf   | $4   | Common | +c +m| sdf |
-|PU3 |Redline         | asdf   | $4   | Common | +c +m| sdf |
-|PU4 |Peridot         | asdf   | $4   | Common | +c +m| sdf |
-|PU5 |Standing Ovation| asdf   | $4   | Common | +c +m| sdf |
-|PU6 |Dart Board      | asdf   | $4   | Common | +c +m| sdf |
-|PU7 |Rising Tide     | asdf   | $4   | Common | +c +m| sdf |
-|PR1 |Afterimage      | asdf   | $4   | Common | +c +m| sdf |
-|PR2 |Prism           | asdf   | $4   | Common | +c +m| sdf |
-|PR3 |The Call        | asdf   | $4   | Common | +c +m| sdf |
-|PR4 |Flashlight      | asdf   | $4   | Common | +c +m| sdf |
-|PR5 |Golden Eagle    | asdf   | $4   | Common | +c +m| sdf |
-|PR6 |Sea Lion        | asdf   | $4   | Common | +c +m| sdf |
-|PR7 |Chameleon       | asdf   | $4   | Common | +c +m| sdf |
+|PU1 |Lightning       | First played [rank] gives X2 Mult when scored<br>Rank changes every round | $6 | Uncommon | Xm | On Scored |
+|PU2 |Slot Machine    | asdf   | $4   | Uncommon | +c +m| sdf |
+|PU3 |Redline         | asdf   | $4   | Uncommon | +c +m| sdf |
+|PU4 |Peridot         | asdf   | $4   | Uncommon | Xm | sdf |
+|PU5 |Standing Ovation| asdf   | $4   | Uncommon | +c +m| sdf |
+|PU6 |Dart Board      | asdf   | $4   | Uncommon | +c +m| sdf |
+|PU7 |Rising Tide     | asdf   | $4   | Uncommon | +c +m| sdf |
+|PR1 |Afterimage      | asdf   | $4   | Rare | +c +m| sdf |
+|PR2 |Prism           | asdf   | $4   | Rare | +c +m| sdf |
+|PR3 |The Call        | asdf   | $4   | Rare | Xm | On Held |
+|PR4 |Flashlight      | asdf   | $4   | Rare | Xm | sdf |
+|PR5 |Golden Eagle    | asdf   | $4   | Rare | Xm | sdf |
+|PR6 |Sea Lion        | asdf   | $4   | Rare | Xm | sdf |
+|PR7 |Chameleon       | asdf   | $4   | Rare | Xm | sdf |
