@@ -1,4 +1,4 @@
-Welcome to the **Peridot Jokers Wiki** home page!
+<img width="68" height="68" alt="image" src="https://github.com/user-attachments/assets/a05fefce-55d6-48ef-9dad-71c3dbce4075" />Welcome to the **Peridot Jokers Wiki** home page!
 
 All 21 Jokers are available from the start.  In other words, they are already unlocked!  Yay!!
 
