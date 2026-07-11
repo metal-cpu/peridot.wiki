@@ -6,8 +6,8 @@ All 21 Jokers are available from the start.  In other words, they are already un
 
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
-|P01 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" /><br>Pi              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
-|P02 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" /><br>Monument        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
+|P01 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" /><br>**Pi**              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
+|P02 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" /><br>**Monument**        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
 |P03 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" /><br>Coin Ship       | Earn $1 every played hand | $4 | Common | +$ | On Played |
 |P04 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" /><br>Tangent Line    | Gains +5 Chips if <br>next played poker hand<br>is not the previous hand<br>(Currently +0 Chips)|$5| Common |+c|On Played|
 |P05 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/c63cf7c2-7674-47d1-a9e7-242709c7635b" /><br>Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
