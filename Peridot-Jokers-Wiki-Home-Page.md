@@ -2,6 +2,8 @@ Welcome to the **Peridot Jokers Wiki** home page!
 
 All 21 Jokers are available from the start.  In other words, they are already unlocked!  Yay!!
 
+---
+
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
 |P01 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" /><br>Pi              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
