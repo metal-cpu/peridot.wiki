@@ -8,9 +8,9 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PC2 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" /><br>Monument        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
 |PC3 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" /><br>Coin Ship       | Earn $1 every played hand | $5 | Common | +$ | N/A |
 |PC4 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" /><br>Tangent Line    | Gains +5 Chips if <br>next played poker hand<br>is not the previous hand<br>(Currently +0 Chips)|$5| Common |+c|On Played|
-|PC5 |Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
-|PC6 |Sawtooth Wave   | +4 Mult per scored [rank]<br>Rank increments every hand<br>Resets after highest rank | $4 | Common |+m| On Scored |
-|PC7 |Ferris Wheel    | Gains +1 Mult per hand played<br>with a scoring [face card]<br>Face card changes every round<br>(Currently +0 Mult)   | $6 | Common | +m| On Played |
+|PC5 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/c63cf7c2-7674-47d1-a9e7-242709c7635b" /><br>Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
+|PC6 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" /><br>Sawtooth Wave   | +4 Mult per scored [rank]<br>Rank increments every hand<br>Resets after highest rank | $4 | Common |+m| On Scored |
+|PC7 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" /><br>Ferris Wheel    | Gains +1 Mult per hand played<br>with a scoring [face card]<br>Face card changes every round<br>(Currently +0 Mult)   | $6 | Common | +m| On Played |
 |PU1 |Lightning       | First played [rank] gives<br>X2 Mult when scored<br>Rank changes every round | $6 | Uncommon | Xm | On Scored |
 |PU2 |Slot Machine    | 1 in 2 chance for each played 7<br>to create a random consumable<br>when scored<br>(Must have room) | $7 | Uncommon | !!| On Scored |
 |PU3 |Redline         | Each played 8 or 9 gives<br>+9 Chips and +9 Mult when scored | $6 | Uncommon | +c +m | On Scored |
