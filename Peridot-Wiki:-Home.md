@@ -6,7 +6,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |----|----------------|--------|------|--------|------|-----|
-|PC1 |Pi              | asdf   | $4   | Common | +c +m| sdf |
+|PC1 |Pi              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
 |PC2 |Monument        | asdf   | $4   | Common | +c +m| sdf |
 |PC3 |Coin Ship       | asdf   | $4   | Common | +c +m| sdf |
 |PC4 |Tangent Line    | asdf   | $4   | Common | +c +m| sdf |
