@@ -1,6 +1,4 @@
-Welcome to the **Peridot Wiki** home page!
-
-* The wiki is currently WIP.  Check back soon for any updates!
+Welcome to the **Peridot Jokers Wiki** home page!
 
 All 21 Jokers are available from the start.  In other words, they are already unlocked!  Yay!!
 
