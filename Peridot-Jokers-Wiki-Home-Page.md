@@ -17,9 +17,9 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PU2 |Slot Machine    | 1 in 2 chance for each played 7<br>to create a random consumable<br>when scored<br>(Must have room) | $7 | Uncommon | !!| On Scored |
 |PU3 |Redline         | Each played 8 or 9 gives<br>+9 Chips and +9 Mult when scored | $6 | Uncommon | +c +m | On Scored |
 |PU4 |Peridot         | Each played 6 or 7 gives<br>X1.5 Mult when scored | $6 | Uncommon | Xm | On Scored |
-|PU5 |Standing Ovation| asdf   | $4   | Uncommon | +c +m| sdf |
-|PU6 |Dart Board      | asdf   | $4   | Uncommon | +c +m| sdf |
-|PU7 |Rising Tide     | asdf   | $4   | Uncommon | +c +m| sdf |
+|PU5 |Standing Ovation| Retrigger all played cards of [suit]<br>Suit changes every round | $6 | Uncommon | ... | On Scored |
+|PU6 |Dart Board      | Earn $4 when a playing card<br>is destroyed | $5 | Uncommon | +$ | Indep. |
+|PU7 |Rising Tide     | Adds the number of times<br>the most played poker hand<br>has been played this run to Mult |$7|Uncommon|+m| Indep. |
 |PR1 |Afterimage      | asdf   | $4   | Rare | +c +m| sdf |
 |PR2 |Prism           | asdf   | $4   | Rare | +c +m| sdf |
 |PR3 |The Call        | asdf   | $4   | Rare | Xm | On Held |
