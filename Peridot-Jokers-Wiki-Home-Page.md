@@ -23,7 +23,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PR1 |Afterimage      | Creates a Negative Fool card<br>when Blind is selected,<br>-1 hand each round | $10 | Rare | !! | On Blind Select |
 |PR2 |Prism           | Create a random Spectral card<br>after beating a Boss Blind<br>(Must have room) | $10 | Rare | !! | Indep. |
 |PR3 |The Call        | Each Wild card held in hand<br>gives X2 Mult | $8 | Rare | Xm | On Held |
-|PR4 |Flashlight      | Each played [rank] of [suit] gains X0.1 Mult<br>and scores accumulated Xmult<br>Card changes every round<br>(Currently X1 Mult) | $10 | Rare | Xm | On Scored |
-|PR5 |Golden Eagle    | This Joker gains X0.1 Mult per played Gold card<br>(Currently X1 Mult) | $8 | Rare | Xm | On Scored |
-|PR6 |Sea Lion        | asdf   | $4   | Rare | Xm | sdf |
-|PR7 |Chameleon       | asdf   | $4   | Rare | Xm | sdf |
+|PR4 |Flashlight      | Each played [rank] of [suit]<br>gains X0.1 Mult<br>and scores accumulated Xmult<br>Card changes every round<br>(Currently X1 Mult) | $10 | Rare | Xm | On Scored |
+|PR5 |Golden Eagle    | This Joker gains X0.1 Mult<br>per played Gold card<br>(Currently X1 Mult) | $8 | Rare | Xm | On Scored |
+|PR6 |Sea Lion        | First played card with any seal<br>gives X2.5 Mult when scored | $8 | Rare | Xm | On Scored |
+|PR7 |Chameleon       | Adds X0.1 Mult for every<br>scorable card in your full deck<br>with the suit of [suit]<br>Suit changes every hand<br>(Currently X1 Mult)   | $8  | Rare | Xm | Indep. |
