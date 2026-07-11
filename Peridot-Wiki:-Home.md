@@ -8,7 +8,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
 |PC1 |Pi              | Each played Ace, 3, or 4 gives<br>+3 Mult and +14 Chips when scored | $4   | Common | +c +m| On Scored |
 |PC2 |Monument        | Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips) | $4 |Common|+c| Indep. |
-|PC3 |Coin Ship       | asdf   | $4   | Common | +c +m| sdf |
+|PC3 |Coin Ship       | Earn $1 every played hand | $5 | Common | +$ | N/A |
 |PC4 |Tangent Line    | asdf   | $4   | Common | +c +m| sdf |
 |PC5 |Virtual Joker   | asdf   | $4   | Common | +c +m| sdf |
 |PC6 |Sawtooth Wave   | asdf   | $4   | Common | +c +m| sdf |
