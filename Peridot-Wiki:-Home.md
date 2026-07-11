@@ -11,8 +11,8 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |PC3 |Coin Ship       | Earn $1 every played hand | $5 | Common | +$ | N/A |
 |PC4 |Tangent Line    | Gains +5 Chips if next played poker hand<br>is not the previous hand<br>(Currently +0 Chips)|$5| Common |+c|On Played|
 |PC5 |Virtual Joker   | Each 5 held in hand gives<br>+25 Chips and +5 Mult | $5 | Common | +c +m | On Held |
-|PC6 |Sawtooth Wave   | asdf   | $4   | Common | +c +m| sdf |
-|PC7 |Ferris Wheel    | asdf   | $4   | Common | +c +m| sdf |
+|PC6 |Sawtooth Wave   | +4 Mult per scored [rank]<br>Rank increments every hand<br>Resets after highest rank | $4 | Common |+m| On Scored |
+|PC7 |Ferris Wheel    | Gains +1 Mult per hand played<br>with a scoring [face card]<br>Face card changes every round<br>(Currently +0 Mult)   | $6 | Common | +m| On Played |
 |PU1 |Lightning       | asdf   | $4   | Common | +c +m| sdf |
 |PU2 |Slot Machine    | asdf   | $4   | Common | +c +m| sdf |
 |PU3 |Redline         | asdf   | $4   | Common | +c +m| sdf |
