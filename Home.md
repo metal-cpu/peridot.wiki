@@ -1,9 +1,20 @@
 <img width="68" height="68" alt="image" src="https://github.com/user-attachments/assets/b9e33898-499d-449f-8781-82ba5af98654" /> Welcome to the **Peridot Jokers Wiki** home page!
 
----
+| Author: iceturbo | Version: 20260713.01 |
+|:----------------:|:--------------------:|
 
-| **Legend** |
-|:-----------|
+## What is the Peridot Jokers mod all about?
+
+This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21 Jokers follow the functional complexity of the vanilla 150 Jokers with minimal divergence.
+
+The wiki will include discussions of each Joker, including how Peridot Jokers compare and contrast with the vanilla Jokers.
+
+The general intent of the Peridot Jokers mod:
+1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) better scoring potential.
+2. Deliver more options while playing on `Abandoned Deck`.
+3. Make `Wild` cards more useful.
+
+---
 
 |  `+c` Chips Jokers | `+m` Additive Mult Jokers | `Xm` Multiplicative Mult Jokers | `+c +m` Chips & Additive Mult Jokers |
 |:--|:--|:--|:--|
