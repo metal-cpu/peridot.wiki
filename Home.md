@@ -16,6 +16,8 @@ The general intent of the **Peridot Jokers** mod:
 4. Have more `Econ` versatility.
 5. Further encourage the practice of `deck fixing`.
 
+## The Peridot Jokers
+
 Below is a table consisting of all 21 Jokers, including top-level information of each of the Jokers such as rarity, price, and effect description.  
 
 Click the link to the left of the Joker picture for more detailed info on each Joker.
