@@ -3,7 +3,7 @@
 | Author: iceturbo | Version: 20260713.01 |
 |:----------------:|:--------------------:|
 
-## What is the Peridot Jokers mod all about?
+## What is the Peridot Jokers mod about?
 
 This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21 Jokers follow the functional complexity of the vanilla 150 Jokers with minimal divergence.
 
