@@ -31,8 +31,13 @@ All 21 Jokers are available from the start.  In other words, they are already un
 <table>
   <thead>
     <tr>
-      <th>Header 1</th>
-      <th>Header 2</th>
+      <th>Nr</th>
+      <th>Joker</th>
+      <th>Effect</th>
+      <th>Cost</th>
+      <th>Rarity</th>
+      <th>Type</th>
+      <th>Act</th>
     </tr>
   </thead>
   <tbody>
