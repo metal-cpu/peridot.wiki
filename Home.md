@@ -27,3 +27,22 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |P19 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" /><br>**Golden Eagle**    | This Joker gains X0.1 Mult<br>per played Gold card<br>`(Currently X1 Mult)` | `$8` | `Rare` | `Xm` | On Scored |
 |P20 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" /><br>**Sea Lion**        | First played card with any seal<br>gives X2 Mult when scored | `$8` | `Rare` | `Xm` | On Scored |
 |P21 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/265eac64-7d67-4831-b9be-b6bfc4e418e2" /><br>**Chameleon**       | Adds X0.1 Mult for every<br>scorable card in your full deck<br>with the suit of `[suit]`<br>`Suit changes every hand`<br>`(Currently X1 Mult)`   | `$8`  | `Rare` | `Xm` | Indep. |
+
+<table>
+  <thead>
+    <tr>
+      <th>Header 1</th>
+      <th>Header 2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Row 1, Cell 1</td>
+      <td>Row 1, Cell 2</td>
+    </tr>
+    <tr>
+      <td>Row 2, Cell 1</td>
+      <td>Row 2, Cell 2</td>
+    </tr>
+  </tbody>
+</table>
