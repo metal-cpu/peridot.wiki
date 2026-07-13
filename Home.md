@@ -39,10 +39,20 @@ All 21 Jokers are available from the start.  In other words, they are already un
     <tr>
       <td>Row 1, Cell 1</td>
       <td>Row 1, Cell 2</td>
+      <td>Row 1, Cell 3</td>
+      <td>Row 1, Cell 4</td>
+      <td>Row 1, Cell 5</td>
+      <td>Row 1, Cell 6</td>
+      <td>Row 1, Cell 7</td>
     </tr>
     <tr>
       <td>Row 2, Cell 1</td>
       <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
     </tr>
   </tbody>
 </table>
