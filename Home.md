@@ -5,9 +5,7 @@
 
 ## What is the Peridot Jokers mod about?
 
-This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21 Jokers follow the functional complexity of the vanilla 150 Jokers with minimal divergence.
-
-The wiki will include discussions of each Joker, including how Peridot Jokers compare and contrast with the vanilla Jokers from the base game.  
+This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21 Jokers follow the functional complexity of the vanilla 150 Jokers with minimal divergence.  And this wiki will include discussions of each Joker, including how Peridot Jokers compare and contrast with the vanilla Jokers from the base game.  
 
 Please read the [Balatro Wiki](https://balatrowiki.org/w/Jokers#List_of_Jokers) for more details on the basics and for some terminology explanation.
 
@@ -18,9 +16,9 @@ The general intent of the **Peridot Jokers** mod:
 4. Have more `Econ` versatility.
 5. Further encourage the practice of `deck fixing`.
 
-Below is a table consisting of all 21 Jokers, including top-level information of each of the Jokers such as rarity, price, and effect description.  Click the link to the left of the Joker picture for more detailed info on each Joker.
+Below is a table consisting of all 21 Jokers, including top-level information of each of the Jokers such as rarity, price, and effect description.  
 
----
+Click the link to the left of the Joker picture for more detailed info on each Joker.
 
 |  `+c` Chips Jokers | `+m` Additive Mult Jokers | `Xm` Multiplicative Mult Jokers | `+c +m` Chips & Additive Mult Jokers |
 |:--|:--|:--|:--|
