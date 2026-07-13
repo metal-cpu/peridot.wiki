@@ -26,7 +26,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 |P18 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/79ebdaba-4f98-4307-a8c8-3db5493fea5a" /><br>**Flashlight**      | Each played `[rank]` of `[suit]`<br>gains X0.1 Mult<br>and scores accumulated Xmult<br>`Card changes every round`<br>`(Currently X1 Mult)` | `$10` | `Rare` | `Xm` | On Scored |
 |P19 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" /><br>**Golden Eagle**    | This Joker gains X0.1 Mult<br>per played Gold card<br>`(Currently X1 Mult)` | `$8` | `Rare` | `Xm` | On Scored |
 |P20 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" /><br>**Sea Lion**        | First played card with any seal<br>gives X2 Mult when scored | `$8` | `Rare` | `Xm` | On Scored |
-|P21 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/265eac64-7d67-4831-b9be-b6bfc4e418e2" /><br>**Chameleon**       | Adds X0.1 Mult for every<br>scorable card in your full deck<br>with the suit of `[suit]`<br>`Suit changes every hand`<br> ---  `(Currently X1 Mult)`   | `$8`  | `Rare` | `Xm` | Indep. |
+|P21 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/265eac64-7d67-4831-b9be-b6bfc4e418e2" /><br>**Chameleon**       | Adds X0.1 Mult for every<br>scorable card in your full deck<br>with the suit of `[suit]`<br>`Suit changes every hand`<br><br>`(Currently X1 Mult)`   | `$8`  | `Rare` | `Xm` | Indep. |
 
 <table>
   <thead>
