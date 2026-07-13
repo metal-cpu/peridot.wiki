@@ -10,7 +10,7 @@ This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21
 The wiki will include discussions of each Joker, including how Peridot Jokers compare and contrast with the vanilla Jokers.
 
 The general intent of the Peridot Jokers mod:
-1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) better scoring potential.
+1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential.
 2. Deliver more options while playing on `Abandoned Deck`.
 3. Make `Wild` cards more useful.
 
