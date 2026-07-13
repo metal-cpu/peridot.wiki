@@ -43,7 +43,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
   <tbody>
     <tr>
       <td>P01</td>
-      <td>Row 1, Cell 2</td>
+      <td>Pi</td>
       <td>Row 1, Cell 3</td>
       <td>Row 1, Cell 4</td>
       <td>Row 1, Cell 5</td>
@@ -52,7 +52,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P02</td>
-      <td>Row 2, Cell 2</td>
+      <td>Monument</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -61,7 +61,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P03</td>
-      <td>Row 2, Cell 2</td>
+      <td>Coin Ship</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -70,7 +70,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P04</td>
-      <td>Row 2, Cell 2</td>
+      <td>Tangent Line</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -79,7 +79,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P05</td>
-      <td>Row 2, Cell 2</td>
+      <td>Virtual Joker</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -88,7 +88,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P06</td>
-      <td>Row 2, Cell 2</td>
+      <td>Sawtooth Wave</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -97,7 +97,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P07</td>
-      <td>Row 2, Cell 2</td>
+      <td>Ferris Wheel</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -106,7 +106,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P08</td>
-      <td>Row 2, Cell 2</td>
+      <td>Lightning</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -115,7 +115,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P09</td>
-      <td>Row 2, Cell 2</td>
+      <td>Slot Machine</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -124,7 +124,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P10</td>
-      <td>Row 2, Cell 2</td>
+      <td>Redline</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -133,7 +133,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P11</td>
-      <td>Row 2, Cell 2</td>
+      <td>Peridot</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -142,7 +142,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P12</td>
-      <td>Row 2, Cell 2</td>
+      <td>Standing Ovation</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -151,7 +151,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P13</td>
-      <td>Row 2, Cell 2</td>
+      <td>Dart Board</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -160,7 +160,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P14</td>
-      <td>Row 2, Cell 2</td>
+      <td>Rising Tide</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -169,7 +169,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P15</td>
-      <td>Row 2, Cell 2</td>
+      <td>Afterimage</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -178,7 +178,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P16</td>
-      <td>Row 2, Cell 2</td>
+      <td>Prism</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -187,7 +187,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P17</td>
-      <td>Row 2, Cell 2</td>
+      <td>The Call</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -196,7 +196,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P18</td>
-      <td>Row 2, Cell 2</td>
+      <td>Flashlight</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -205,7 +205,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P19</td>
-      <td>Row 2, Cell 2</td>
+      <td>Golden Eagle</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -214,7 +214,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P20</td>
-      <td>Row 2, Cell 2</td>
+      <td>Sea Lion</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
@@ -223,7 +223,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
     </tr>
     <tr>
       <td>P21</td>
-      <td>Row 2, Cell 2</td>
+      <td>Chameleon</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
       <td>Row 2, Cell 5</td>
