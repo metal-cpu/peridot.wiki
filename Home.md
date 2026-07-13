@@ -49,3 +49,17 @@ Click the link to the left of the Joker picture for more detailed info on that p
 |[P19](https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle) |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" /><br>**Golden Eagle**    | This Joker gains `X0.1 Mult`<br>per played `Gold` card<br><br>`(Currently X1 Mult)` | `$8` | <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /> | `Xm` | On Scored |
 |[P20](https://github.com/metal-cpu/peridot/wiki/20-Sea-Lion) |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" /><br>**Sea Lion**        | First played card with any seal<br>gives `X2 Mult` when scored | `$8` | <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /> | `Xm` | On Scored |
 |[P21](https://github.com/metal-cpu/peridot/wiki/21-Chameleon) |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/265eac64-7d67-4831-b9be-b6bfc4e418e2" /><br>**Chameleon**       | Adds `X0.1 Mult` for every<br>scorable card in your full deck<br>with the suit of `[suit]`<br><br>`Suit changes every hand`<br>`(Currently X1 Mult)`   | `$8`  | <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /> | `Xm` | Indep. |
+
+## FAQ
+
+* Q1. How do I install this mod?
+    * A1. (1) Own a copy of Balatro for Steam, (2) install [Steamodded](https://github.com/Steamodded/smods), (3) download the Peridot Jokers mod from the main github page
+
+* Q2. Will this mod work on other platforms?
+    * A2. As of this time, the mod only works on Steam. 
+
+* Q3. Will this mod be compatible with ________ mod?
+    * A3. There is absolutely no guarantee the Peridot mod will work with every other mod out there.  There are currently plans to make the Peridot Joker mod compatible with JokerDisplay.  More details will be shared when available.
+
+* Q4. Why is this mod called "Peridot"?  Is the creator of the mod into gemstones or something?
+    * A4. At the time of development, there was a global phenomenon happening called "6 7".  So, as a snapshot in time, a Joker made exclusively to benefit those playing cards of ranks 6 or 7 were created.  And as mentioned in `11 Peridot`'s page, the gemstone of the same name found in the open would on average have a Mohs hardness scale of 6.5-7.  Therefore it was found suitable to name such Joker 'Peridot' and have its artwork reflected as such.  And then what happened? A name for the mod needed to be found, and it was decided to name the mod after one of the Jokers.
