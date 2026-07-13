@@ -10,11 +10,11 @@ This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21
 Please read the [Balatro Wiki](https://balatrowiki.org/w/Jokers#List_of_Jokers) for more details on the basics and for some terminology explanation.
 
 The general intent of the **Peridot Jokers** mod:
-1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential.
-2. Deliver more options while playing on `Abandoned Deck`.
-3. Make `Wild` cards more useful.
-4. Have more `Econ` versatility.
-5. Further encourage the practice of `deck fixing`.
+1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential
+2. Deliver more options while playing on `Abandoned Deck`
+3. Make `Wild` cards more useful
+4. Have more `Econ` versatility
+5. Further encourage the practice of `deck fixing`
 
 ## The Peridot Jokers
 
