@@ -42,7 +42,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
   </thead>
   <tbody>
     <tr>
-      <td>Row 1, Cell 1</td>
+      <td>P01</td>
       <td>Row 1, Cell 2</td>
       <td>Row 1, Cell 3</td>
       <td>Row 1, Cell 4</td>
@@ -51,7 +51,178 @@ All 21 Jokers are available from the start.  In other words, they are already un
       <td>Row 1, Cell 7</td>
     </tr>
     <tr>
-      <td>Row 2, Cell 1</td>
+      <td>P02</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P03</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P04</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P05</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P06</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P07</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P08</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P09</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P10</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P11</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P12</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P13</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P14</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P15</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P16</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P17</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P18</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P19</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P20</td>
+      <td>Row 2, Cell 2</td>
+      <td>Row 2, Cell 3</td>
+      <td>Row 2, Cell 4</td>
+      <td>Row 2, Cell 5</td>
+      <td>Row 2, Cell 6</td>
+      <td>Row 2, Cell 7</td>
+    </tr>
+    <tr>
+      <td>P21</td>
       <td>Row 2, Cell 2</td>
       <td>Row 2, Cell 3</td>
       <td>Row 2, Cell 4</td>
