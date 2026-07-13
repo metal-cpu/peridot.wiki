@@ -2,6 +2,16 @@
 
 ---
 
+| **Legend** |
+|:-----------|
+
+|  `+c` Chips Jokers | `+m` Additive Mult Jokers | `Xm` Multiplicative Mult Jokers | `+c +m` Chips & Additive Mult Jokers |
+|:--|:--|:--|:--|
+| `!!` Effect Jokers | `...` Retrigger Jokers | `+$` Economy Jokers |
+
+| Act = Activation type |
+|:----------------------|
+
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
 |P01 |<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" /><br>**Pi**             | Each played `Ace`, `3`, or `4` gives<br>`+3 Mult` and `+14 Chips` when scored | `$4`   | <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /> | `+c +m`| On Scored |
