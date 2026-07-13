@@ -30,7 +30,7 @@ All 21 Jokers are available from the start.  In other words, they are already un
 
 <table>
   <thead>
-    <tr>
+    <tr style="background-color: lightblue;">
       <th>Nr</th>
       <th>Joker</th>
       <th>Effect</th>
