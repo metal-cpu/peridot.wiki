@@ -18,14 +18,12 @@ The general intent of the **Peridot Jokers** mod:
 4. Have more `Econ` versatility.
 5. Further encourage the practice of `deck fixing`.
 
+Below is a table consisting of all 21 Jokers, including top-level information of each of the Jokers such as rarity, price, and effect description.  Click the link to the left of the Joker picture for more detailed info on each Joker.
 ---
 
 |  `+c` Chips Jokers | `+m` Additive Mult Jokers | `Xm` Multiplicative Mult Jokers | `+c +m` Chips & Additive Mult Jokers |
 |:--|:--|:--|:--|
-| `!!` Effect Jokers | `...` Retrigger Jokers | `+$` Economy Jokers |
-
-| Act = Activation type |
-|:----------------------|
+| `!!` Effect Jokers | `...` Retrigger Jokers | `+$` Economy Jokers | **Act** = Activation type |
 
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
