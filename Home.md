@@ -11,7 +11,7 @@ The wiki will include discussions of each Joker, including how Peridot Jokers co
 
 Please read the [Balatro Wiki](https://balatrowiki.org/w/Jokers#List_of_Jokers) for more details on the basics and for some terminology explanation.
 
-The general intent of the Peridot Jokers mod:
+The general intent of the **Peridot Jokers** mod:
 1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential.
 2. Deliver more options while playing on `Abandoned Deck`.
 3. Make `Wild` cards more useful.
