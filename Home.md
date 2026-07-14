@@ -24,7 +24,7 @@ Click the link to the left of the Joker picture for more detailed info on that p
 
 |  `+c` Chips Jokers | `+m` Additive Mult Jokers | `Xm` Multiplicative Mult Jokers | `+c +m` Chips & Additive Mult Jokers |
 |:--|:--|:--|:--|
-| `!!` Effect Jokers | `...` Retrigger Jokers | `+$` Economy Jokers | **Act** = Activation type |
+| `!!` Effect Jokers | `...` Retrigger Jokers | `+$` Economy Jokers | **Act** = Activation |
 
 | Nr | Joker          | Effect | Cost | Rarity | Type | Act |
 |:--:|:--------------:|:------:|:----:|:------:|:----:|:---:|
