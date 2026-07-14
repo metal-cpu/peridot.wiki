@@ -1,4 +1,4 @@
-<img width="68" height="68" alt="image" src="https://github.com/user-attachments/assets/b9e33898-499d-449f-8781-82ba5af98654" /> Welcome to the **Peridot Jokers Wiki** home page!
+<img width="68" height="68" alt="image" src="https://github.com/user-attachments/assets/2a0d8435-2656-470e-be3e-c55edfe72867" /> Welcome to the **Peridot Jokers Wiki** home page!
 
 | Author: iceturbo | Version: 20260714.01 |
 |:----------------:|:--------------------:|
