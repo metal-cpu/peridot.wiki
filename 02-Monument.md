@@ -12,7 +12,7 @@
         </tr>
         <tr>
           <td>Effect:</td>
-          <td>Adds 10x the sell value of all<br>other owned `Jokers` to Chips<br>`(Currently +0 Chips)`</td>
+          <td>Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips)</td>
         </tr>
         <tr>
           <td>Rarity:</td>
