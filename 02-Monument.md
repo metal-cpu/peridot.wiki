@@ -6,12 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br> <kbd>Copyable: Yes</kbd><br> <kbd>Perishable: Yes</kbd><br> <kbd>Eternal: Yes</kbd><br>
 
-
-
-# Monument
-
-
-Pi is a common Chips & Additive Mult Joker.  It provides +3 Mult and +14 Chips to played and scoring Aces, 3s, and 4s.
+**Monument** is a Common Chips Joker.  It provides +3 Mult and +14 Chips to played and scoring Aces, 3s, and 4s.
 
 ## Overview
 
