@@ -42,17 +42,17 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
    * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
       * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
 
-## Consumables
-
-* Wheel of Fortune
-  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
-
 ### Vouchers
 
 * Hone / Glow Up
    * Hone / Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
 * Antimatter
    * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
+
+## Consumables
+
+* Wheel of Fortune
+  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
 
 ## Anti-Synergies
 
