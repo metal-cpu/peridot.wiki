@@ -14,7 +14,7 @@ Monument unconditionally provides +Chips as long as there is at least one other 
 
 ## Strategy
 
-When you have Monument in your Joker slot, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
 Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
 
