@@ -16,6 +16,8 @@ Monument unconditionally provides +Chips as long as there is at least one other 
 
 When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
+An early strong Monument is one with roughly +80 to +100 chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
+
 Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
 
 ## Synergies
@@ -57,11 +59,11 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 ### Jokers
 
 * Credit Card, Joker, Jolly Joker, Sly Joker, Splash
-   * Each of these Jokers' sell value is $1 which will make Monument grow by +10 Chips each and is not very much.
+   * Each of these Jokers' sell value is $1 which will make Monument grow by +10 Chips each.
 
 ### Vouchers
    * Clearance Sale / Liquidation
-      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots, and will severely depreciate the effectiveness of Monument.
+      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots.
 
 ### Blinds
 
@@ -71,7 +73,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 ### Stakes
 
 * Gold Stake
-   * All Rental Jokers will have a $1 sell value and as a result will not increase Monument's effective +Chips amount by much. 
+   * All Rental Jokers will have a $1 sell value. 
 
 ## Trivia
 
