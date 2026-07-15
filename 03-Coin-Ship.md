@@ -10,11 +10,11 @@
 
 ## Overview
 
-Coin Ship gives the player $1 for playing any hand.
+Coin Ship gives the player $1 for playing any hand, even if the hand consists of one or more debuffed playing cards.
 
 ## Strategy
 
-asdf
+Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net you a lot of money.  Also, this setup is extremely useful while playing against The Tooth, as Coin Ship can counter some or all of the dollars lost
 
 ## Synergies
 
@@ -29,7 +29,9 @@ asdf
 
 ## Anti-synergies
 
-asdf
+### Boss Blinds
+* The Needle
+   * Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
 
 ## Trivia
 
