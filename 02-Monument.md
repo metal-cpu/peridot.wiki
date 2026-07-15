@@ -4,7 +4,7 @@
 
 <img align="left" src="https://github.com/user-attachments/assets/2612cc22-15f5-4431-be2a-c725ec082bcb" width="95" />
 
-<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br> <kbd>Copyable: Yes</kbd><br> <kbd>Perishable: Yes</kbd><br> <kbd>Eternal: Yes</kbd><br>
+<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c</kbd> <kbd>Activation: Indep.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
 **Monument** is a Common Chips Joker that provides +Chips equal to 10x the sum of the sell value of all other owned Jokers.
 
