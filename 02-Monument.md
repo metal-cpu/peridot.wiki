@@ -14,7 +14,7 @@ Monument unconditionally provides +Chips as long as there is at least one other 
 
 ## Strategy
 
-When you have Monument in your Joker slot, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities.  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+When you have Monument in your Joker slot, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
 Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
 
@@ -31,26 +31,42 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 * All poker hands can benefit from Monument.
 
 ### Jokers
-* Scholar, Walkie-Talkie, Fibonacci
-   * Aces, 3s, or 4s can get more Chips and Additive Mult.
-* Superposition
-   * Incentivizes seeking out Aces and low-Ace straights.
-* Hack, Hanging Chad
-   * 3s and 4s get retriggered for more Chips and Additive Mult with Hack, while Hanging Chad can retrigger and Ace, 3, or 4 if one of them is the first scoring card.
-* Odd Todd, Even Steven
-   * Odd Todds will trigger on Aces and 3s for more Chips, while Even Steven will trigger on 4s for more Additive Mult.
-* Ride the Bus, Faceless
-   * While on any deck other than Abandoned, Pi helps focus away from face cards to make jokers like Ride the Bus grow and Faceless be more effective.
+* All high-value Jokers of either highest rarities or enhanced versions benefit by raising the +Chips value of Monument by a lot.
+* Swashbuckler
+   * asdf
+* Egg
+   * asdf
+* Gift Card
+   * asdf
 
 ### Vouchers
 
+* Hone / Glow Up
+   * asdf
+* Antimatter
+   * asdf
+
 ## Anti-Synergies
 
-* The Pillar
-   * It is likely that half of the Aces, 3s, and 4s in the deck will be debuffed and make Pi harder to use, making the player rely on other rank combinations for the win.  This is given both small and big blinds were played and no skip tags used in the same ante.
+### Decks
 
+* Painted Deck
+   * asdf
+
+### Jokers
+
+### Vouchers
+
+### Blinds
+
+### Stakes
+
+* Gold Stake
+   * asdf
 
 ## Trivia
 
-* Pi is, in two decimal places, 3.14, and is used in mathematics in many area.  Areas include geometry, trigonometry, cylindrical and spherical coordinates, physics, and engineering.
-* Pi is the very first successful joker created for the Peridot Jokers mod.
+* The artwork in **Monument** is of a silhouette drawing of the Washington Monument.
+* The decision to use "Monument" as the Joker name was based on the following:
+   * Making a monument of something might mean making this "something" larger-than-life, or 10x the size of what it normally is (give or take).
+   * As a monument in some park or location exists and is enjoyed by viewers, in time it starts "chipping" away due to weather and such.  Hence the use of Chips.
