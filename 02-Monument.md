@@ -10,7 +10,7 @@
 
 ## Overview
 
-Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on your Joker build, Monument may remain among your Joker slots until ante 8 Big Blind.
+Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on your Joker build, Monument may remain among your Joker slots until ante 8's Big Blind.
 
 ## Strategy
 
@@ -34,13 +34,18 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 
 ### Jokers
 * All high-value Jokers of highest rarities or editioned versions benefit Monument by more effectively raising the +Chips value.
-* Swashbuckler/
+* Swashbuckler
    * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
 * Egg
    * Every round played will see Monument's +Chips total unconditionally grow by +30 chips.
 * Gift Card
    * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
-      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker) 
+      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
+
+## Consumables
+
+* Wheel of Fortune
+  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
 
 ### Vouchers
 
