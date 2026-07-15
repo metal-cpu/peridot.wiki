@@ -10,7 +10,7 @@
 
 ## Overview
 
-Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on your Joker build, Monument may remain in your Joker slots until ante 8 Big Blind.
+Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on your Joker build, Monument may remain among your Joker slots until ante 8 Big Blind.
 
 ## Strategy
 
