@@ -1,45 +1,12 @@
 [Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
 
-<table border="0">
- <tr>
-  <td><img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/2612cc22-15f5-4431-be2a-c725ec082bcb" />
-  </td>
-  <td>
-      <table border="1">
-        <tr>
-          <td>Joker Name:</td>
-          <td>Monument</td>
-        </tr>
-        <tr>
-          <td>Effect:</td>
-          <td>Adds 10x the sell value of all<br>other owned Jokers to Chips<br>(Currently +0 Chips)</td>
-        </tr>
-        <tr>
-          <td>Rarity:</td>
-          <td><img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /></td>
-        </tr>
-        <tr>
-          <td>Buy Price:</td>
-          <td>$4</td>
-        </tr>
-        <tr>
-          <td>Sell Price:</td>
-          <td>$2</td>
-        </tr>
-        <tr>
-          <td>Copyable:</td>
-          <td>Yes</td>
-        </tr>
-        <tr>
-          <td>Perishable:</td>
-          <td>Yes</td>
-        </tr>
-        <tr>
-          <td>Eternal:</td>
-          <td>Yes</td>
-        </tr>
-      </table>
-     </table>
+# Monument
+
+<img align="left" src="https://github.com/user-attachments/assets/2612cc22-15f5-4431-be2a-c725ec082bcb" width="95" />
+
+<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br> <kbd>Copyable: Yes</kbd><br> <kbd>Perishable: Yes</kbd><br> <kbd>Eternal: Yes</kbd><br>
+
+
 
 # Monument
 
