@@ -26,8 +26,8 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net y
    * The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
 
 ### Jokers
-* Mystic Summit
-   * Mystic Summit encourages playing all available hands for maximum Coin Ship usage per round.
+* Final hand Jokers such as Dusk and Acrobat
+   * Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
 
 ## Anti-synergies
 
