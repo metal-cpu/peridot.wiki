@@ -9,3 +9,7 @@
 **Coin Ship** is a Common Economy Joker.  It provides $1 on every hand played.
 
 ## Overview
+
+Coin Ship gives the player $1 for playing any hand.
+
+## Strategy
