@@ -6,30 +6,29 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br> <kbd>Copyable: Yes</kbd><br> <kbd>Perishable: Yes</kbd><br> <kbd>Eternal: Yes</kbd><br>
 
-**Monument** is a Common Chips Joker that provides +Chips equal to the sum of the sell value of all other owned Jokers.
+**Monument** is a Common Chips Joker that provides +Chips equal to 10x the sum of the sell value of all other owned Jokers.
 
 ## Overview
 
-Very good early-to-mid game Joker to help blast through the early blinds.  This joker helps score not only on a played Ace, the highest rank, but also some of the lowest ranks, making it quite versatile in the early antes.
+Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes and this is no exception.  Depending on your Joker build, Monument may remain in your Joker slots until ante 8 Big Blind.
 
 ## Strategy
 
-When you have Pi in your Joker slot, look for hands such as Pairs, Two-Pairs, and Three-of-a-Kinds with Aces, 3s, and 4s to secure easy victories against blinds within the first two antes.  
+When you have Monument in your Joker slot, look for opportunities to fill your Joker slots so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities.  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
-At mid-antes and higher stakes, Pi is less useful since it will not scale well with the increasing scoring requirements.  Pi will need an Xmult Joker along with Planet cards such as Mercury, Uranus, and Venus to continuously strengthen Pairs, Two-Pairs, and Three-of-a-kinds towards the later antes.
+Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can grow to high 3-digit chip values.
 
 ## Synergies
 
 ### Decks
-* Abandoned Deck
-    * Lack of face cards makes drawing Aces, 3s, and 4s much easier without much discards.
+* Black Deck
+    * Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
+* Anaglyph Deck
+    * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
 
 ### Poker Hands
 
-* Pairs, Two-Pairs, Three-of-a-Kinds, Full Houses, and Four-of-a-Kinds are the most ideal hands for high scoring potential with Pi.
-* Flushes will likely have either one or two of the ranks covered by Pi
-    * Ace for most of the high-rank flushes.
-    * 3 and/or 4 for any low- to mid-range flushes.
+* All poker hands can benefit from Monument.
 
 ### Jokers
 * Scholar, Walkie-Talkie, Fibonacci
@@ -43,8 +42,7 @@ At mid-antes and higher stakes, Pi is less useful since it will not scale well w
 * Ride the Bus, Faceless
    * While on any deck other than Abandoned, Pi helps focus away from face cards to make jokers like Ride the Bus grow and Faceless be more effective.
 
-### Consumables
-* Mercury, Uranus, Venus, Earth, Mars
+### Vouchers
 
 ## Anti-Synergies
 
