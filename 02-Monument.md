@@ -14,7 +14,7 @@ Monument unconditionally provides +Chips as long as there is at least one other 
 
 ## Strategy
 
-When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding enhanced Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
 Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
 
@@ -31,38 +31,47 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 * All poker hands can benefit from Monument.
 
 ### Jokers
-* All high-value Jokers of either highest rarities or enhanced versions benefit by raising the +Chips value of Monument by a lot.
-* Swashbuckler
-   * asdf
+* All high-value Jokers of highest rarities or editioned versions benefit Monument by more effectively raising the +Chips value.
+* Swashbuckler/
+   * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
 * Egg
-   * asdf
+   * Every round played will see Monument's +Chips total unconditionally grow by +30 chips.
 * Gift Card
-   * asdf
+   * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
+      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker) 
 
 ### Vouchers
 
 * Hone / Glow Up
-   * asdf
+   * Hone / Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
 * Antimatter
-   * asdf
+   * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
 
 ## Anti-Synergies
 
 ### Decks
 
 * Painted Deck
-   * asdf
+   * Having 4 Joker slots will make Monument less effective compared to the more usual 5 Joker slots in most other decks.
 
 ### Jokers
 
+* Credit Card, Joker, Jolly Joker, Sly Joker, Splash
+   * Each of these Jokers' sell value is $1 which will make Monument grow by +10 Chips each and is not very much.
+
 ### Vouchers
+   * Clearance Sale / Liquidation
+      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots, and will severely depreciate the effectiveness of Monument.
 
 ### Blinds
+
+* Verdant Leaf
+   * Unless you can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
 
 ### Stakes
 
 * Gold Stake
-   * asdf
+   * All Rental Jokers will have a $1 sell value and as a result will not increase Monument's effective +Chips amount by much. 
 
 ## Trivia
 
