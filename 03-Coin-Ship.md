@@ -33,4 +33,4 @@ asdf
 
 ## Trivia
 
-* The artwork is _very_ heavily inspired from the "Treasure Ship" accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
+* The artwork is _very_ ***VERY*** heavily inspired from the "Treasure Ship" accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
