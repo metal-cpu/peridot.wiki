@@ -13,3 +13,24 @@
 Coin Ship gives the player $1 for playing any hand.
 
 ## Strategy
+
+asdf
+
+## Synergies
+
+### Decks
+
+* Blue Deck
+   * The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
+
+### Jokers
+* Mystic Summit
+   * Mystic Summit encourages playing all available hands for maximum Coin Ship usage per round.
+
+## Anti-synergies
+
+asdf
+
+## Trivia
+
+* The artwork is _very_ heavily inspired from the "Treasure Ship" accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
