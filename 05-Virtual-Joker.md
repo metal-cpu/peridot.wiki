@@ -10,7 +10,9 @@
 
 ## Overview
 
-Virtual Joker activates on one particular rank held in hand, the 5, and the +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
+Virtual Joker activates on one particular rank held in hand, the 5, and does not trigger in played 5s, regardless if they score or not.
+
+The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
 
 ## Strategy
 
@@ -25,29 +27,56 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
   * The +1 discard will allow one extra chance at drawing at least one extra 5 to your hand.
 * Painted Deck
   * The +1 hand size means increased chances of a 5 to be in hand before a play.
+* Erratic Deck
+  * This deck may start out with more 5s in your deck than usual.
 
 ### Poker Hands
 
-* All poker hands can benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
+* All hands that do not use 5s benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
+* This joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
 
 ### Jokers
 * Mime
    * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
 * The Bean
    * The extra hand size is certainly guaranteed to make a 5 show up when cards are drawn to you.
+* Trading Card
+   * Trading Card can help trim off non-5s from your deck, particularly 2s, 3s, and 4s, to make your existing 5s easier to draw.
+* The Call
+   * Wild 5s will score their +Mult before Call's Xmult triggers.
 
-### Vouchers
+### Booster Packs
 
 * Standard Packs
    * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to your deck
 
+## Vouchers
+
+* Paintbrush and Palette
+   * Permanently increase the player's hand size, enabling more 5s to be held at once.
+
 ## Consumables
 
-* Strength
-   * Make more 5s in your deck by converting any 4s you come across into 5s.
+* Death and Strength
+   * Convert non-5s into 5s, and make more 5s in your deck by converting any 4s you come across into 5s.
+
+* Hanged Man
+   * Trim out non-5s to make 5s easier to draw.
+
+* Chariot
+   * Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
+
+* Devil
+   * Turn a 5 into a gold 5 for an additional post-score $3.
+
+* Deja Vu
+   * Apply a red seal to your 5 for an extra trigger.
 
 * Incantation
    * One of, if not multiple, added enhanced cards can be 5s.
+
+* Cryptid
+   * Create more 5s with Cryptid.
 
 ### Blinds
 
@@ -58,8 +87,8 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 
 ### Jokers
 
-* Stuntman
-  * The reduction of hand size will reduce the chances of drawing a 5 per hand.
+* Stuntman and Merry Andy
+  * The reduction of hand size will reduce the chances of drawing a 5.
 
 ### Blinds
 
@@ -74,6 +103,12 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 
 * The Club, The Goad, The Head, The Window
    * Debuffing a suit may reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
+
+* Cerulean Bell
+   * May force a 5 in your hand to be either played or discarded.
+
+* Verdant Leaf
+   * Debuffs all cards in your hand, including 5s, until a Joker is sold.
 
 ## Trivia
 
