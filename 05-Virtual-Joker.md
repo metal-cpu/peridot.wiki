@@ -4,7 +4,7 @@
 
 <img align="left" src="https://github.com/user-attachments/assets/638f76b3-b63d-43e9-8aa1-724e803765f7" width="95" />
 
-<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Held.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
+<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Held</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
 **Virtual Joker** is a Common Chips & Additive Mult Joker that provides +25 Chips and +5 Mult on every 5 held in hand.
 
