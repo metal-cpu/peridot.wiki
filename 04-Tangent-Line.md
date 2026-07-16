@@ -16,7 +16,7 @@ The +5 Chips gain will only trigger if you don't play the same card hand twice i
 
 Pick two different card hands to play every other hand, and Tangent Line will do you good.  Also this Joker is preferable if you have many of some select ranks where switching between High Card, Pair, Three-, and even Four-of-a-Kind can be easily done.
 
-This joker is ideal when there's no particular deck-fixing route discovered as of yet or pivoting opportunity. Then once you do pivot to a certain gameplay route, you'll by that time probably have a +Chips Joker with a decent amount of chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better.
+This joker is ideal when there's no particular deck-fixing route discovered as of yet or pivoting opportunity presented. As yo play, once you do pivot to a certain gameplay route, you'll by that time probably have a +Chips Joker with a decent amount of chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better.
 
 
 ## Synergies
@@ -24,11 +24,11 @@ This joker is ideal when there's no particular deck-fixing route discovered as o
 ### Decks
 
 * Blue Deck
-   * The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
+   * The extra playable hand allows Tangent Line to grow an extra +5 Chips.
 
 ### Jokers
-* Final hand Jokers such as Dusk and Acrobat
-   * Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
+* Obelisk
+   * After setting up Obelisk with some many-played card hand, alternate between two barely, if not never, played card hands to grow both Obelisk and Tangent Lione.
 
 ## Anti-synergies
 
