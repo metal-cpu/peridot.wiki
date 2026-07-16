@@ -21,6 +21,8 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 ## Synergies
 
 ### Decks
+* Red Deck
+  * The +1 discard will help towards drawing at least one extra 5 to your hand.
 * Painted Deck
   * The +1 hand size means increased chances of a 5 to be in hand before a play.
 
@@ -36,37 +38,45 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 
 ### Vouchers
 
+* Standard Packs
+   * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to your deck
 
 ## Consumables
 
 * Strength
-  * Make more 5s in your deck by converting any 4s you come across into 5s.
+   * Make more 5s in your deck by converting any 4s you come across into 5s.
+
+* Incantation
+   * One of, if not multiple, added enhanced cards can be 5s.
+
+### Blinds
+
+* The Serpent
+   * As your hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
 
 ## Anti-Synergies
-
-### Decks
-
-
 
 ### Jokers
 
 * Stuntman
   * The reduction of hand size will reduce the chances of drawing a 5 per hand.
 
-### Vouchers
-
 ### Blinds
 
 * The Hook
-   *
+   * This boss blind may randomly discard any or all 5s held in hand.
 
 * The Psychic
-   *
+   * Requiring to play 5 cards per hand may force you to play 5s where in other situations you'd hold them for the Virtual Joker trigger.
+
+* The Manacle
+   * -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
 
 * The Club, The Goad, The Head, The Window
    * Debuffing a suit may reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
 
 ## Trivia
 
-* The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.  
+* The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.
+  * The scoring originally was, based on the 555 chip, +5 Chips and +5 Mult per held 5.  Later this was changed due to rebalancing.
 * During mod development, the name of this joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator.  And the initial artwork had a printed circuit board for the background.
