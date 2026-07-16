@@ -42,5 +42,5 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 ## Trivia
 
 * In mathematics, a tangent line is a straight line that touches a curve at a single point, matching the curve's exact direction and slope at that precise location.
-* The overall design of Tangent Line is more based on *tangent line approximation* rather than exclusively on the tangent line itself.  A tangent line approximation estimates a complex function's value near a specific point using a straight line
+* The overall art design of Tangent Line is more based on *tangent line approximation* rather than exclusively on the tangent line itself.  A tangent line approximation estimates a complex function's value near a specific point using a straight line
    * The thick blue line (above the triangle-shaped blue fill) is supposed to represent the tangent line (approximation) on a curve (represented by the thick black curve) where the line is determined by two arbitrary but nearby points along the curve.  Since these two points are always different from each other, the Tangent Line Joker operates on the similar principle of playing two different card hands consecutively for its growth.
