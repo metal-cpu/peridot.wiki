@@ -40,4 +40,4 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 
 * In mathematics, a tangent line is a straight line that touches a curve at a single point, matching the curve's exact direction and slope at that precise location.
 * The overall design of Tangent Line is more based on *linear approximation* which uses the tangent line to estimate function values near some point.
-   * The thick blue line (above the triangle-shaped blue fill) is supposed to represent the tangent line on a curve (represented by the thick black line) at some arbitrary point.
+   * The thick blue line (above the triangle-shaped blue fill) is supposed to represent the tangent line on a curve (represented by the thick black curve) at some arbitrary point.
