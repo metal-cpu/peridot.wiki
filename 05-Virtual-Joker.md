@@ -113,5 +113,5 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 ## Trivia
 
 * The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.
-  * The scoring originally was based on the "555" aspect of the 555 chip: ***+5** Chips and **+5** Mult per held **5***.  Later this was changed due to rebalancing and realizing +5 Chips is rather weak.
+  * The scoring originally was based on the "555" aspect of the 555 chip: ***+5** Chips and **+5** Mult per held **5***.  Later this was changed due to rebalancing efforts.
 * During mod development, the name of this joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator.  And the initial artwork had a printed circuit board for the background.
