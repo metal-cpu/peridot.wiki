@@ -10,79 +10,63 @@
 
 ## Overview
 
-Virtual Joker asdf
+Virtual Joker activates on one particular rank held in hand, the 5, and the +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more relevant to scoring when paired with certain Xmult jokers.
 
 ## Strategy
 
-When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
-An early strong Monument is one with roughly +80 to +100 chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
-
-Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
+Apply red seals to your 5s as early as possible.  Then your can turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
 
 ## Synergies
 
 ### Decks
-* Black Deck
-    * Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
-* Anaglyph Deck
-    * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
+* Painted Deck
+  * The +1 hand size means increased chances of a 5 to be in hand before a play.
 
 ### Poker Hands
 
-* All poker hands can benefit from Monument.
+* All poker hands can benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
 
 ### Jokers
-* All high-value Jokers of highest rarities or editioned versions benefit Monument by more effectively raising the +Chips value.
-* Swashbuckler
-   * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
-* Egg
-   * Every round played will see Monument's +Chips total unconditionally grow by +30 chips.
-* Gift Card
-   * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
-      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
+* Mime
+   * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
+* The Bean
+   * The extra hand size is certainly guaranteed to make a 5 show up when cards are drawn to you.
 
 ### Vouchers
 
-* Hone / Glow Up
-   * Hone / Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
-* Antimatter
-   * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
 
 ## Consumables
 
-* Wheel of Fortune
-  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
+* Strength
+  * Make more 5s in your deck by converting any 4s you come across into 5s.
 
 ## Anti-Synergies
 
 ### Decks
 
-* Painted Deck
-   * Having 4 Joker slots will make Monument less effective compared to the more usual 5 Joker slots in most other decks.
+
 
 ### Jokers
 
-* Credit Card, Joker, Jolly Joker, Sly Joker, Splash
-   * Each of these Jokers' sell value is $1 which will make Monument grow by +10 Chips each.
+* Stuntman
+  * The reduction of hand size will reduce the chances of drawing a 5 per hand.
 
 ### Vouchers
-   * Clearance Sale / Liquidation
-      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots.
 
 ### Blinds
 
-* Verdant Leaf
-   * Unless you can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
+* The Hook
+   *
 
-### Stakes
+* The Psychic
+   *
 
-* Gold Stake
-   * All Rental Jokers will have a $1 sell value. 
+* The Club, The Goad, The Head, The Window
+   * Debuffing a suit may reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
 
 ## Trivia
 
-* The artwork in **Monument** is of a silhouette drawing of the Washington Monument.
-* The decision to use "Monument" as the Joker name was based on the following:
-   * Making a monument of something might mean making this "something" larger-than-life, or 10x the size of what it normally is (give or take).
-   * As a monument in some park or location exists and is enjoyed by viewers, in time it starts "chipping" away due to weather and such.  Hence the use of Chips.
+* The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.  
+* Originally the name of this joker was "Crystal Joker", with "crystal" being a reference to the crystal oscillator, and the original (initial) artwork had a printed circuit board for the background.
