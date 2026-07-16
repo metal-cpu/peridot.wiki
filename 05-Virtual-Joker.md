@@ -69,4 +69,4 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 ## Trivia
 
 * The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.  
-* During mod development, the name of this joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator, and the original (initial) artwork had a printed circuit board for the background.
+* During mod development, the name of this joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator.  And the original (initial) artwork had a printed circuit board for the background.
