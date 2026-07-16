@@ -26,6 +26,9 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 * Blue Deck
    * The extra playable hand allows Tangent Line to grow an extra +5 Chips.
 
+### Poker Hands
+  * All except the previously-played poker hand benefit from this Joker.
+
 ### Jokers
 * Obelisk
    * After setting up Obelisk with some many-played card hand, alternate between two barely, if not never, played card hands to grow both Obelisk and Tangent Line.
