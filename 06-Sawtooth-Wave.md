@@ -10,13 +10,11 @@
 
 ## Overview
 
-Sawtooth Wave give +4 Mult every time a chosen rank is played per hand.  The rank starts at the lowest-available rank in your deck, and the rank increments per hand played.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck.
+Sawtooth Wave give +4 Mult every time a chosen rank is played per hand.  Instead of starting at 2 and working up by one rank regardless of deck construction, the rank starts at the lowest-available rank in your deck.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck which may not necessarily be Ace.
 
 ## Strategy
 
-The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
-
-Apply red seals to your 5s as early as possible.  Then your can turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
+asdf
 
 ## Synergies
 
