@@ -1,1 +1,88 @@
-WIP
+[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+
+# Virtual Joker
+
+<img align="left" src="https://github.com/user-attachments/assets/638f76b3-b63d-43e9-8aa1-724e803765f7" width="95" />
+
+<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Held.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
+
+**Virtual Joker** is a Common Chips & Additive Mult Joker that provides +25 Chips and +5 Mult on every 5 held in hand.
+
+## Overview
+
+Virtual Joker asdf
+
+## Strategy
+
+When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+
+An early strong Monument is one with roughly +80 to +100 chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
+
+Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
+
+## Synergies
+
+### Decks
+* Black Deck
+    * Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
+* Anaglyph Deck
+    * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
+
+### Poker Hands
+
+* All poker hands can benefit from Monument.
+
+### Jokers
+* All high-value Jokers of highest rarities or editioned versions benefit Monument by more effectively raising the +Chips value.
+* Swashbuckler
+   * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
+* Egg
+   * Every round played will see Monument's +Chips total unconditionally grow by +30 chips.
+* Gift Card
+   * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
+      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
+
+### Vouchers
+
+* Hone / Glow Up
+   * Hone / Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
+* Antimatter
+   * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
+
+## Consumables
+
+* Wheel of Fortune
+  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
+
+## Anti-Synergies
+
+### Decks
+
+* Painted Deck
+   * Having 4 Joker slots will make Monument less effective compared to the more usual 5 Joker slots in most other decks.
+
+### Jokers
+
+* Credit Card, Joker, Jolly Joker, Sly Joker, Splash
+   * Each of these Jokers' sell value is $1 which will make Monument grow by +10 Chips each.
+
+### Vouchers
+   * Clearance Sale / Liquidation
+      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots.
+
+### Blinds
+
+* Verdant Leaf
+   * Unless you can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
+
+### Stakes
+
+* Gold Stake
+   * All Rental Jokers will have a $1 sell value. 
+
+## Trivia
+
+* The artwork in **Monument** is of a silhouette drawing of the Washington Monument.
+* The decision to use "Monument" as the Joker name was based on the following:
+   * Making a monument of something might mean making this "something" larger-than-life, or 10x the size of what it normally is (give or take).
+   * As a monument in some park or location exists and is enjoyed by viewers, in time it starts "chipping" away due to weather and such.  Hence the use of Chips.
