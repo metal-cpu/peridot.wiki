@@ -36,5 +36,5 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net y
    * Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
 
 ## Trivia
-
-* The artwork is _very_ ***VERY*** heavily inspired from the "Treasure Ship" accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
+* The Japanse kanji character written on the ship's main sail is the Japanese Kanji symbol 宝 (takara) which means "treasure".
+* The artwork is _very_ ***VERY*** heavily inspired from the "treasure ship" event accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
