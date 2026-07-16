@@ -6,7 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Sawtooth Wave** is a Common Additive Mult Joker that provides +4 Mult on a certain played rank.  The rank starts at the lowest-availabe rank in your deck, and the rank increments per hand played.  The rank resets after reaching your highest-ranked card in your deck
+**Sawtooth Wave** is a Common Additive Mult Joker that provides +4 Mult on a certain played rank.  The rank starts at the lowest-availabe rank in your deck, and the rank increments per hand played.  The rank resets after reaching the highest-ranked card in your deck
 
 ## Overview
 
