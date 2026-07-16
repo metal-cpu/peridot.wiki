@@ -10,7 +10,7 @@
 
 ## Overview
 
-Sawtooth Wave give +4 Mult every time a chosen rank is played per hand.  Instead of starting at 2 and working up by one rank regardless of deck construction, the rank starts at the lowest-available rank in your deck.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck which may not necessarily be Ace.
+Sawtooth Wave gives +4 Mult every time a chosen rank is played per hand.  Instead of starting at 2 and working up by one rank regardless of deck construction, the rank starts at the lowest-available rank in your deck.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck which may not necessarily be Ace.
 
 ## Strategy
 
