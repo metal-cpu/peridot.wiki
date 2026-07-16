@@ -13,7 +13,7 @@ The general intent of the **Peridot Jokers** mod:
 1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential
 2. Deliver more options while playing on `Abandoned Deck`
 3. Make `Wild` cards more useful
-4. Have more `Econ` versatility
+4. Have more choices for `Economy` growth.
 5. Further encourage the practice of `deck fixing`
 
 ## The Peridot Jokers
