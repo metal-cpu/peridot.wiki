@@ -31,7 +31,7 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 
 ### Jokers
 * Obelisk
-   * After setting up Obelisk with some many-played card hand, alternate between two barely, if not never, played card hands to grow both Obelisk and Tangent Line.
+   * After setting up Obelisk with some many-played card hand, alternate between two barely played card hands to grow both Obelisk and Tangent Line.
 
 ## Anti-synergies
 
