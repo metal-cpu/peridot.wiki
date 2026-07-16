@@ -28,14 +28,16 @@ This joker is ideal when there's no particular deck-fixing route discovered as o
 
 ### Jokers
 * Obelisk
-   * After setting up Obelisk with some many-played card hand, alternate between two barely, if not never, played card hands to grow both Obelisk and Tangent Lione.
+   * After setting up Obelisk with some many-played card hand, alternate between two barely, if not never, played card hands to grow both Obelisk and Tangent Line.
 
 ## Anti-synergies
 
-### Boss Blinds
-* The Needle
-   * Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
+### Blinds
+* The Mouth
+   * Only one possible Tangent Line trigger in this blind since only one hand type can be played.
 
 ## Trivia
 
-* The artwork is _very_ ***VERY*** heavily inspired from the "Treasure Ship" accessible by certain means in a famous video game created in the late-1980s for a famous video game console first released in the early- to mid-1980s.
+* In mathematics, a tangent line is a straight line that touches a curve at a single point, matching the curve's exact direction and slope at that precise location.
+* The design of Tangent Line is more closely associated with "linear approximation" which uses the tangent line to estimate function values near some point.
+   * The thick blue line (above the triangle-shaped blue fill) is supposed to represent the tangent line of a curve (represented by the thick black line).
