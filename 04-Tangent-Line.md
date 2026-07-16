@@ -14,9 +14,9 @@ The +5 Chips gain will only trigger if you don't play the same card hand twice i
 
 ## Strategy
 
-Pick two different card hands to play every other hand, and Tangent Line will do you good.  Also this Joker is preferable if you have many of some select ranks where switching between High Card, Pair, Three-, and even Four-of-a-Kind can be easily done.
+Pick two different card hands to play every other hand, and Tangent Line will do you good.  Or if your deck has many of some select ranks where switching between High Card, Pair, Three-, and even Four-of-a-Kind can be easily done.
 
-This joker is ideal when there's no particular deck-fixing route discovered as of yet or pivoting opportunity presented. As yo play, once you do pivot to a certain gameplay route, you'll by that time probably have a +Chips Joker with a decent amount of chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better.
+Tangent Line can work out even when there's no particular deck-fixing route discovered as of yet or pivoting opportunity presented. As you play, once you do pivot to a certain gameplay route, you'll by that time probably have a +Chips Joker with a decent amount of chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better.
 
 
 ## Synergies
