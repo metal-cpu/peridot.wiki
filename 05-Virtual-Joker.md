@@ -22,7 +22,7 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 
 ### Decks
 * Red Deck
-  * The +1 discard will help towards drawing at least one extra 5 to your hand.
+  * The +1 discard will allow one extra chance at drawing at least one extra 5 to your hand.
 * Painted Deck
   * The +1 hand size means increased chances of a 5 to be in hand before a play.
 
