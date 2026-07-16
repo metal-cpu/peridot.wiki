@@ -6,17 +6,18 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c</kbd> <kbd>Activation: On Played</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Tangent Line** is a Common Additive Chips Joker.  It gains +5 Mult when the current played hand differs from the previous hand played.
+**Tangent Line** is a Common Additive Chips Joker.  It gains +5 Chips when the current played hand differs from the previous hand played.
 
 ## Overview
 
-Coin Ship gives the player $1 for playing any hand, even if the hand consists of one or more debuffed playing cards.
+The +5 Chips gain will only trigger if you don't play the same card hand twice in a row.  The easiest way to tell which card hand was played last is to take a peek at the joker description window (by hovering your cursor/mouse over Tangent Line).
 
 ## Strategy
 
-Be ready to play lots of minimal-scoring hands to farm money from Coin Ship and to make the best use of this Joker.  One-shotting blinds makes Coin Ship rather weak compared to other Economy Jokers such as Mail-In Rebate and Golden Joker.
+Pick two different card hands to play every other hand, and Tangent Line will do you good.  Also this Joker is preferable if you have many of some select ranks where switching between High Card, Pair, Three-, and even Four-of-a-Kind can be easily done.
 
-Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net you a lot of money.  Also, this setup is extremely useful while playing against The Tooth, as Coin Ship can counter some or all of the dollars lost
+This joker is ideal when there's no particular deck-fixing route discovered as of yet or pivoting opportunity. Then once you do pivot to a certain gameplay route, you'll by that time probably have a +Chips Joker with a decent amount of chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better.
+
 
 ## Synergies
 
