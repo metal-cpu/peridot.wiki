@@ -6,13 +6,11 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Sawtooth Wave** is a Common Additive Mult Joker that provides +4 Mult on a certain played rank.  The rank starts at the lowest-availabe rank in your deck, and the rank increments per hand played.  The rank resets after reaching the highest-ranked card in your deck.
+**Sawtooth Wave** is a Common Additive Mult Joker that gives +4 Mult per scored `[rank]`.  The rank increments every hand, and the `[rank]` resets after highest rank.
 
 ## Overview
 
-Virtual Joker activates on one particular rank held in hand, the 5, and does not trigger in played 5s, regardless if they score or not.
-
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
+Sawtooth Wave give +4 Mult every time a chosen rank is played per hand.  The rank starts at the lowest-available rank in your deck, and the rank increments per hand played.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck.
 
 ## Strategy
 
