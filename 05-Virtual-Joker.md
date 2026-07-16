@@ -10,7 +10,7 @@
 
 ## Overview
 
-Virtual Joker activates on one particular rank held in hand, the 5, and the +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more relevant to scoring when paired with certain Xmult jokers.
+Virtual Joker activates on one particular rank held in hand, the 5, and the +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
 
 ## Strategy
 
