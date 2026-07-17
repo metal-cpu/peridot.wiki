@@ -49,7 +49,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 * Antimatter
    * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
 
-## Consumables
+### Consumables
 
 * Wheel of Fortune
   * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
