@@ -20,7 +20,7 @@ This Joker is easy to use very early on and can be more forgiving if, for exampl
 
 Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
 
-Having at least one of the Copy Jokers, Blueprint and Brainstorm, will allow at least one extra +1 Mult growth trigger and tremendously help Ferris Wheel grow to a very high +Mult value quickly.  With Paredolia, Ferris Wheel will completely open up and trigger on any available rank in your deck, making it more versatile.
+Having at least one of the Copy Jokers, Blueprint or Brainstorm, will allow at least one extra +1 Mult growth trigger and tremendously help Ferris Wheel grow to a very high +Mult value quickly.  With Paredolia, Ferris Wheel will completely open up and trigger on any available rank in your deck, making it more versatile.
 
 ## Synergies
 
