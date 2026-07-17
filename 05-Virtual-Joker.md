@@ -50,12 +50,12 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 * Standard Packs
    * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to your deck
 
-## Vouchers
+### Vouchers
 
 * Paintbrush and Palette
    * Permanently increase the player's hand size, enabling more 5s to be held at once.
 
-## Consumables
+### Consumables
 
 * Death and Strength
    * Convert non-5s into 5s, and make more 5s in your deck by converting any 4s you come across into 5s.
