@@ -38,8 +38,8 @@ Apply red seals to your 5s as early as possible.  Then your can turn those 5s in
 ### Jokers
 * Mime
    * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
-* The Bean
-   * The extra hand size is certainly guaranteed to make a 5 show up when cards are drawn to you.
+* The Bean, Juggler
+   * The extra hand size offered by Bean and Juggler is certainly guaranteed to make a 5 show up when cards are drawn to you.
 * Trading Card
    * Trading Card can help trim off non-5s from your deck, particularly 2s, 3s, and 4s, to make your existing 5s easier to draw.
 * The Call
