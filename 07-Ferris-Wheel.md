@@ -16,9 +16,11 @@ If your deck will not contain any face cards, Ferris Wheel will default to Jacks
 
 ## Strategy
 
-The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
+This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the high price tag of $6, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
 
-Apply red seals to your 5s as early as possible.  Then your can turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
+Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
+
+Having at least one of the Copy Jokers, Blueprint and Brainstorm, will allow at least one extra +1 Mult growth trigger and tremendously help Ferris Wheel grow to a very high +Mult value quickly.  With Paredolia, Ferris Wheel will completely open up and trigger on any available rank in your deck, making it more versatile.
 
 ## Synergies
 
