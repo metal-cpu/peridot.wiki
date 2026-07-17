@@ -21,17 +21,17 @@ Keep an eye on what rank Sawtooth is on by checking the Joker description field 
 ## Synergies
 
 ### Decks
-* Red Deck
-  * The +1 discard will allow one extra chance at drawing at least one extra 5 to your hand.
+* Abandoned Deck
+  * The lack of face cards guarantees Sawtooth will loop all your deck's ranks quicker than usual.
 * Painted Deck
-  * The +1 hand size means increased chances of a 5 to be in hand before a play.
+  * The +1 hand size means increased chances of finding the card of the rank Sawtooth is on.
 * Erratic Deck
-  * This deck may start out with more 5s in your deck than usual.
+  * This deck may start out with a complete lack of one or multiple ranks, making Sawtooth more effective.
 
 ### Poker Hands
 
-* All hands that do not use 5s benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
-* This joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
+* Straights and Flushes have a higher likelihood of containing the Sawtooth rank.
+* Hands containing a Pair or a Three-of-a-Kind of the Sawtooth rank. 
 
 ### Jokers
 * Mime
