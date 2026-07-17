@@ -6,13 +6,13 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $6</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Played</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand containing a randomly-determined face card.  Face card changes every round.
+**Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand played containing a scoring randomly-determined face card.  Face card changes every round.
 
 ## Overview
 
-Virtual Joker activates on one particular rank held in hand, the 5, and does not trigger in played 5s, regardless if they score or not.
+Ferris Wheel
 
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
+If your deck will not contain any face cards, Ferris Wheel will default to Jacks.
 
 ## Strategy
 
