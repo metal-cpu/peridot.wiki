@@ -55,4 +55,4 @@ With Paredolia, Ferris Wheel will completely open up and trigger on any availabl
 
 ## Trivia
 
-* The concept of Ferris Wheel as a Jokers comes from seeing many _faces_ of Ferris wheel riders in amusement parks.
+* The concept of Ferris Wheel as a Jokers comes from seeing many _faces_ of people riding on and standing in line to enjoy the Ferris wheels found in amusement parks worldwide.
