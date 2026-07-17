@@ -14,7 +14,7 @@ Sawtooth Wave gives +4 Mult every time a chosen rank is played per hand.  Instea
 
 ## Strategy
 
-Deck-fixing is a strength of this Joker.  If you successfully remove all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Copying and duplicating ranks can further improve scoring potential.
+Deck-fixing is a strength of this Joker.  If you successfully remove all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Copying and duplicating ranks in your deck can further improve scoring potential by making Sawtooth ranks more plentiful.
 
 Keep an eye on what rank Sawtooth is on by checking the Joker description field often, since the rank changes every hand, not every round.
 
