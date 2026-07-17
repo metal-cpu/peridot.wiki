@@ -18,6 +18,8 @@ Deck-fixing is a strength of this Joker.  As for an example, if you successfully
 
 Keep an eye on what rank Sawtooth is on by checking the Joker description field often, since _rank increments every hand_, not every round.
 
+Be familiar with the ranks currently in your deck when you have Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks towards the guarantee of hitting the rank you need in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits what you want.
+
 ## Synergies
 
 ### Decks
@@ -34,52 +36,36 @@ Keep an eye on what rank Sawtooth is on by checking the Joker description field 
 * Hands containing a Pair or a Three-of-a-Kind of the Sawtooth rank. 
 
 ### Jokers
-* Mime
-   * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
 * The Bean
-   * The extra hand size is certainly guaranteed to make a 5 show up when cards are drawn to you.
+   * The extra hand size increases likelihood of Sawtooth rank appearing.
 * Trading Card
-   * Trading Card can help trim off non-5s from your deck, particularly 2s, 3s, and 4s, to make your existing 5s easier to draw.
-* The Call
-   * Wild 5s will score their +Mult before Call's Xmult triggers.
+   * Trading Card can help towards trimming off all of a particular lower-rank. 
 
 ### Booster Packs
 
-* Standard Packs
-   * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to your deck
+* Arcana Packs
+   * Hanged Man, Death, and Strength cards are great for deck-fixing around Sawtooth Wave.
 
 ## Vouchers
 
 * Paintbrush and Palette
-   * Permanently increase the player's hand size, enabling more 5s to be held at once.
+   * Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
 
 ## Consumables
 
 * Death and Strength
-   * Convert non-5s into 5s, and make more 5s in your deck by converting any 4s you come across into 5s.
+   * Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
 
 * Hanged Man
-   * Trim out non-5s to make 5s easier to draw.
-
-* Chariot
-   * Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
-
-* Devil
-   * Turn a 5 into a gold 5 for an additional post-score $3.
-
-* Deja Vu
-   * Apply a red seal to your 5 for an extra trigger.
-
-* Incantation
-   * One of, if not multiple, added enhanced cards can be 5s.
+   * Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in your deck.
 
 * Cryptid
-   * Create more 5s with Cryptid.
+   * Create more desirable ranks (Aces, any high-rank cards) with Cryptid.
 
 ### Blinds
 
 * The Serpent
-   * As your hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
+   * Hand size growth increases the odds of the Sawtooth rank drawing. 
 
 ## Anti-Synergies
 
@@ -90,23 +76,11 @@ Keep an eye on what rank Sawtooth is on by checking the Joker description field 
 
 ### Blinds
 
-* The Hook
-   * This boss blind may randomly discard any or all 5s held in hand.
-
-* The Psychic
-   * Requiring to play 5 cards per hand may force you to play 5s where in other situations you'd hold them for the Virtual Joker trigger.
+* Cerulean Bell
+   * May force a different rank to be played and complicate 
 
 * The Manacle
-   * -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
-
-* The Club, The Goad, The Head, The Window
-   * Debuffing a suit may reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
-
-* Cerulean Bell
-   * May force a 5 in your hand to be either played or discarded.
-
-* Verdant Leaf
-   * Debuffs all cards in your hand, including 5s, until a Joker is sold.
+   * -1 hand size can possibly limit the chances of drawing a Sawtooth rank during the round.
 
 ## Trivia
 
