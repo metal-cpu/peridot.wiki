@@ -1,1 +1,52 @@
-WIP
+[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+
+# Redline
+
+<img align="left" src="https://github.com/user-attachments/assets/f2ed90aa-f285-45b5-b137-1a74219745c8" width="95" />
+
+<img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/08af5a90-f416-4cd3-9beb-928b3230c1e9" /><br> <kbd>Buy Price: $6</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
+
+**Redline** is an Uncommon Chips & Additive Mult Joker that gives +9 Chips and +9 Mult for every played and scored 9.
+
+## Overview
+
+asdf
+
+## Strategy
+
+asdf
+
+## Synergies
+
+### Decks
+
+
+### Poker Hands
+
+
+
+### Jokers
+
+
+### Booster Packs
+
+
+### Vouchers
+
+
+
+### Consumables
+
+
+### Blinds
+
+## Anti-Synergies
+
+### Jokers
+
+
+### Blinds
+
+## Trivia
+
+* Originally, this Joker was to have a 1 in 21 chance for a scoring 7 to create a Spectral card.
