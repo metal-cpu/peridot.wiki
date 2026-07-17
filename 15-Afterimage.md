@@ -50,4 +50,4 @@ asdf
 ## Trivia
 
 * An afterimage is an optical illusion where an image continues to appear in your vision after the original exposure has ceased. It occurs because photochemical activity in the retina continues, leaving a "ghost" of the shape or color behind.
-  * The joker effect is based on the "ghost" image (Negative Fool), implying the one looking at the mirror is... wait for it... a fool!
+  * The joker effect is based on the "ghost" image (Negative Fool).
