@@ -10,17 +10,13 @@
 
 ## Overview
 
-Ferris Wheel
+Lightning will randomly select a rank from your current deck composition and score X2 Mult on every scored card with that rank in the same round.  When a new round begins, Lightning will reassess your deck and randomly choose again the rank.
 
-If your deck will not contain any face cards, Ferris Wheel will default to Jacks.
+If your deck will contain non-rank cards, such as Stone cards, Lightning will default to Ace.
 
 ## Strategy
 
-This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the high price tag of $6, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
-
-Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
-
-With Paredolia, Ferris Wheel will completely open up and trigger on any available rank in your deck, since every rank will be considered a face card.
+asdf
 
 ## Synergies
 
