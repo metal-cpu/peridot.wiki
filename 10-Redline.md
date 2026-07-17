@@ -49,4 +49,4 @@ asdf
 
 ## Trivia
 
-* Originally, this Joker was to have a 1 in 21 chance for a scoring 7 to create a Spectral card.
+* Originally this Joker was to give +99 Chips and +9 Mult for every played 9.  A need for a rebalance was very quickly discovered.
