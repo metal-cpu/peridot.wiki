@@ -16,7 +16,7 @@ If your deck will not contain any face cards, Ferris Wheel will default to Jacks
 
 ## Strategy
 
-This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the high price tag of $6, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
+This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the higher-than-average price tag of $6 for a Common Joker, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
 
 Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
 
