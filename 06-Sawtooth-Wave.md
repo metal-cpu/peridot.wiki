@@ -12,6 +12,8 @@
 
 Sawtooth Wave gives +4 Mult every time a chosen rank is played per hand.  Instead of always starting at 2 and working up by one rank in an independently systematic fashion and regardless of deck construction, the rank starts at the lowest-available rank in your deck.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck which may not necessarily be an Ace.
 
+If your deck consists of cards of no rank (ex.: Stone cards), Sawtooth Wave will default to rank of 2.
+
 ## Strategy
 
 Deck-fixing is a strength of this Joker.  As for an example, if you successfully remove all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Then after the trimming of cards, copying and duplicating the existing ranks in your deck can further improve scoring potential by making Sawtooth ranks more plentiful while cycling through the ranks faster.
