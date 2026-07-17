@@ -89,4 +89,4 @@ Be familiar with the ranks currently in your deck when you have Sawtooth.  Consi
 
 ## Trivia
 
-* The Joker artwork is of the screen of an oscilloscope showing a reasonably-clean sawtooth wave of some period and frequency.
+* The Joker artwork is of the screen of an oscilloscope showing a reasonably-clean sawtooth wave of some steady frequency and amplitude.
