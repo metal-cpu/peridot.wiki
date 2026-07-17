@@ -18,7 +18,7 @@ Deck-fixing is a strength of this Joker.  As for an example, if you successfully
 
 Keep an eye on what rank Sawtooth is on by checking the Joker description field often, since _rank increments every hand_, not every round.
 
-Be familiar with the ranks currently in your deck when you have Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks towards the guarantee of hitting the rank you need in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits what you want.
+Be familiar with the ranks currently in your deck when you have Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks in a predictable manner (instead of randomly) towards the guarantee of hitting the rank you need in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits what you want.
 
 ## Synergies
 
