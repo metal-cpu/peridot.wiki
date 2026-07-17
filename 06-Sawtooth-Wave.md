@@ -77,7 +77,7 @@ Be familiar with the ranks currently in your deck when you have Sawtooth.  Consi
 ### Blinds
 
 * Cerulean Bell
-   * May force a different rank to be played and complicate 
+   * May force a different rank to be played and complicate any pre-existing setup with Sawtooth.
 
 * The Manacle
    * -1 hand size can possibly limit the chances of drawing a Sawtooth rank during the round.
