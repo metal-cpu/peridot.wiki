@@ -6,7 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/08af5a90-f416-4cd3-9beb-928b3230c1e9" /><br> <kbd>Buy Price: $6</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Redline** is an Uncommon Chips & Additive Mult Joker that gives +9 Chips and +9 Mult for every played and scored 9.
+**Redline** is an Uncommon Chips & Additive Mult Joker that gives +9 Chips and +9 Mult for every played 8 or 9.
 
 ## Overview
 
