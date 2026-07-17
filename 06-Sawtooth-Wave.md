@@ -48,12 +48,12 @@ Be familiar with the ranks currently in your deck when you have Sawtooth.  Consi
 * Arcana Packs
    * Hanged Man, Death, and Strength cards are great for deck-fixing around Sawtooth Wave.
 
-## Vouchers
+### Vouchers
 
 * Paintbrush and Palette
    * Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
 
-## Consumables
+### Consumables
 
 * Death and Strength
    * Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
