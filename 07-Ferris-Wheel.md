@@ -6,7 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $6</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Played</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand played containing a scoring randomly-determined face card.  Face card changes every round.
+**Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand played with a randomly-determined scoring face card.  Face card changes every round.
 
 ## Overview
 
