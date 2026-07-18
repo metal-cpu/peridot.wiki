@@ -8,10 +8,6 @@
 
 **Redline** is an Uncommon Chips & Additive Mult Joker that gives +9 Chips and +9 Mult for every played 8 or 9.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
