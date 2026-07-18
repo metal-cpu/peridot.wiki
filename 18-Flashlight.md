@@ -8,12 +8,6 @@
 
 **Flashlight** is a Rare Multiplicative Mult Joker which makes each played [rank] of [suit] gain X0.1 Mult and score accumulated Xmult.  Starts with x1 Mult. Card is randomly determined every round.
 
-Card changes every round
-
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
