@@ -8,10 +8,6 @@
 
 **Dart Board** is an Uncommon Economy Joker that gives $4 for every playing card destroyed.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
