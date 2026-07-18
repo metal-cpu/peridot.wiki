@@ -6,15 +6,13 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +$</kbd> <kbd>Activation: On Played</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Coin Ship** is a Common Economy Joker.  It provides $1 on every hand played.
-
-## Overview
-
-Coin Ship gives the player $1 for playing any hand, even if the hand consists of one or more debuffed playing cards.
+**Coin Ship** is a Common Economy Joker which gives $1 every played hand.
 
 ## Strategy
 
 Be ready to play lots of minimal-scoring hands to farm money from Coin Ship and to make the best use of this Joker.  One-shotting blinds (if playing anything other than The Needle) makes Coin Ship rather weak compared to with other Economy Jokers such as Mail-In Rebate and Golden Joker.  One-shot blinds with Coin Ship in your Joker slot if necessary.
+
+Coin Ship gives the player $1 for playing any hand even if the hand consists of one or more debuffed playing cards.
 
 Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net you a lot of money.  Also, this setup is extremely useful while playing against The Tooth, as Coin Ship can counter some or all of the dollars lost right after you start playing your hands.
 
