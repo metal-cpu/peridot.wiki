@@ -8,10 +8,6 @@
 
 **Rising Tide** is an Uncommon Additive Mult Joker which adds the number of times the most played poker hand has been played in the current run to Mult.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
