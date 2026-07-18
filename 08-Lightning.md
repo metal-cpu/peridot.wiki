@@ -8,10 +8,6 @@
 
 **Lightning** is an Uncommon Multiplicative Mult Joker in which the first played randomly-selected rank gives X2 Mult when scored.  Rank changes every round.
 
-## Overview
-
-Lightning will randomly select a rank from your current deck composition and score X2 Mult on every scored card with that rank in the same round.  When a new round begins, Lightning will reassess your deck and randomly choose again the rank.
-
 If your deck will contain non-rank cards, such as Stone cards, Lightning will default to Ace.
 
 ## Strategy
