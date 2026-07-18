@@ -6,13 +6,11 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c</kbd> <kbd>Activation: On Played</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Tangent Line** is a Common Additive Chips Joker.  It gains +5 Chips when the current played hand differs from the previous hand played.
-
-## Overview
-
-The +5 Chips gain will only trigger if you don't play the same card hand twice in a row.  The easiest way to tell which card hand was played last is to take a peek at the joker description window (by hovering your cursor/mouse over Tangent Line).
+**Tangent Line** is a Common Additive Chips Joker which gains +5 Chips if the next played poker hand is not the previous hand.
 
 ## Strategy
+
+The +5 Chips gain will only trigger if you don't play the same card hand twice in a row.  The easiest way to tell which card hand was played last is to take a peek at the joker description window (by hovering your cursor/mouse over Tangent Line).
 
 Pick two different card hands to play every other hand, and Tangent Line will do you good.  The card hands which are among the most easy to draw per hand are the lower-tier, such as High Card, Pair, Two-Pair, and Three-of-a-Kind.
 
