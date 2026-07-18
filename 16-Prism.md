@@ -8,10 +8,6 @@
 
 **Prism** is a Rare Effect Joker which creates a random Spectral card after beating a Boss Blind.  There must be room in your Consumable slot.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
