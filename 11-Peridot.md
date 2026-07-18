@@ -8,10 +8,6 @@
 
 **Peridot** is an Uncommon Multiplicative Mult Joker that gives X1.5 Mult for every played 6 or 7.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
