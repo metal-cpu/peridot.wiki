@@ -8,10 +8,6 @@
 
 **Standing Ovation** is an Uncommon Retriggering Joker that retriggers all played cards of a randomly-determined suit.  Suit changes every round.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
