@@ -51,4 +51,4 @@ asdf
 
 ## Trivia
 
-* The meaning of the joker's artwork focuses around the aspect of discovery and knowledge/relics/treasure found while exploring some poorly-lit area, such as a cave, while using a flashlight.
+* The meaning of the joker's artwork focuses around the aspect of discovery and knowledge/relics/treasure gain while exploring some poorly-lit area, such as a cave, while using a flashlight.
