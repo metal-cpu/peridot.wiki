@@ -8,11 +8,6 @@
 
 **Golden Eagle** is a Rare Multiplicative Mult Joker which gains X0.1 Mult per played Gold card.  Starts at X1 Mult.
 
-
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
