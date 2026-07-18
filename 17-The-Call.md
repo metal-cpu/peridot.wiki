@@ -49,4 +49,4 @@ asdf
 
 ## Trivia
 
-* The original name of this Joker was "Call of the Wild" before the name was shortened and changed to "The Call".
+* The original name of this Joker was "Call of the Wild".  The name was then shortened and changed to "The Call".
