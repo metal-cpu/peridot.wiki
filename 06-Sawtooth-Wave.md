@@ -6,13 +6,9 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Sawtooth Wave** is a Common Additive Mult Joker that gives +4 Mult per scored randomly-determined rank. Rank increments every hand and resets after highest rank.
+**Sawtooth Wave** is a Common Additive Mult Joker that gives +4 Mult per scored randomly-determined rank. Rank increments every hand and resets after the highest rank in your deck.
 
-## Overview
-
-Sawtooth Wave gives +4 Mult every time a chosen rank is played per hand.  Instead of always starting at 2 and working up by one rank in an independently systematic fashion and regardless of deck construction, the rank starts at the lowest-available rank in your deck.  The rank is evaluated and determined based on your current deck at the time shortly after you complete a hand play.  The rank resets after reaching the highest-ranked card in your deck which may not necessarily be an Ace.
-
-If your deck consists of cards of no rank (ex.: Stone cards), Sawtooth Wave will default to rank of 2.
+If your deck entirely consists of cards of no rank (ex.: Stone cards), Sawtooth Wave will default to rank of 2.
 
 ## Strategy
 
