@@ -8,10 +8,6 @@
 
 **Afterimage** is a Rare Effect Joker which creates a Negative Fool card when Blind is selected, -1 hand each round.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
