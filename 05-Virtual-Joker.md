@@ -6,15 +6,11 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $5</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +c +m</kbd> <kbd>Activation: On Held</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Virtual Joker** is a Common Chips & Additive Mult Joker that provides +25 Chips and +5 Mult on every 5 held in hand.
-
-## Overview
-
-Virtual Joker activates on one particular rank held in hand, the 5, and does not trigger in played 5s, regardless if they score or not.
-
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
+**Virtual Joker** is a Common Chips & Additive Mult Joker in which each 5 held in hand gives +25 Chips and +5 Mult.
 
 ## Strategy
+
+The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
 
 The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
