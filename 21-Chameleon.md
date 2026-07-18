@@ -6,12 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /><br> <kbd>Buy Price: $8</kbd> <kbd>Sell Price: $4</kbd><br><kbd>Type: Xm</kbd> <kbd>Activation: Indep.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Chameleon** is a Rare Multiplicative Mult Joker which adds X0.1 Mult for every scorable card in your full deck with a randomly-determined suit. Suit changes every hand.  Starts with X1 Mult
-
-
-## Overview
-
-asdf
+**Chameleon** is a Rare Multiplicative Mult Joker which adds X0.1 Mult for every scorable card in your full deck with a randomly-determined suit. Suit changes every hand.  Starts with X1 Mult.
 
 ## Strategy
 
