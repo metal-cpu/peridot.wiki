@@ -8,11 +8,6 @@
 
 **Sea Lion** is a Rare Multiplicative Mult Joker which makes the first played card with any seal give X2 Mult when scored.
 
-
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
