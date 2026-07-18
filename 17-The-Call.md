@@ -8,10 +8,6 @@
 
 **The Call** is a Rare Multiplicative Mult Joker which makes each Wild card held in hand give X2 Mult.
 
-## Overview
-
-asdf
-
 ## Strategy
 
 asdf
