@@ -12,14 +12,18 @@ If your deck will contain non-rank cards, such as Stone cards, Lightning will de
 
 ## Strategy
 
-asdf
+Deck-fixing is key to long-term use and strength of Lightning.  With removal of ranks from your deck, the likelihood of Lightning landing on your preferred rank increases.
 
 ## Synergies
 
 ### Decks
 
+* Abandoned Deck
+  * The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
 
 ### Poker Hands
+
+* Any poker hand can benefit from Lighting.
 
 
 
