@@ -16,19 +16,35 @@ This Joker is easy to use very early on and can be more forgiving if, for exampl
 
 Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
 
-With Paredolia, Ferris Wheel will completely open up and trigger on any available rank in your deck, since every rank will be considered a face card.
+Ferris Wheel together with Paredolia will completely open up and trigger on any available rank in your deck, since every rank will be considered a face card.
 
 ## Synergies
 
 ### Decks
 
+* Erratic Deck
+  * You may get a deck with lots of face cards to help build up Ferris Wheel faster than with a normal deck.
 
 ### Poker Hands
 
-
+* Any hand which contains a scoring face card will benefit from Ferris Wheel.
 
 ### Jokers
 
+* Paredolia
+  * Since Paredolia will make every ranked card in your deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for mult gain, from 2 to Ace.
+
+* Photograph, Midas Mask, Business Card
+  * Having jokers that trigger on played and scored face cards will help grow Ferris Wheel's mult.
+
+* DNA
+  * Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
+
+* Splash
+  * Splash will allow you to play and score a face card in an otherwise non-scoring fashion in order to built mult.
+
+* Shortcut
+  * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow mult faster.
 
 ### Booster Packs
 
@@ -44,8 +60,20 @@ With Paredolia, Ferris Wheel will completely open up and trigger on any availabl
 
 ## Anti-Synergies
 
+## Decks
+* Abandoned Deck
+  * The complete lack of face cards will make Ferris Wheel useless (unless with Paredolia).
+
 ### Jokers
 
+* Ride the Bus
+  * Completely discourages playing face cards.
+
+* Faceless Joker
+  * Encourages discarding face cards, making building Ferris Wheel difficult with even more limited face cards to play.
+
+* Baron
+  * The avoidance of Kings will make building Ferris Wheel just slightly more difficult, especially when Ferris Wheel is on Kings.
 
 ### Blinds
 
