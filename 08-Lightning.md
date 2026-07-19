@@ -47,4 +47,4 @@ asdf
 
 ## Trivia
 
-* The concept of Ferris Wheel as a Jokers comes from seeing many _faces_ of people riding on and standing in line to enjoy the Ferris wheels found in amusement parks worldwide.
+* The naming of the joker and its given effect comes from the idiom and myth "lightning never strikes twice in the same place", i.e. the random selection of rank (place) per round assigned the X2 Mult trigger (lightning strike).
