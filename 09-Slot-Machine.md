@@ -12,7 +12,7 @@
 
 asdf
 
-The overall function of when Slot Machine hits is the following:
+The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
     * a 3 out of 7 chance for a Planet card
     * a 3 out of 7 chance for a Tarot card
