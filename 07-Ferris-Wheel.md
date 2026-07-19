@@ -75,6 +75,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 * Baron
   * The avoidance of Kings will make building Ferris Wheel just slightly more difficult, especially when Ferris Wheel is on Kings.
 
+* Reserved Parking
+  * This joker encourages holding any face cards instead of playing them.
+
 ### Blinds
 
 ## Trivia
