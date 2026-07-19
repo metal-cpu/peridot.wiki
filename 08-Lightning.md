@@ -39,6 +39,8 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Consumables
 
+* Ouija
+  * If the hand size hit can be taken without issue, more of a single rank is a good thing for Lightning.
 
 ### Blinds
 
