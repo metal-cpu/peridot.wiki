@@ -14,9 +14,9 @@ asdf
 
 The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
-    * a 3 out of 7 chance for a Planet card
-    * a 3 out of 7 chance for a Tarot card
-    * a 1 out of 7 chance for a Spectral card
+    * a 3 out of 7 chance (~42.8%) for a Planet card
+    * a 3 out of 7 chance (~42.8%) for a Tarot card
+    * a 1 out of 7 chance (~14.3%) for a Spectral card
 
 So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Tarot card, or ~3.5% chance for a Spectral card (adding up to 25%).  Depending on the situation, chancing for gaining Spectral cards via Slot Machine can be a powerful strategy, since Spectral cards are powerful themselves.
 
