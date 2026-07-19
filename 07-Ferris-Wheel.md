@@ -46,17 +46,19 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 * Shortcut
   * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow mult faster.
 
-### Booster Packs
-
-
-### Vouchers
-
-
+* Triboulet
+  * If Ferris Wheel lands on either a King or a Queen, both Ferris Wheel and Triboulet will trigger.
 
 ### Consumables
 
+* Strength
+  * Convert 10s to Jacks so that Ferris Wheel will have an increased chance to hit Jacks.
 
-### Blinds
+* Hanged Man
+  * Trim any non-face cards to make face cards more easily drawable.
+
+* Death
+  * Change non-face cards to face cards.
 
 ## Anti-Synergies
 
@@ -79,6 +81,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
   * This joker encourages holding any face cards instead of playing them.
 
 ### Blinds
+
+* The Plant
+  * Ferris Wheel will not be able to grow mult when all face cards are debuffed.
 
 ## Trivia
 
