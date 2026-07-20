@@ -16,13 +16,18 @@ asdf
 
 ### Decks
 
+* Zodiac Deck
+   * Increased amount of Tarot cards appearing in the shop means more chances to get the Devil card to convert a card into a Gold card.
 
 ### Poker Hands
 
-
+* Poker hands that allow multiple Gold cards to be played in one hand, such as Straghts, Flushes, etc., greatly benefit from Golden Eagle.
 
 ### Jokers
 
+* Midas Mask
+   * This joker, if positioned to the left of Golden Eagle, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
+   * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
 ### Booster Packs
 
