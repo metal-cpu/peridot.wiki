@@ -28,22 +28,22 @@ Five-card hands benefit with having the card with the seal positioned last in th
 ### Jokers
 
 * Hanging Chad
-   * asdf
+   * The playing card in the first position of the playing hand must be with a seal for it to be triggered twice more for powerful scoring potential.
 
-* Retrigger Jokers such as Dusk, Seltzer, Standing Ovation, etc.
-   * asdf
-
-### Booster Packs
-
+* Jokers that retrigger on scoring cards such as Dusk, Seltzer, Standing Ovation, etc.
 
 ### Vouchers
 
-
+* Omen Globe
+   * Chances of seal-applying cards as well as Cryptid can appear in booster packs.
 
 ### Consumables
 
+* Deja Vu, Medium, Talisman, Trance 
+   * Add seal cards to your deck so that Sea Lion will need less discards to find a seal card to trigger.
 
-### Blinds
+* Cryptid
+   * Make copies of seal cards already in your deck.
 
 ## Anti-Synergies
 
