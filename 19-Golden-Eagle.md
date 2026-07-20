@@ -14,8 +14,8 @@ Have at least a couple of Gold cards in your deck before acquiring Golden Eagle.
 
 A tremendously powerful setup with Golden Eagle is the following:
   * [Midas Mask*] [Golden Eagle*] [Vampire*] [Paredolia+]  [Any Joker+]
-    * * means these jokers must be positioned in that very order
-    * + means these jokers can be positioned anywhere in any order
+    * \* means these jokers must be positioned in that very order
+    * \+ means these jokers can be positioned anywhere in any order
 
 ## Synergies
 
