@@ -16,32 +16,49 @@ asdf
 
 ### Decks
 
+* Checkered Deck
+  * Since Chameleon will only switch between Hearts and Spades per hand, Xmult will be higher at X3.6 instead of X2.3 on a normal deck.
+
+* Erratic Deck
+  * May have a tremendous imbalance of suits that would make playing Chameleon on a certain suit a target strategy.
 
 ### Poker Hands
 
-
+* All poker hands benefit from Chameleon.
 
 ### Jokers
 
+* Smeared Joker
+  * Chameleon will register each individual suit as a combination of two suits' worth of cards and give X3.6 mult.
+
+* Certificate
+  * More cards added to the deck means stronger Xmult hits on certain suits.
+
+* Cartomancer
+  * Increases the chances of getting suit-changing, Lovers, or Death Tarot cards for on-the-fly suit manipulation.
 
 ### Booster Packs
 
-
-### Vouchers
-
-
+* Standard Pack
+  * Adding more cards can increase Xmult of that card's particular suit.
 
 ### Consumables
 
+* Star, Moon, Sun, World
+  * Suit-changing Tarot cards can strengthen Chameleon when you need to in order to increase Xmult.
 
-### Blinds
+* Lovers
+  * A Wild card adds one of every suit to Chameleon's Xmult calculation, making all of Chameleon's suit hits stronger.
 
 ## Anti-Synergies
 
-### Jokers
-
-
 ### Blinds
+
+* The Club, The Goad, The Window, The Head
+  * Debuffing a suit of which Chameleon happens to be on that hand will drive its Xmult down to the base X1 mult.  Smeared will amplify that effect by including the accompanying suit.  And any Wild cards will be completely debuffed, driving Chameleon's Xmult across all suits down.
+
+* The Pillar
+  * Xmult will be reduced accordingly based on the suits of the cards played previously this ante.  A good strategy is to check for this Boss Blind before playing Small Blind of the same ante and try to limit play to mostly one suit, touching other suits rarely.
 
 ## Trivia
 
