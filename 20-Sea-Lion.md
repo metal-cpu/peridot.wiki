@@ -12,7 +12,9 @@
 
 Once you have at least one playing card with a seal (or undoubtedly if you're playing on Ghost Deck), Sea Lion can be your go-to source of really good Xmult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and you will have a strong High Card build in the works.
 
-Five-card hands benefit with having the card with the seal positioned last in the card scoring triggers.
+Apply seals to particular ranks for versatility.  Put Blue or Red Seals on: 5s if with Virtual Joker, Queens if with Shoot The Moon, or Kings if with Baron.  This way when you have mutiple sealed cards, you can play one while you can leave the others held in hand for their Joker's respective effects to trigger.  Put Gold seals on other high-rank cards, while Purple seals can go to lower-ranks or those you don't mind discarding on a regular basis in your current run.
+
+Five-card hands benefit with having the card with the seal positioned last in the card-scoring triggers.
 
 ## Synergies
 
@@ -20,6 +22,9 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 * Ghost Deck
   * This deck will make Deja Vu, Medium, Talisman, and Trance more easily available for making cards with seals.
+
+* Abandoned Deck
+  * The reduced amount of cards in the deck will allow any sealed card to appear more frequently and with less work.
 
 ### Poker Hands
 
@@ -30,7 +35,7 @@ Five-card hands benefit with having the card with the seal positioned last in th
 * Hanging Chad
    * The playing card in the first position of the playing hand must be with a seal for it to be triggered twice more for powerful scoring potential.
 
-* Jokers that retrigger on scoring cards such as Dusk, Seltzer, Standing Ovation, etc.
+* Jokers that retrigger on scoring cards such as Dusk, Seltzer, Standing Ovation, etc., can also retrigger Sea Lion.
 
 ### Vouchers
 
@@ -43,14 +48,14 @@ Five-card hands benefit with having the card with the seal positioned last in th
    * Add seal cards to your deck so that Sea Lion will need less discards to find a seal card to trigger.
 
 * Cryptid
-   * Make copies of seal cards already in your deck.
+   * Make copies of sealed cards already in your deck.
 
 ## Anti-Synergies
 
-### Jokers
-
-
 ### Blinds
+
+* The Pillar
+   * Unless supplied with countless amounts of sealed cards from Certificate, playing the Small and Big Blinds with the relatively few sealed cards in the deck will be debuffed here.
 
 ## Trivia
 
