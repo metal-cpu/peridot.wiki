@@ -10,19 +10,28 @@
 
 ## Strategy
 
-asdf
+Once you have at least one playing card with a seal (or undoubtedly if you're playing on Ghost Deck), Sea Lion can be your go-to source of really good Xmult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and you will have a strong High Card build in the works.
+
+Five-card hands benefit with having the card with the seal positioned last in the card scoring triggers.
 
 ## Synergies
 
 ### Decks
 
+* Ghost Deck
+  * This deck will make Deja Vu, Medium, Talisman, and Trance more easily available for making cards with seals.
 
 ### Poker Hands
 
-
+* All poker hands can benefit from Sea Lion.
 
 ### Jokers
 
+* Hanging Chad
+   * asdf
+
+* Retrigger Jokers such as Dusk, Seltzer, Standing Ovation, etc.
+   * asdf
 
 ### Booster Packs
 
