@@ -10,7 +10,12 @@
 
 ## Strategy
 
-asdf
+Have at least a couple of Gold cards in your deck before acquiring Golden Eagle.  This way you should guarantee one played Gold card per round to help Golden Eagle grow.
+
+A tremendously powerful setup with Golden Eagle is the following:
+  * [Midas Mask*] [Golden Eagle*] [Vampire*] [Paredolia+]  [Any Joker+]
+    * * means these jokers must be positioned in that very order
+    * + means these jokers can be positioned anywhere in any order
 
 ## Synergies
 
