@@ -37,6 +37,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 * Photograph, Midas Mask, Business Card
   * Having jokers that trigger on played and scored face cards will help grow Ferris Wheel's mult.
 
+* Smiley Face
+  * Encourages playing more face cards for the +5 Mult and the chance for the mult gain for Ferris Wheel.
+
 * DNA
   * Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
 
