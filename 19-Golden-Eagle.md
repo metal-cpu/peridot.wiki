@@ -26,7 +26,7 @@ asdf
 ### Jokers
 
 * Midas Mask
-   * This joker, if positioned to the left of Golden Eagle, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
+   * This joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
    * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
 ### Booster Packs
