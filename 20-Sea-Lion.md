@@ -35,7 +35,7 @@ Five-card hands benefit with having the card with the seal positioned last in th
 ### Vouchers
 
 * Omen Globe
-   * Chances of seal-applying cards as well as Cryptid can appear in booster packs.
+   * Spectral cards appearing in booster packs can contain Deja Vu, Medium, Talisman, and Trance cards..
 
 ### Consumables
 
