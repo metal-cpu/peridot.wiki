@@ -27,8 +27,13 @@ asdf
 ### Jokers
 
 * Blueprint and Brainstorm
-
    * The copy jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
+
+* Driver's License, Vampire
+   * These jokers can turn any cards with editions and/or enhancements from certain Spectral cards into Xmult growth and a powerful endgame strategy.
+
+* Perkeo
+   * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve your play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
 
 ### Booster Packs
 
