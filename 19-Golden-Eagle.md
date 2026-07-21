@@ -22,7 +22,7 @@ In the above scenario with all 5 Jokers, play any of your 5 cards, regardless of
 
 1. Midas Mask will turn any card to Gold (if not Gold already).
 2. Golden Eagle will grow by X0.5 mult due to sensing all 5 Gold cards played.
-3. Vampire will then remove the Gold card enhancements on each of the 5 played cards, and will also grow by X0.5 mult.
+3. Vampire will then remove the Gold card enhancements on each of the 5 played cards and will also grow by X0.5 mult.
 
 The side effect of this build is there will be hardly if any Gold cards to keep held for the end-of-round $3 trigger.
 
