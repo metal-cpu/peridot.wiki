@@ -33,7 +33,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Poker Hands
 
-* Any poker hand can benefit from Flashlight.
+* Flush Fives is the most ideal hand to play.
 
 ### Jokers
 
