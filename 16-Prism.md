@@ -24,6 +24,10 @@ asdf
 
    * Starting the deck with the Crystal Ball will give the player an extra Consumable slot to hold more Spectral cards that can be used in a pinch.
 
+* Anaglyph Deck
+
+  * Only if raw scoring potential from other jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
+
 ### Jokers
 
 * Blueprint and Brainstorm
@@ -31,6 +35,11 @@ asdf
 
 * Driver's License, Vampire
    * These jokers can turn any cards with editions and/or enhancements from certain Spectral cards into Xmult growth and a powerful endgame strategy.
+
+* Throwback
+   * This joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
+
+* Enhancement-type Jokers such as Golden Ticket, Steel Joker, Lucky Cat, Glass Joker, Stone Joker, and Golden Eagle will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 * Perkeo
    * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve your play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
@@ -40,19 +49,21 @@ asdf
 
 ### Vouchers
 
+* Crystal Ball
 
+   * The extra consumable slot can be very essential to ensure Prism triggers the Spectral card.
 
-### Consumables
+* Hieroglyph and Petroglyph
 
-
-### Blinds
+   * The extra antes each offer will guarantee Prism will trigger more times, but care must be taken since these vouchers reduce hands and discards, respectively.
 
 ## Anti-Synergies
 
-### Jokers
+### Decks
 
+* Nebula Deck
 
-### Blinds
+  * The -1 Consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty Consumable slot in order to function.
 
 ## Trivia
 
