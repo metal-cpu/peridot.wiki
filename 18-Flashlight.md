@@ -25,6 +25,9 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 * Abandoned Deck
    * 40 cards in the deck will ensure you find your Flashlight card without hopefully expending all your discards.
 
+* Checkered Deck
+   * Having essentially two of each card can make finding the card Flashlight is on easier.
+
 * Erratic Deck
   * The most favorable decks that can come out of Erratic are those that completely lack a rank or two.
 
@@ -66,9 +69,17 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Jokers
 
+* Hologram
+  * This joker encourages adding cards which will make finding Flashlight's card more difficult.
 
+* Certificate
+  * Every round a new card is added making searching for the chosen card harder.
 
 ### Blinds
+
+* The Water
+
+   * Starting with 0 discards means only having a couple of junk hands to play towards finding the chosen card. 
 
 ## Trivia
 
