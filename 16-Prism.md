@@ -16,13 +16,19 @@ asdf
 
 ### Decks
 
+* Black Deck
 
-### Poker Hands
+   * The +1 joker slot will allow Prism to take over the extra joker slot without compromising the scoring effectiveness of the other 5 slots.  Also, selling any unneeded Spectral cards after a Boss Blind can help very slightly mitigate the inherent poor early-game economy aspect of the deck.
 
+* Magic Deck
 
+   * Starting the deck with the Crystal Ball will give the player an extra Consumable slot to hold more Spectral cards that can be used in a pinch.
 
 ### Jokers
 
+* Blueprint and Brainstorm
+
+   * The copy jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
 
 ### Booster Packs
 
