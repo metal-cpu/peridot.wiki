@@ -43,24 +43,37 @@ The side effect of this build is there will be hardly if any Gold cards to keep 
    * This joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
    * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
+* Golden Ticket
+  * Incentivizes playing Gold cards to get $4 per played Gold card and mult gain.
+
 ### Booster Packs
 
+* Standard Packs
+   * Gold cards can possibly be found in Standard Packs.  Gold cards with editions are especially worth looking for.
 
 ### Vouchers
 
-
+* Tarot Merchant / Tycoon
+   * Increases the amount of Devil cards appearing with some decrease in Jokers appearing in the shop.
 
 ### Consumables
 
-
-### Blinds
+* Devil
+   * Buy them as soon as you see them.  Keep one and a Fool card if possible before the next blind begins.
 
 ## Anti-Synergies
 
 ### Jokers
 
+* Vampire
+
+  * Unless with Midas Mask, Vampire will remove any enhancement on played cards, possibly making Golden Eagle growth difficult.
 
 ### Blinds
+
+* The Pillar
+
+  * Played Gold cards in the Small and Big Blinds will be debuffed here.
 
 ## Trivia
 
