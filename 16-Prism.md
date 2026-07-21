@@ -10,7 +10,11 @@
 
 ## Strategy
 
-asdf
+It is recommended to wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your Consumable slot.
+
+Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  
+
+Any unneeded Spectral cards can be sold 
 
 ## Synergies
 
