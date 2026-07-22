@@ -24,7 +24,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Poker Hands
 
-* The key to Rising Tide is to play one same hand consistently for optimal growth (High Card, Pair, or Flushes if on Checkered Deck).  As a result, in situations where playing a different hand will make sense, the mult growth 
+* The key to Rising Tide is to play one same hand consistently for optimal growth (High Card, Pair, or Flushes if on Checkered Deck).  As a result, in situations where playing a different hand will make sense, the mult growth will be shared across *every* single poker hand.
 
 ### Jokers
 
