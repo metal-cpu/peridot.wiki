@@ -14,7 +14,7 @@ A guaranteed Spectral card without any more conditions other than beating a Boss
 
 This joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since they encourage skipping blinds, you'll get to Boss Blinds quicker which will make Prism trigger sooner.
 
-You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your Consumables.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.
+You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your Consumables.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  A Negative Prism should be an insta-grab.
 
 Any unneeded Spectral cards can be sold for $2 for a tiny amount of money generation every now and then.
 
