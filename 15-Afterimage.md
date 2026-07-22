@@ -35,33 +35,85 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
    * All poker hands benefit from Afterimage.
 
-
 ### Jokers
+
+* Burglar
+
+   * Add three extra hands, offsetting the -1 hand penalty of this Joker at the cost of no discards.
 
 * Drunkard
 
   * The extra discard can somewhat help offset the hand size penalty by affording the player one more chance at seeing more cards.
 
-* Planet- and Tarot-generating Jokers such as 8-Ball, Cartomancer, Vagabond, and Slot Machine 
+* Planet- and Tarot-generating Jokers such as 8-Ball, Cartomancer, Vagabond, and Slot Machine
 
-### Booster Packs
-
+  * Will offer more choices sooner for what to use the Negative Fool on.
 
 ### Vouchers
 
+* Grabber and Nacho Tong
 
+  * The permanent +1 hand improvement from each can offset the -1 hand penalty.
+
+* Antimatter
+
+   * Adding a decent joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
 
 ### Consumables
 
+* All Planet and Tarot cards can benefit from Afterimage.
 
-### Blinds
+* Deja Vu
+
+   * Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
 
 ## Anti-Synergies
 
+## Decks
+
+* Black Deck
+
+   * Black Deck makes it difficult to use Afterimage on, as its -1 hand per round penalty means players will only have 2 hands to beat each blind.
+
 ### Jokers
 
+* Scaling Jokers such as Green Joker, Supernova, Runner, Square Joker, Ride the Bus, Spare Trousers, Obelisk, Tangent Line, Ferris Wheel, Rising Tide, Flashlight, and Golden Eagle.
+
+   * All of these Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
+
+* Vagabond, Space Joker
+
+   * These jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
+
+* Card Sharp
+
+  * Will activate one less time.
+
+* Loyalty Card
+
+  * Becomes harder to activate.
+
+* Troubadour
+
+  * Though the extra hand size is helpful, the extra -1 hand penalty can be too much of a risk, especially during advanced stakes.
+
+### Tags
+
+* Handy Tag
+
+  * Handy Tag will give less money.
+
+### Vouchers
+
+* Hieroglyph
+
+   * Since this voucher gives an additional -1 hand, Hieroglyph should be avoided if Afterimage is essential and long-term to the current Joker build.
 
 ### Blinds
+
+* The Water
+
+   * The 0 discards may great limit options for building a decent poker hand with Afterimage.
 
 ## Trivia
 
