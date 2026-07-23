@@ -20,8 +20,12 @@ asdf
 ### Poker Hands
 
 
-
 ### Jokers
+
+* 8-Ball
+
+* Fibonacci
+
 
 
 ### Booster Packs
