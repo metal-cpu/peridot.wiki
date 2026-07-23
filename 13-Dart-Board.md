@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Dart Board is ideal during major deck-fixing actions.  As you tailor your deck by way of Hanged Man or other card-destroying methods, this joker will reward you for your efforts nicely.  And Dart Board should encourage you to make and play Glass cards frequently, as a Glass card break is made "less tragic".
+Dart Board is ideal during major deck-fixing actions and with Glass cards.  As you tailor your deck by way of Hanged Man or other card-destroying methods, this joker will reward you for your efforts nicely.  And Dart Board should encourage you to make and play Glass cards frequently, as a Glass card break is made "less tragic".
 
 A destroyed playing card without any enhancement or editions at $4 per destroyed card basically pays for that very card and much more.
 
@@ -20,40 +20,60 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 * Zodiac Deck
 
+   * Zodiac Deck may make desirable Tarot cards appear frequently in the shop, such as Hanged Man and Justice.
+
 ### Poker Hands
 
 * Since Dart Board works independently of hand play, all poker hands equally benefit from Dart Board, as long as they can include at least one Glass card for the chance to break after play,
 
 ### Jokers
 
-* Tarot-generating Jokers
+* Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.
 
 * Glass Joker
 
+   * Glass breakage will scale Glass Joker and earn you some money too.
+
 * Sixth Sense
+
+   * Destroy a 6, get both a Spectral card and $4.
 
 * Trading Card
 
+  * Where Trading Card alone gives you $3, together with Dart Board you will make $7 total per destroyed card.
+
 * Canio
+
+  * Destroying a face card both powers up Canio and gives you some money.
+
+* Afterimage
+
+   * Use up all the saved Negative Fools to jolt up the number of Glass cards in your deck with Justice or for a huge windfall of money by way of Hanged Man especially in lower antes.
 
 ### Booster Packs
 
 
 ### Vouchers
 
-* Tarot Merchant / Tycoon
+* Tarot Tycoon
+  * Make Tarot cards even more likely to appear in the shop.  Care should be taken though, since Tycoon can likely limit the amount of Jokers appearing in the shop as a result.
 
+* Overstock Plus
+  * With 4 total shop items per reroll, the desired Tarot cards will likely increase in appearance without too much effort.
 
 ### Consumables
 
 * Hanged Man
 
-* Familar, Grim, Incantation
+  * Use a Hanged Man to unconditionally get $8 right away for two cards destroyed at once.
+
+* Familiar, Grim, Incantation
+
+  * Use a Familiar, Grim, or Incantation for an instant $4.
 
 * Immolate
 
-* Incantation
-
+  * 5 cards destroyed will net you $20 plus another $20 from Dart Board for a whopping $40 gain!
 
 ## Anti-Synergies
 
