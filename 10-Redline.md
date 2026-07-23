@@ -16,8 +16,14 @@ asdf
 
 ### Decks
 
+* Abandoned Deck
+   * asdf
+* Erratic Deck
+   * asdf
 
 ### Poker Hands
+
+* All poker hands generally benefit from Redline.  Since Redline cards are around the mid- to high-rank of cards, higher-ranking Straights do decently but not as effectively as hands that potentially play only 8s and 9s. 
 
 
 ### Jokers
