@@ -92,8 +92,6 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
    * The more cards are destroyed, the less effective Blue Joker becomes in scoring.
 
-### Blinds
-
 ## Trivia
 
 * Because the scoring in darts involves reducing a number you start out with, the Joker's triggering effect occurs when it detects a reduction of playing cards in your deck.
