@@ -12,7 +12,7 @@
 
 Try to enhance or apply editions to at least a couple of cards from all of your available suits.  This way your retriggers will net you more score and allow Standing Ovation to be useful for the long-term.
 
-Smeared Joker makes Standing Ovation look really, really good.  Or you can take things one step further: one highly-powerful but difficult deck-fixing scheme is to make your whole deck one single suit.  Standing Ovation will retrigger on every scoring card you play.  
+Look for opportunities to reduce the amount of suits your Standing Ovation chooses from per round.  Smeared Joker in one of your Joker slots will do just that.  Another way that can take some work is to completely eliminate one suit from your deck.  That way Standing Ovation has 3 instead of 4 decks to randomize out of.
 
 ## Synergies
 
@@ -29,7 +29,6 @@ Smeared Joker makes Standing Ovation look really, really good.  Or you can take 
 ### Poker Hands
 
 * Playing Flushes are Standing Ovation's strength, as they will retrigger on the chosen suit.
-
 
 ### Jokers
 
@@ -51,12 +50,9 @@ Smeared Joker makes Standing Ovation look really, really good.  Or you can take 
 
   * Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
 
-### Booster Packs
+* Chameleon
 
-
-### Vouchers
-
-
+  * Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
 
 ### Consumables
 
@@ -66,20 +62,25 @@ Smeared Joker makes Standing Ovation look really, really good.  Or you can take 
 
 * Hanged Man
 
-    * 
+    * If you're going with the deck-fixing angle, removing all of one suit will make Standing Ovation more likely to land on your desired suit for scoring.
 
 * Aura
 
+   * Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
+
 * Cryptid
+
+   * Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
 
 * Deja Vu
 
-### Blinds
+   * The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
+
+* Talisman
+
+   * Retriggering a playing card with a Gold seal can net the player $6 instead of $3.
 
 ## Anti-Synergies
-
-### Jokers
-
 
 ### Blinds
 
