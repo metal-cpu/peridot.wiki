@@ -16,13 +16,38 @@ asdf
 
 ### Decks
 
+* Checkered Deck
+
+   * Checkered Deck having only two suits will make Standing Ovation be more effective.
+
+* Erratic Deck
+
+   * Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit your desired suit sooner.
 
 ### Poker Hands
 
+* Playing Flushes are Standing Ovation's strength, as they will retrigger on the chosen suit.
 
 
 ### Jokers
 
+* Smeared Joker
+
+  * Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the joker more effective.
+
+* Hiker
+
+  * With the retriggers, each card will permanently gain another +5 chips.
+
+* Suit-based Jokers such as Bloodstone, Onyx Agate, and Greedy Joker.
+
+* Lucky Cat
+
+  * Lucky card retriggers can potentially double the amount of growth for Lucky Cat.
+
+* Glass Joker
+
+  * Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
 
 ### Booster Packs
 
@@ -33,6 +58,19 @@ asdf
 
 ### Consumables
 
+* Hierophant, Empress, Magician, Justice
+
+   * Bonus, Mult, Lucky, and Glass cards in your deck if retriggered can help you gain lots of score.
+
+* Hanged Man
+
+    * 
+
+* Aura
+
+* Cryptid
+
+* Deja Vu
 
 ### Blinds
 
