@@ -46,3 +46,4 @@ asdf
 ## Trivia
 
 * Originally this Joker was to give +99 Chips and +9 Mult for every played 9.  The +99 Chips proved to be too much, and so was changed to +9 Chips.  After much playtesting, the joker proved to be quite limiting, so playing 8s were also included.
+* The name given to this Joker in very early development was 'Rev Limiter'.
