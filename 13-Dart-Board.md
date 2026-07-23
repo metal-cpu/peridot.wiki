@@ -18,6 +18,10 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Decks
 
+* Ghost Deck
+
+   * Easier access to Spectral cards can help Dart Board earn you money.
+
 * Zodiac Deck
 
    * Zodiac Deck may make desirable Tarot cards appear frequently in the shop, such as Hanged Man and Justice.
@@ -29,6 +33,10 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 ### Jokers
 
 * Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.
+
+* Erosion
+
+   * By way of utilizing Dart Board with deck size reduction, Erosion scales up in power to help scoring.
 
 * Glass Joker
 
@@ -50,10 +58,11 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
    * Use up all the saved Negative Fools to jolt up the number of Glass cards in your deck with Justice or for a huge windfall of money by way of Hanged Man especially in lower antes.
 
-### Booster Packs
-
-
 ### Vouchers
+
+* Omen Globe
+
+   * Gives more access to Spectrals, since Omen Globe allows Spectral card to appear in Arcana Packs.
 
 * Tarot Tycoon
   * Make Tarot cards even more likely to appear in the shop.  Care should be taken though, since Tycoon can likely limit the amount of Jokers appearing in the shop as a result.
@@ -79,6 +88,9 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Jokers
 
+* Blue Joker
+
+   * The more cards are destroyed, the less effective Blue Joker becomes in scoring.
 
 ### Blinds
 
