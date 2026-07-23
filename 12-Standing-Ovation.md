@@ -10,7 +10,9 @@
 
 ## Strategy
 
-asdf
+Try to enhance or apply editions to at least a couple of cards from all of your available suits.  This way your retriggers will net you more score and allow Standing Ovation to be useful for the long-term.
+
+One highly-powerful but difficult deck-fixing scheme is to make your whole deck one single suit.  Doing so will give you Standing Ovation retriggering on every scoring card you play.  Similarly but not as difficult is to get Smeared Joker and have Standing O with a 50% chance of landing on your target suit.
 
 ## Synergies
 
