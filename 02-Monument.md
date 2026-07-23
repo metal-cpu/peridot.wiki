@@ -25,6 +25,8 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
     * Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
 * Anaglyph Deck
     * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
+* Plasma Deck
+    * Benefits from the large amount of chips, which, when balanced, greatly boost the score for the played hand.
 
 ### Poker Hands
 
