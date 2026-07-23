@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Since Peridot operates at the mid-rank range of cards, pairing a Peridot with a Chips Joker or 
+The best Joker to have with Peridot is Slot Machine, as playing 7s both score X1.5 Mult and take a chance at creating a random consumable.  And since Peridot operates at the mid-rank range of cards, having a Chips Joker, especially during the early antes, is a good idea.
 
 A long-term strategy with Peridot can include retrigger Jokers such as a Hanging Chad for played 6s and 7s along with Mime to retrigger (1) either Jokers such as Baron, Shoot The Moon, Virtual Joker, or The Call, or (2) retrigger held Blue seals to level up the winning poker hands and encourage more of their usage all the way up to ante 8. 
 
@@ -52,9 +52,10 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
   * Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
 
-### Vouchers
-
-
+* Ride the Bus
+  * accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
+* Splash
+  * allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
 
 ### Consumables
 
@@ -90,8 +91,6 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ## Anti-Synergies
 
-### Decks
-
 ### Poker Hands
 
 * Straights, Flushes, and Straight Flushes off of a standard 52-card deck will allow fewer chances to play 6s and 7s as compared to the rest of the poker hands.
@@ -105,8 +104,6 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 * Wee Joker
 
   * Clearing the deck to make more 2s will likely include clearing out 6s and 7s.
-
-### Blinds
 
 ## Trivia
 
