@@ -83,6 +83,10 @@ One highly-powerful but difficult deck-fixing scheme is to make your whole deck 
 
 ### Blinds
 
+* The Club, The Goad, The Head, The Window
+
+   * Debuffing one of the suits will make Standing Ovation less effective.
+
 ## Trivia
 
 * This Joker's name is the longest-lengthed name from all of the Jokers in the Peridot Jokers mod (16 characters including the space),  with Pi the shortest (2 characters)
