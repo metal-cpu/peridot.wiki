@@ -10,11 +10,17 @@
 
 ## Strategy
 
-asdf
+Since Peridot operates at the mid-rank range of cards, pairing a Peridot with a Chips Joker or 
+
+A long-term strategy with Peridot can include retrigger Jokers such as a Hanging Chad for played 6s and 7s along with Mime to retrigger (1) either Jokers such as Baron, Shoot The Moon, Virtual Joker, or The Call, or (2) retrigger held Blue seals to level up the winning poker hands and encourage more of their usage all the way up to ante 8. 
 
 ## Synergies
 
 ### Decks
+
+* Abandoned Deck
+
+   * Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
 
 * Erratic Deck
 
@@ -24,10 +30,11 @@ asdf
 
 * Poker hands that allow the player to play multiple 6s and 7s from the deck are the more favorable, such as High Card, Pair, Two-Pair, Three-of-a-Kind, Full House, Four-of-a-Kind, Five-of-a-Kind, Flush House, and Flush Five.
 
-
 ### Jokers
 
 * Hanging Chad
+
+  * Two more X1.5 Mult triggers on either a 6 or 7.
 
 * Slot Machine
 
@@ -35,8 +42,15 @@ asdf
 
 * Standing Ovation
 
-### Booster Packs
+  * Get one extra X1.5 Mult trigger for every 6 or 7 in your hand with the suit Standing Ovation is on.
 
+* Square Joker
+
+  * High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
+
+* Spare Trousers
+
+  * Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
 
 ### Vouchers
 
@@ -46,15 +60,33 @@ asdf
 
 * Death
 
+  * Converting more cards to either 6s or 7s will increase the amount of Peridot triggers.
+
 * Strength
+
+  * Make 5s into 6s.  If playing with Slot Machine, make 6s into 7s.
+
+* Hanged Man
+
+  * Trim out other ranks so that 6s and 7s would be easily reachable.
 
 * Aura
 
+  * The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
+
 * Cryptid
+
+  * A great way to make more 6s and 7s, especially if they're enhanced or editioned.
 
 * Deja Vu
 
+  * A red seal 6 or 7 will gain an extra X1.5 Mult trigger.
+
 ### Blinds
+
+* The Serpent
+
+   * More 6s and 7s can appear if deliberately growing the hand size during this boss blind.
 
 ## Anti-Synergies
 
@@ -69,6 +101,10 @@ asdf
 * Sixth Sense
 
   * Even though the player will get the Xmult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
+
+* Wee Joker
+
+  * Clearing the deck to make more 2s will likely include clearing out 6s and 7s.
 
 ### Blinds
 
