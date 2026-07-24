@@ -56,6 +56,10 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
   * accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
 * Splash
   * allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
+* Odd Todd
+   * Odd Todd gives +31 Chips for 7s.
+* Even Steven
+   * Even Steven gives +4 Mult for 6s.
 
 ### Consumables
 
