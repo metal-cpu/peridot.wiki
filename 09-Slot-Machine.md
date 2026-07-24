@@ -64,21 +64,39 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 ### Booster Packs
 
 
-### Vouchers
-
 
 
 ### Consumables
 
+* Death, Strength, Cryptid
+  * can make more 7s.
+* The Hanged Man
+  * can remove non-7 cards.
+* Deja Vu
+  * can apply Red Seal to 7s, allowing more chances for Slot Machine to generate Planet, Tarot, and Spectral cards.
 
-### Blinds
+### Vouchers
+
+* Crystal Ball
+  * As Slot Machine can generate more than 2 Consumables per hand, Crystal Ball is integral to getting the most value out of it.
 
 ## Anti-Synergies
 
+### Decks
+
+* Nebula Deck
+  * Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
+* Black Deck
+  * Black Deck does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate Consumables.
+
 ### Jokers
 
+* Any Joker that limits the amount of 7s that can be played, such as Half Joker, will also reduce the chances for Slot Machine to generate Consumables.
 
-### Blinds
+### Card Modifiers
+
+* Blue Seal
+   * Slot Machine may prevent the player from maximizing value from Blue Seals, especially when the consumables generate during the last hand and fill up all consumable slots.
 
 ## Trivia
 
