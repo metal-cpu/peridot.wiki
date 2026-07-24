@@ -28,11 +28,23 @@ asdf
 
 ### Jokers
 
+* Hanging Chad
+   * Hanging Chad retriggers the first scoring card in a played hand twice, giving +18 Chips and +18 Mult if the first scored card triggers Redline.
+
 * 8-Ball
+   * Playing an 8 can also have a chance at a random Tarot card.
 
 * Fibonacci
+   * Any played 8s will also trigger Fibonacci and score an additional +8 Mult.
 
+* Splash
+   * Splash allows tossing Redline cards into a poker hand that otherwise wouldn't score them for extra Chips and Mult.
 
+* Odd Todd
+   * Odd Todd gives +31 Chips for 9s.
+
+* Even Steven
+   * Even Steven gives +4 Mult for 8s.
 
 ### Booster Packs
 
