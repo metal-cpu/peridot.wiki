@@ -17,14 +17,13 @@ asdf
 ### Decks
 
 * Abandoned Deck
-   * asdf
+   * Lack of face cards and a reduced deck size will make Redline cards appear more frequently.
 * Erratic Deck
-   * asdf
+   * Erratic Deck could also contain a great number of 8s or 9s which is preferred for Redline usage.
 
 ### Poker Hands
 
 * All poker hands generally benefit from Redline.  Since Redline cards are around the mid- to high-rank of cards, higher-ranking Straights do decently but not as effectively as hands that can play only 8s and 9s (i.e. High Card, Pair, Two-Pair, etc.). 
-
 
 ### Jokers
 
@@ -37,6 +36,9 @@ asdf
 * Fibonacci
    * Any played 8s will also trigger Fibonacci and score an additional +8 Mult.
 
+* Ride the Bus
+   * Ride the Bus accumulates +Mult very easily when paired with Redline, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
+
 * Splash
    * Splash allows tossing Redline cards into a poker hand that otherwise wouldn't score them for extra Chips and Mult.
 
@@ -45,13 +47,6 @@ asdf
 
 * Even Steven
    * Even Steven gives +4 Mult for 8s.
-
-### Booster Packs
-
-
-### Vouchers
-
-
 
 ### Consumables
 
