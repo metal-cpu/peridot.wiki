@@ -10,7 +10,7 @@
 
 ## Strategy
 
-asdf
+One of the best jokers to have in your Joker slot when playing Abandoned Deck.  Since Redline cards are around the mid- to high-rank of cards, there is incentive to play 8s and 9s with 10s, Aces, and face cards so as to have a decent Chip score by card rank alone in early antes.
 
 ## Synergies
 
@@ -23,7 +23,7 @@ asdf
 
 ### Poker Hands
 
-* All poker hands generally benefit from Redline.  Since Redline cards are around the mid- to high-rank of cards, higher-ranking Straights do decently but not as effectively as hands that can play only 8s and 9s (i.e. High Card, Pair, Two-Pair, etc.). 
+* All poker hands generally benefit from Redline.  Higher-ranking Straights do decently well but not as effectively as hands that can play only 8s and 9s (i.e. High Card, Pair, Two-Pair, etc.). 
 
 ### Jokers
 
