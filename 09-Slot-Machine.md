@@ -10,7 +10,7 @@
 
 ## Strategy
 
-asdf
+Be assured as as you keep playing 7s in your deck, Slot Machine will deliver.  It is worth it to get this joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
 
 The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
@@ -24,15 +24,42 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Decks
 
+* Abandoned Deck
+   * The smaller deck size allows for 7s to be played easier.
+
+* Magic Deck
+   * The extra consumable slot is very helpful to hold useful Planet, Tarot, and Spectral cards.
+* Ghost Deck and Zodiac Deck
+   * Both decks can potentially benefit from Slot Machine thanks to Spectral and Tarot cards that allow more 7s to be created.
+* Erratic Deck
+   * This deck can benefit from Slot Machine if the deck is randomized to have lots of 7s.
+* Blue Deck
+   * Blue Deck gives an extra hand, giving Slot Machine more chances to hit.
 
 ### Poker Hands
 
-
+* Pair or Three-of-a-Kind of 7s is good to start.
+* Five-of-a-Kind or Flush Five works well once the player has a lot of 7s.
 
 ### Jokers
 
 * Peridot
   * Encourages playing 7s since they will hit X1.5 mult.
+
+* DNA 
+  * can be used to generate more 7s every blind.
+* 7s do not have a retrigger Joker associated with their rank. However, Hanging Chad, Dusk and Seltzer (and Sock and Buskin if Pareidolia is owned) can still be used to roll the dice for more Planet, Tarots, and Spectrals. Hanging Chad is particularly effective, as even if the player is not playing towards Slot Machine, a stray High Card 7 is much more likely to provide value.
+* Oops! All 6s
+  * boosts the chances of a Consumable spawning to 1 in 2. A second copy guarantees a Consumable from Slot Machine with every trigger, though this is usually excessive.
+* The Idol and Flashlight
+  * Either The Idol or Flashlight (or both!) makes for a natural endgame for a good Slot Machine run, should the player fix their deck to consist mainly of 7s.
+* Campfire
+  * Can also scale faster if the any of the Consumable cards that Slot Machine generates are not needed.
+* Fortune Teller, Driver's License, Vampire
+  * These jokers can be built around using the Tarot and Spectral cards that Slot Machine generates.
+
+* Odd Todd
+   * Provides +31 Chips for every played 7.
 
 ### Booster Packs
 
