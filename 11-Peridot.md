@@ -105,10 +105,6 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
   * Even though the player will get the Xmult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
 
-* Wee Joker
-
-  * Clearing the deck to make more 2s will likely include clearing out 6s and 7s.
-
 ## Trivia
 
 * A peridot is a gemstone with a Mohs hardness scale typically of 6.5 to 7 value.  These number are _partly_ based on why the Joker scores on 6s or 7s.  Read the readme page for more detail on that!
