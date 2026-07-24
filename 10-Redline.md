@@ -82,10 +82,10 @@ asdf
 
 ## Anti-Synergies
 
-### Jokers
-
-
 ### Blinds
+
+* The Plant
+   * The Plant prevents playing some high-rank straights which include the Redline cards.
 
 ## Trivia
 
