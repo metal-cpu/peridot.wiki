@@ -50,8 +50,35 @@ asdf
 
 ### Consumables
 
+* Death
+
+  * Converting more cards to either 8s or 9s will increase the amount of Redline triggers.
+
+* Strength
+
+  * Make 7s into 8s, especially if playing with 8-Ball.
+
+* Hanged Man
+
+  * Trim out other ranks so that 8s and 9s would be easily reachable.
+
+* Aura
+
+  * Aura can add an edition to an 8 or 9 to make them favorable to search for while looking for a decent scoring hand with Redline.
+
+* Cryptid
+
+  * A great way to make more 8s and 9s, especially if they're enhanced or editioned.
+
+* Deja Vu
+
+  * A red seal 8 or 9 will gain an extra +9 Chips and +9 Mult trigger.
 
 ### Blinds
+
+* The Serpent
+
+   * More 8s and 9s can appear if deliberately growing the hand size during this boss blind.
 
 ## Anti-Synergies
 
