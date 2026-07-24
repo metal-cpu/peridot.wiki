@@ -47,6 +47,8 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
   * Providing X2 Mult (or a variable Xmult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
 * Ancient Joker
   * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in your deck, it can be less consistent in the later antes or when your deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+* Merry Andy
+  * Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
 * Drunkard
   * The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
 * Triboulet
@@ -66,6 +68,11 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Jokers
 
+* Green Joker
+  * Green Joker will disincentivize players for using discards to find the Lightning rank.
+
+* Triboulet, Afterimage
+  * The -1 hand penalty will make playing Lightning cards more infrequent.
 
 ### Blinds
 
