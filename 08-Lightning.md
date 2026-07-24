@@ -20,9 +20,11 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Decks
 
+* Red Deck
+  * The +1 discard will allow the player one more opportunity to find a Lightning card.
+
 * Abandoned Deck
   * The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
-
 * Erratic Deck
   * An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
 
@@ -33,20 +35,32 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Jokers
 
-
-### Booster Packs
-
-
-### Vouchers
-
-
+* Hanging Chad
+   * Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. The Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace and the first scored card in a hand is an Ace.
+* Wrathful Joker, Fibonacci, Walkie Talkie
+  * These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
+* Sock and Buskin
+  * Only if Lighting in on a face card, retriggering the chosen face card will double Lightning's effect. This combo is most effective when the player has stacked up many Glass cards and/or Polychrome face cards, as they can shoot the Mult value way higher even after Lightning is done triggering.
+* Dusk and Seltzer
+  * These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
+* The Idol, Flashlight
+  * Providing X2 Mult (or a variable Xmult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
+* Ancient Joker
+  * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in your deck, it can be less consistent in the later antes or when your deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+* Drunkard
+  * The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
+* Triboulet
+  * An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
+* Splash
+  * Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
 
 ### Consumables
 
+* Death, Strength
+  * Making more of one or a couple of ranks while removing entirely some others will reduce the amount of ranks Lightning will need to choose from.
+
 * Ouija
   * If the hand size hit can be taken without issue, more of a single rank is a good thing for Lightning.
-
-### Blinds
 
 ## Anti-Synergies
 
@@ -54,6 +68,9 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 
 ### Blinds
+
+* The Water
+  * With no discards, this Joker may make finding the Lightning card difficult.
 
 ## Trivia
 
