@@ -1,4 +1,4 @@
-[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki) **::** << BACK << >> FORW >> 
 
 # Monument
 
