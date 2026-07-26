@@ -1,4 +1,4 @@
-[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+<a href="https://github.com/metal-cpu/peridot/wiki/04-Tangent-Line"><img src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" alt="Tangent Line" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/638f76b3-b63d-43e9-8aa1-724e803765f7" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/06-Sawtooth-Wave"><img src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" alt="Sawtooth Wave" width="25" /></a>
 
 # Virtual Joker
 
