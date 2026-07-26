@@ -8,22 +8,22 @@
 
 **Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand played with a randomly-determined scoring face card.  Face card changes every round.
 
-If your deck will not contain any face cards, Ferris Wheel will default to Jacks.
+If the deck will not contain any face cards, Ferris Wheel will default to Jacks.
 
 ## Strategy
 
-This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the higher-than-average price tag of $6 for a Common Joker, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
+This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the higher-than-average price tag of $6 for a Common Joker, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands, played strictly to trigger Ferris Wheel as many times as comfortable per round.
 
-Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an XMult Joker.
+Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an XMult Joker.
 
-Ferris Wheel together with Paredolia will completely open up and trigger on any available rank in your deck, since every rank will be considered a face card.
+Ferris Wheel together with Paredolia will completely open up and trigger on any available rank in the deck, since every rank will be considered a face card.
 
 ## Synergies
 
 ### Decks
 
 * Erratic Deck
-  * You may get a deck with lots of face cards to help build up Ferris Wheel faster than with a normal deck.
+  * The player may get a deck with lots of face cards to help build up Ferris Wheel faster than with a normal deck.
 
 ### Poker Hands
 
@@ -32,7 +32,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 ### Jokers
 
 * Paredolia
-  * Since Paredolia will make every ranked card in your deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
+  * Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
 
 * Photograph, Midas Mask, Business Card
   * Having Jokers that trigger on played and scored face cards will help grow Ferris Wheel's Mult.
@@ -44,7 +44,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
   * Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
 
 * Splash
-  * Splash will allow you to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
+  * Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
 
 * Shortcut
   * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow Mult faster.
