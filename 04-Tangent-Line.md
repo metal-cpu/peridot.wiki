@@ -10,7 +10,7 @@
 
 ## Strategy
 
-The +5 Chips gain will only trigger if you don't play the same card hand twice in a row.  The easiest way to tell which card hand was played last is to take a peek at the joker description window (by hovering your cursor/mouse over Tangent Line).
+The +5 Chips gain will only trigger if you don't play the same card hand twice in a row.  The easiest way to tell which card hand was played last is to take a peek at the Joker description window (by hovering your cursor/mouse over Tangent Line).
 
 Pick two different card hands to play every other hand, and Tangent Line will do you good.  The card hands which are among the most easy to draw per hand are the lower-tier, such as High Card, Pair, Two-Pair, and Three-of-a-Kind.
 
