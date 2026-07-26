@@ -14,7 +14,7 @@ Chameleon is a unique Joker in that, given typically no suits are debuffed, it w
 
 If you get Chameleon in later antes, keep an eye on what suit Chameleon is on so that you can play on a hand that has the most XMult (assuming by that time you'll have modified the number of a few suits in your deck).
 
-Be aware that Chameleon will throttle down to X1 Mult if the suit it chooses for a particular hand is debuffed.
+Be aware that Chameleon will throttle down to X1 Mult if the suit it chooses for a particular hand is debuffed.  Have a reliable workaround in place just in case.
 
 ## Synergies
 
