@@ -1,4 +1,4 @@
-[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+<a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/c63cf7c2-7674-47d1-a9e7-242709c7635b" alt="Virtual Joker" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/2388db6f-b9b4-4654-8229-a70363dc916e" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/07-Ferris-Wheel"><img src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" alt="Ferris Wheel" width="25" /></a>
 
 # Sawtooth Wave
 
