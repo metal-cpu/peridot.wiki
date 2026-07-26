@@ -59,5 +59,5 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 ## Trivia
 
-* The joker artwork is based on the typical sea lion (commonly misinterpreted as a seal) seen in a circus act with a beach ball.
+* The Joker artwork is based on the typical sea lion (commonly misinterpreted as a seal) seen in a circus act with a beach ball.
 * The beach ball's colors are from the colors of all the seals in the game: Red, Gold, Purple, and Blue.
