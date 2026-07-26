@@ -28,6 +28,9 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 * Checkered Deck
    * Having essentially two of each card can make finding the card Flashlight is on easier.
 
+* Plasma Deck
+   * Because of the potential outscaling of Mult over Chips in the long run, Plasma Deck can help make the result score much higher.
+
 * Erratic Deck
   * The most favorable decks that can come out of Erratic are those that completely lack a rank or two.
 
