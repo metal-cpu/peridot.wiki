@@ -42,7 +42,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 * Standing Ovation
 
-  * Get one extra X1.5 Mult trigger for every 6 or 7 in your hand with the suit Standing Ovation is on.
+  * Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
 
 * Square Joker
 
