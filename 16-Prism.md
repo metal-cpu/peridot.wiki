@@ -12,7 +12,7 @@
 
 A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one Consumable slot open can be quite powerful.  And a Prism essentially pays for itself after 3 antes.
 
-This joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since they encourage skipping blinds, you'll get to Boss Blinds quicker which will make Prism trigger sooner.
+This Joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since they encourage skipping blinds, you'll get to Boss Blinds quicker which will make Prism trigger sooner.
 
 You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your Consumables.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  A Negative Prism should be an insta-grab.
 
@@ -24,7 +24,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * Black Deck
 
-   * The +1 joker slot will allow Prism to take over the extra joker slot without compromising the scoring effectiveness of the other 5 slots.  Also, selling any unneeded Spectral cards after a Boss Blind can help very slightly mitigate the inherent poor early-game economy aspect of the deck.
+   * The +1 Joker slot will allow Prism to take over the extra Joker slot without compromising the scoring effectiveness of the other 5 slots.  Also, selling any unneeded Spectral cards after a Boss Blind can help very slightly mitigate the inherent poor early-game economy aspect of the deck.
 
 * Magic Deck
 
@@ -32,26 +32,23 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * Anaglyph Deck
 
-  * Only if raw scoring potential from other jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
+  * Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
 
 ### Jokers
 
 * Blueprint and Brainstorm
-   * The copy jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
+   * The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
 
 * Driver's License, Vampire
-   * These jokers can turn any cards with editions and/or enhancements from certain Spectral cards into Xmult growth and a powerful endgame strategy.
+   * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into Xmult growth and a powerful endgame strategy.
 
 * Throwback
-   * This joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
+   * This Joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
 
 * Enhancement-type Jokers such as Golden Ticket, Steel Joker, Lucky Cat, Glass Joker, Stone Joker, and Golden Eagle will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 * Perkeo
    * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve your play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
-
-### Booster Packs
-
 
 ### Vouchers
 
@@ -74,4 +71,4 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 ## Trivia
 
 * A prism is a transparent block used to refract, reflect, or disperse light, famously separating white light into a colorful spectrum.
-  * The word "spectrum" in the context of the joker effect is retranslated to "spectral".
+  * The word "spectrum" in the context of the Joker effect is retranslated to "spectral".
