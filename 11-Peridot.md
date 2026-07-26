@@ -103,7 +103,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 * Sixth Sense
 
-  * Even though the player will get the Xmult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
+  * Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
 
 ## Trivia
 
