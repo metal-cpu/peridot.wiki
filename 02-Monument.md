@@ -52,7 +52,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 ### Consumables
 
 * Wheel of Fortune
-  * Turning a clean Joker in your Joker Slots into an editioned will instantly increase Monument's +Chips.
+  * Turning a clean Joker in your Joker Slots into an editioned version will instantly increase Monument's +Chips.
 
 ## Anti-Synergies
 
