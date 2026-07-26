@@ -10,7 +10,7 @@
 
 ## Strategy
 
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult jokers.
+The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult Jokers.
 
 The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
@@ -29,7 +29,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 ### Poker Hands
 
 * All hands that do not use 5s benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
-* This joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
+* This Joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
 
 ### Jokers
 * Mime
@@ -109,5 +109,5 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 ## Trivia
 
 * The original concept for this Joker was based on the 555 timer chip within the subject of electronic circuits.
+  * During mod development, the name of this Joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator.  And the initial artwork had a printed circuit board for the background.
   * The scoring originally was based on the "555" aspect of the 555 chip: ***+5** Chips and **+5** Mult per held **5***.  Later this was changed due to rebalancing efforts.
-* During mod development, the name of this joker originally was "Crystal Joker", with "crystal" being a reference to the crystal oscillator.  And the initial artwork had a printed circuit board for the background.
