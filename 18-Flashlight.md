@@ -6,11 +6,11 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /><br> <kbd>Buy Price: $10</kbd> <kbd>Sell Price: $5</kbd><br><kbd>Type: Xm</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Flashlight** is a Rare Multiplicative Mult Joker which makes each played [rank] of [suit] gain X0.1 Mult and score accumulated Xmult.  Starts with X1 Mult. Card is randomly determined every round.
+**Flashlight** is a Rare Multiplicative Mult Joker which makes each played [rank] of [suit] gain X0.1 Mult and score accumulated XMult.  Starts with X1 Mult. Card is randomly determined every round.
 
 ## Strategy
 
-The sooner you get Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in Xmult beyond X2 mult.
+The sooner you get Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in XMult beyond X2 Mult.
 
 Retrigger Jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such Jokers will help too.
 
@@ -42,7 +42,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 * Hanging Chad, all other retrigger Jokers.
 
-  * Important to have alongside Flashlight as they can greatly help grow Xmult.
+  * Important to have alongside Flashlight as they can greatly help grow XMult.
 
 * Smeared Joker
 
