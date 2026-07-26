@@ -14,7 +14,7 @@ If your deck will not contain any face cards, Ferris Wheel will default to Jacks
 
 This Joker is easy to use very early on and can be more forgiving if, for example, triggered on half of the hands played during the early blinds.  And despite the higher-than-average price tag of $6 for a Common Joker, Ferris Wheel will quickly pay itself off after a couple of rounds of "Ferris Wheel growth hands", aka weak hands played strictly to trigger Ferris Wheel as many times as you feel comfortable per round.
 
-Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an Xmult Joker.
+Get a Ferris Wheel by no later than mid-ante to grow its +Mult to a decent level.  Then you can decide based on the situation whether to keep or sell off Ferris Wheel for a better +Mult or an XMult Joker.
 
 Ferris Wheel together with Paredolia will completely open up and trigger on any available rank in your deck, since every rank will be considered a face card.
 
@@ -32,22 +32,22 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 ### Jokers
 
 * Paredolia
-  * Since Paredolia will make every ranked card in your deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for mult gain, from 2 to Ace.
+  * Since Paredolia will make every ranked card in your deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
 
 * Photograph, Midas Mask, Business Card
-  * Having Jokers that trigger on played and scored face cards will help grow Ferris Wheel's mult.
+  * Having Jokers that trigger on played and scored face cards will help grow Ferris Wheel's Mult.
 
 * Smiley Face
-  * Encourages playing more face cards for the +5 Mult and the chance for the mult gain for Ferris Wheel.
+  * Encourages playing more face cards for the +5 Mult and the chance for the Mult gain for Ferris Wheel.
 
 * DNA
   * Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
 
 * Splash
-  * Splash will allow you to play and score a face card in an otherwise non-scoring fashion in order to built mult.
+  * Splash will allow you to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
 
 * Shortcut
-  * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow mult faster.
+  * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow Mult faster.
 
 * Triboulet
   * If Ferris Wheel lands on either a King or a Queen, both Ferris Wheel and Triboulet will trigger.
@@ -86,7 +86,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 ### Blinds
 
 * The Plant
-  * Ferris Wheel will not be able to grow mult when all face cards are debuffed.
+  * Ferris Wheel will not be able to grow Mult when all face cards are debuffed.
 
 ## Trivia
 
