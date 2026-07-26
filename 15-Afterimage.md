@@ -57,7 +57,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 * Antimatter
 
-   * Adding a decent joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
+   * Adding a decent Joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
 
 ### Consumables
 
@@ -83,7 +83,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 * Vagabond, Space Joker
 
-   * These jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
+   * These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
 
 * Card Sharp
 
@@ -118,4 +118,4 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 ## Trivia
 
 * An afterimage is an optical illusion where an image continues to appear in your vision after the original exposure has ceased. It occurs because photochemical activity in the retina continues, leaving a "ghost" of the shape or color behind.
-  * The joker effect is based on the "ghost" image (Negative Fool).
+  * The Joker effect is based on the interpretation of the "ghost" image (Negative Fool).
