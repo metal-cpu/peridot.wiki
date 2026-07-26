@@ -21,8 +21,8 @@ A tremendously powerful scoring setup guaranteed to clear ante 8 easily with Gol
 In the above scenario with all 5 Jokers, play any of your 5 cards, regardless of what poker hand they score as, and the following will happen:
 
 1. Midas Mask will turn any card to Gold (if not Gold already).
-2. Golden Eagle will grow by X0.5 mult due to sensing all 5 Gold cards played.
-3. Vampire will then remove the Gold card enhancements on each of the 5 played cards and will also grow by X0.5 mult.
+2. Golden Eagle will grow by X0.5 Mult due to sensing all 5 Gold cards played.
+3. Vampire will then remove the Gold card enhancements on each of the 5 played cards and will also grow by X0.5 Mult.
 
 The side effect of this build is there will be hardly if any Gold cards to keep held for the end-of-round $3 trigger.
 
@@ -44,7 +44,7 @@ The side effect of this build is there will be hardly if any Gold cards to keep 
    * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
 * Golden Ticket
-  * Incentivizes playing Gold cards to get $4 per played Gold card and mult gain.
+  * Incentivizes playing Gold cards to get $4 per played Gold card and Mult gain.
 
 ### Booster Packs
 
