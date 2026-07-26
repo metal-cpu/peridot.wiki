@@ -10,21 +10,21 @@
 
 ## Strategy
 
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain XMult Jokers.
+The +25 Chips on top of the +5 Mult gives lots of bang for the money in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain XMult Jokers.
 
-The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
+The ideal card hands to play while keeping as many 5s as possible in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
-Apply red seals to your 5s as early as possible.  Then you can turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
+Apply red seals to 5s as early as possible.  Then turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
 
 ## Synergies
 
 ### Decks
 * Red Deck
-  * The +1 discard will allow one extra chance at drawing at least one extra 5 to your hand.
+  * The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
 * Painted Deck
   * The +1 hand size means increased chances of a 5 to be in hand before a play.
 * Erratic Deck
-  * This deck may start out with more 5s in your deck than usual.
+  * This deck may start out with more 5s in the deck than usual.
 
 ### Poker Hands
 
@@ -35,16 +35,16 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 * Mime
    * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
 * The Bean, Juggler
-   * The extra hand size offered by Bean and Juggler is certainly guaranteed to make a 5 show up when cards are drawn to you.
+   * The extra hand size offered by Bean and Juggler is certainly guaranteed to make a 5 show up when cards are drawn.
 * Trading Card
-   * Trading Card can help trim off non-5s from your deck, particularly 2s, 3s, and 4s, to make your existing 5s easier to draw.
+   * Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
 * The Call
    * Wild 5s will score their +Mult before Call's XMult triggers.
 
 ### Booster Packs
 
 * Standard Packs
-   * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to your deck
+   * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to the deck
 
 ### Vouchers
 
@@ -54,7 +54,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 ### Consumables
 
 * Death and Strength
-   * Convert non-5s into 5s, and make more 5s in your deck by converting any 4s you come across into 5s.
+   * Convert non-5s into 5s, and make more 5s in the deck by converting any 4s come across into 5s.
 
 * Hanged Man
    * Trim out non-5s to make 5s easier to draw.
@@ -66,7 +66,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
    * Turn a 5 into a gold 5 for an additional post-score $3.
 
 * Deja Vu
-   * Apply a red seal to your 5 for an extra trigger.
+   * Apply a red seal to a 5 for an extra trigger.
 
 * Incantation
    * One of, if not multiple, added enhanced cards can be 5s.
@@ -77,7 +77,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 ### Blinds
 
 * The Serpent
-   * As your hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
+   * As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
 
 ## Anti-Synergies
 
@@ -92,7 +92,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
    * This boss blind may randomly discard any or all 5s held in hand.
 
 * The Psychic
-   * Requiring to play 5 cards per hand may force you to play 5s where in other situations you'd hold them for the Virtual Joker trigger.
+   * Requiring to play 5 cards per hand may force the player to play 5s.
 
 * The Manacle
    * -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
@@ -101,10 +101,10 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
    * Debuffing a suit may reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
 
 * Cerulean Bell
-   * May force a 5 in your hand to be either played or discarded.
+   * May force a 5 in the hand to be either played or discarded.
 
 * Verdant Leaf
-   * Debuffs all cards in your hand, including 5s, until a Joker is sold.
+   * Debuffs all cards drawn to hand, including 5s, until a Joker is sold.
 
 ## Trivia
 
