@@ -86,4 +86,4 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ## Trivia
 
-* The meaning of the Joker's artwork, with all of the "JOKER" words seen, focuses around the aspect of discovery and knowledge/relics/treasure gain while exploring some poorly-lit area, such as a cave, while using a flashlight.
+* The meaning of the Joker's artwork, with all of the "JOKER" words seen, focuses around the aspects of discovery and knowledge/relics/treasure gain while exploring some poorly-lit area, such as a cave, while using a flashlight.
