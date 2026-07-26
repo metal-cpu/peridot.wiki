@@ -6,7 +6,7 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/08af5a90-f416-4cd3-9beb-928b3230c1e9" /><br> <kbd>Buy Price: $7</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: Effect</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Slot Machine** is an Uncommon Effect Joker that gives a 1 in 4 chance of creating a random Consumable when a 7 is played.  Must have room in your Consumables slot.
+**Slot Machine** is an Uncommon Effect Joker that gives a 1 in 4 chance of creating a random consumable when a 7 is played.  Must have room in your consumable area.
 
 ## Strategy
 
@@ -50,11 +50,11 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
   * can be used to generate more 7s every blind.
 * 7s do not have a retrigger Joker associated with their rank. However, Hanging Chad, Dusk and Seltzer (and Sock and Buskin if Pareidolia is owned) can still be used to roll the dice for more Planet, Tarots, and Spectrals. Hanging Chad is particularly effective, as even if the player is not playing towards Slot Machine, a stray High Card 7 is much more likely to provide value.
 * Oops! All 6s
-  * boosts the chances of a Consumable spawning to 1 in 2. A second copy guarantees a Consumable from Slot Machine with every trigger, though this is usually excessive.
+  * boosts the chances of a consumable spawning to 1 in 2. A second copy guarantees a consumable from Slot Machine with every trigger, though this is usually excessive.
 * The Idol and Flashlight
   * Either The Idol or Flashlight (or both!) makes for a natural endgame for a good Slot Machine run, should the player fix their deck to consist mainly of 7s.
 * Campfire
-  * Can also scale faster if the any of the Consumable cards that Slot Machine generates are not needed.
+  * Can also scale faster if the any of the consumable cards that Slot Machine generates are not needed.
 * Fortune Teller, Driver's License, Vampire
   * These Jokers can be built around using the Tarot and Spectral cards that Slot Machine generates.
 
@@ -73,7 +73,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 ### Vouchers
 
 * Crystal Ball
-  * As Slot Machine can generate more than 2 Consumables per hand, Crystal Ball is integral to getting the most value out of it.
+  * As Slot Machine can generate more than 2 consumables per hand, Crystal Ball is integral to getting the most value out of it.
 
 ## Anti-Synergies
 
@@ -82,11 +82,11 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 * Nebula Deck
   * Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
 * Black Deck
-  * Black Deck does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate Consumables.
+  * Black Deck does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate consumables.
 
 ### Jokers
 
-* Any Joker that limits the amount of 7s that can be played, such as Half Joker, will also reduce the chances for Slot Machine to generate Consumables.
+* Any Joker that limits the amount of 7s that can be played, such as Half Joker, will also reduce the chances for Slot Machine to generate consumables.
 
 ### Card Modifiers
 
