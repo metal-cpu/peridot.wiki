@@ -14,7 +14,7 @@ Monument unconditionally provides +Chips as long as there is at least one other 
 
 When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
-An early strong Monument is one with roughly +80 to +100 chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
+An early strong Monument is one with roughly +80 to +100 Chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
 
 Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
 
@@ -26,7 +26,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 * Anaglyph Deck
     * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
 * Plasma Deck
-    * Benefits from the large amount of chips, which, when balanced, greatly boost the score for the played hand.
+    * Benefits from the large amount of Chips, which, when balanced, greatly boost the score for the played hand.
 
 ### Poker Hands
 
@@ -37,7 +37,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 * Swashbuckler
    * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
 * Egg
-   * Every round played will see Monument's +Chips total unconditionally grow by +30 chips.
+   * Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 * Gift Card
    * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
       * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
