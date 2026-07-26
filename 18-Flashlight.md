@@ -12,7 +12,7 @@
 
 The sooner you get Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in Xmult beyond X2 mult.
 
-Retrigger jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such jokers will help too.
+Retrigger Jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such Jokers will help too.
 
 Occasionally, the card Flashlight is on will bottom-deck (i.e. not draw even after using all discards and junk hand plays).  Be prepared for such by having other Jokers around or strengthening your deck and poker hands.
 
@@ -40,7 +40,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Jokers
 
-* Hanging Chad, all other retrigger jokers.
+* Hanging Chad, all other retrigger Jokers.
 
   * Important to have alongside Flashlight as they can greatly help grow Xmult.
 
@@ -73,7 +73,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Jokers
 
 * Hologram
-  * This joker encourages adding cards which will make finding Flashlight's card more difficult.
+  * This Joker encourages adding cards which will make finding Flashlight's card more difficult.
 
 * Certificate
   * Every round a new card is added making searching for the chosen card harder.
@@ -86,4 +86,4 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ## Trivia
 
-* The meaning of the joker's artwork focuses around the aspect of discovery and knowledge/relics/treasure gain while exploring some poorly-lit area, such as a cave, while using a flashlight.
+* The meaning of the Joker's artwork, with all of the "JOKER" words seen, focuses around the aspect of discovery and knowledge/relics/treasure gain while exploring some poorly-lit area, such as a cave, while using a flashlight.
