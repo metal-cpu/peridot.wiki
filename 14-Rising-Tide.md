@@ -73,4 +73,4 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ## Trivia
 
-* The Joker effect is based on the expression "a rising tide lifts all boats".  The highest-played card hand (rising tide) will make all other hands (boats) share the benefit (be lifted).
+* The Joker effect is based on the expression "a rising tide lifts all boats".  The highest-played poker hand (rising tide) will make all other poker hands (boats) share the same xMult (be lifted).
