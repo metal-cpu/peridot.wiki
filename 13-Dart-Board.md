@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Dart Board is ideal during major deck-fixing actions and with Glass cards.  As you tailor your deck by way of Hanged Man or other card-destroying methods, this Joker will reward you for your efforts nicely.  And Dart Board should encourage you to make and play Glass cards frequently, as a Glass card break is made "less tragic".
+Dart Board is ideal during major deck-fixing actions and with Glass cards.  As you tailor your deck by way of Hanged Man or other card-destroying methods, this Joker will reward you for your efforts nicely.  And Dart Board should encourage you to make and play Glass cards frequently, as a Glass card break is made "less tragic" by the fact the player gets $4 per Glass card break.
 
 A destroyed playing card without any enhancement or editions at $4 per destroyed card basically pays for that very card and much more.
 
