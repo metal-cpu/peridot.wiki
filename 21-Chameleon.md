@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Chameleon is a unique Joker in that, given typically no suits are debuffed, it will guarantee Xmult per hand without requiring much sophisticated setup or deck-fixing.  And this joker can also benefit from "deck-bloating" (adding cards to the deck without much hesitation) almost as well as deck-fixing (where one suit is actively being changed to another or being completely removed from the deck for intensely strengthening a suit).
+Chameleon is a unique Joker in that, given typically no suits are debuffed, it will guarantee Xmult per hand without requiring much sophisticated setup or deck-fixing.  And this Joker can also benefit from "deck-bloating" (adding cards to the deck without much hesitation) almost as well as deck-fixing (where one suit is actively being changed to another or being completely removed from the deck for intensely strengthening a suit).
 
 If you get Chameleon in later antes, keep an eye on what suit Chameleon is on so that you can play on a hand that has the most Xmult (assuming by that time you'll have modified the number of a few suits in your deck).
 
@@ -65,4 +65,4 @@ If you get Chameleon in later antes, keep an eye on what suit Chameleon is on so
 ## Trivia
 
 * The chameleon is a highly specialized, mostly tree-dwelling lizard and is famous for its ability to shift skin colors, which it uses to communicate and regulate body temperature.
-  * In the context of the joker's function, the ability to shift colors correlates to the ability to change suits for scoring.
+  * In the context of the Joker's function, the ability to shift colors correlates to the ability to change suits for scoring.
