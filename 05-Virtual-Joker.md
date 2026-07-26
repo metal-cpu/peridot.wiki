@@ -10,7 +10,7 @@
 
 ## Strategy
 
-The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain Xmult Jokers.
+The +25 Chips on top of the +5 Mult gives you lots of bang for your buck in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain XMult Jokers.
 
 The ideal card hands to play while keeping as many 5s as you can in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
@@ -39,7 +39,7 @@ Apply red seals to your 5s as early as possible.  Then you can turn those 5s int
 * Trading Card
    * Trading Card can help trim off non-5s from your deck, particularly 2s, 3s, and 4s, to make your existing 5s easier to draw.
 * The Call
-   * Wild 5s will score their +Mult before Call's Xmult triggers.
+   * Wild 5s will score their +Mult before Call's XMult triggers.
 
 ### Booster Packs
 
