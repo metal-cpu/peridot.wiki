@@ -40,7 +40,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
    * The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
 
 * Driver's License, Vampire
-   * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into Xmult growth and a powerful endgame strategy.
+   * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into XMult growth and a powerful endgame strategy.
 
 * Throwback
    * This Joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
