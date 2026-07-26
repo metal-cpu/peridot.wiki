@@ -15,7 +15,7 @@ Have at least a couple of Gold cards in your deck before acquiring Golden Eagle.
 A tremendously powerful scoring setup guaranteed to clear ante 8 easily with Golden Eagle is the following:
 
   *  [Splash] [Paredolia] [Midas Mask*] [Golden Eagle*] [Vampire*+] 
-     * \* means these jokers must be positioned in that very order from left to right.
+     * \* means these Jokers must be positioned in that very order from left to right.
      * \*+ means Vampire is optional, but if in your Joker slot, position it after Golden Eagle.
 
 In the above scenario with all 5 Jokers, play any of your 5 cards, regardless of what poker hand they score as, and the following will happen:
@@ -40,7 +40,7 @@ The side effect of this build is there will be hardly if any Gold cards to keep 
 ### Jokers
 
 * Midas Mask
-   * This joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
+   * This Joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
    * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
 * Golden Ticket
@@ -77,4 +77,4 @@ The side effect of this build is there will be hardly if any Gold cards to keep 
 
 ## Trivia
 
-* The name "golden eagle", in the contexts of the joker's function and artwork, is based on the American Gold Eagle coin (triggering on Gold cards) and the bird-of-prey (silhouette/shadow with a sunny gold background).
+* The name "golden eagle", in the contexts of the Joker's function and artwork, is based on the American Gold Eagle coin (triggering on Gold cards) and the bird-of-prey (silhouette/shadow with a sunny gold background).
