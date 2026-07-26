@@ -28,7 +28,7 @@ Build your Joker setup by pairing The Call with Mime and other triggering-on-hel
 ### Jokers
 
 * Mime
-   * Mime will unconditionally retrigger your held Wild cards for extra X2 mult.
+   * Mime will double the multiplier of The Call to X4 per Wild card.
 
 * Reserved Parking
    * Making a Wild face card will also offer the chance for extra money.
