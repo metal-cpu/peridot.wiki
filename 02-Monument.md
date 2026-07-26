@@ -10,13 +10,13 @@
 
 ## Strategy
 
-Monument unconditionally provides +Chips as long as there is at least one other Joker in your Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on your Joker build, Monument may remain among your Joker slots until ante 8's Big Blind.
+Monument unconditionally provides +Chips as long as there is at least one other Joker in the player's Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on the Joker build, Monument may remain among the player's Joker slots until ante 8's Big Blind.
 
-When you only have Monument in your Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
+When the player only have Monument in their Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
 
 An early strong Monument is one with roughly +80 to +100 Chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
 
-Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  You can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time you reach the later antes.
+Ideally, for the long-term, the player would like to pair up Monument with Swashbuckler.  They can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time the player reaches the later antes.
 
 ## Synergies
 
@@ -52,7 +52,7 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 ### Consumables
 
 * Wheel of Fortune
-  * Turning a clean Joker in your Joker Slots into an editioned version will instantly increase Monument's +Chips.
+  * Turning a clean Joker in the player's Joker Slots into an editioned version will instantly increase Monument's +Chips.
 
 ## Anti-Synergies
 
@@ -68,12 +68,12 @@ Ideally, for the long-term, you'd like to pair up Monument with Swashbuckler.  Y
 
 ### Vouchers
    * Clearance Sale / Liquidation
-      * These vouchers will reduce the sell price of all Jokers, including those already in your Joker slots.
+      * These vouchers will reduce the sell price of all Jokers, including those already in the player's Joker slots.
 
 ### Blinds
 
 * Verdant Leaf
-   * Unless you can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
+   * Unless the player can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
 
 ### Stakes
 
