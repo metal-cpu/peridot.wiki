@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Be assured as as you keep playing 7s in your deck, Slot Machine will deliver.  It is worth it to get this joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
+Be assured as as you keep playing 7s in your deck, Slot Machine will prove valuable.  It is worth it to get this Joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
 
 The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
@@ -56,15 +56,10 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 * Campfire
   * Can also scale faster if the any of the Consumable cards that Slot Machine generates are not needed.
 * Fortune Teller, Driver's License, Vampire
-  * These jokers can be built around using the Tarot and Spectral cards that Slot Machine generates.
+  * These Jokers can be built around using the Tarot and Spectral cards that Slot Machine generates.
 
 * Odd Todd
    * Provides +31 Chips for every played 7.
-
-### Booster Packs
-
-
-
 
 ### Consumables
 
@@ -100,4 +95,4 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ## Trivia
 
-* Originally, this Joker was to have a 1 in 21 chance for a scoring 7 to create a Spectral card.
+* During mod development and initial testing, this Joker originally was a 1 in 21 chance for a scoring 7 to create a Spectral card.
