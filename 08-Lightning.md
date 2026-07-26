@@ -30,13 +30,13 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Poker Hands
 
-* Full House, Two Pair, Straight, and Flush are the best early game, as they give additional opportunity for Enhanced and/or Edition cards to activate their effects first. Additionally, all of these except Two Pair have relatively high starting raw Mult stats, enabling more benefit from Lightning's xMult early on.
+* Full House, Two Pair, Straight, and Flush are the best early game, as they give additional opportunity for Enhanced and/or Edition cards to activate their effects first. Additionally, all of these except Two Pair have relatively high starting raw Mult stats, enabling more benefit from Lightning's XMult early on.
 * Straight, Four of a Kind, and Secret Hands are the best late game, as the high base Mult from Saturn, Mars, and the Secret Hand Planet cards far outscale any +Mult effects.
 
 ### Jokers
 
 * Hanging Chad
-   * Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. The Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace and the first scored card in a hand is an Ace.
+   * Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. As an example, if the first scored card in hand is an Ace, the Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace.
 * Wrathful Joker, Fibonacci, Walkie Talkie
   * These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
 * Sock and Buskin
@@ -44,7 +44,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 * Dusk and Seltzer
   * These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
 * The Idol, Flashlight
-  * Providing X2 Mult (or a variable Xmult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
+  * Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
 * Ancient Joker
   * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in your deck, it can be less consistent in the later antes or when your deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
 * Merry Andy
