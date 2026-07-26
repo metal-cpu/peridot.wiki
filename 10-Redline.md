@@ -10,7 +10,7 @@
 
 ## Strategy
 
-One of the best jokers to have in your Joker slot when playing Abandoned Deck.  Since Redline cards are around the mid- to high-rank of cards, there is incentive to play 8s and 9s with 10s, Aces, and face cards so as to have a decent Chip score by card rank alone in early antes.
+One of the best Jokers to have in your Joker slot when playing Abandoned Deck.  Since Redline cards are around the mid- to high-rank of cards, there is incentive to play 8s and 9s with 10s, Aces, and face cards so as to have a decent Chip score by card rank alone in early antes.
 
 ## Synergies
 
@@ -89,5 +89,5 @@ One of the best jokers to have in your Joker slot when playing Abandoned Deck.  
 
 ## Trivia
 
-* Originally this Joker was to give +99 Chips and +9 Mult for every played 9.  During playtesting, the +99 Chips proved to be too much, and so was changed to +9 Chips.  Then, shortly afterward, the joker proved to be quite limiting, so playing 8s were also included.
+* Originally this Joker was to give +99 Chips and +9 Mult for every played 9.  During playtesting, the +99 Chips proved to be too much, and so was changed to +9 Chips.  Then, shortly afterward, the Joker proved to be quite limiting, so playing 8s were also included.
 * The name given to this Joker in very early development was 'Rev Limiter'.
