@@ -6,15 +6,15 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /><br> <kbd>Buy Price: $10</kbd> <kbd>Sell Price: $5</kbd><br><kbd>Type: Effect</kbd> <kbd>Activation: Indep.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: No</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Prism** is a Rare Effect Joker which creates a random Spectral card after beating a Boss Blind.  There must be room in your Consumable slot.
+**Prism** is a Rare Effect Joker which creates a random Spectral card after beating a Boss Blind.  There must be room in your consumable area.
 
 ## Strategy
 
-A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one Consumable slot open can be quite powerful.  And a Prism essentially pays for itself after 3 antes.
+A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one consumable slot open can be quite powerful.  And a Prism essentially pays for itself after 3 antes.
 
 This Joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since they encourage skipping blinds, you'll get to Boss Blinds quicker which will make Prism trigger sooner.
 
-You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your Consumables.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  A Negative Prism should be an insta-grab.
+You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your consumable area.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  A Negative Prism should be an insta-grab.
 
 Any unneeded Spectral cards can be sold for $2 for a tiny amount of money generation every now and then.
 
@@ -28,7 +28,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * Magic Deck
 
-   * Starting the deck with the Crystal Ball will give the player an extra Consumable slot to hold more Spectral cards that can be used in a pinch.
+   * Starting the deck with the Crystal Ball will give the player an extra consumable slot to hold more Spectral cards that can be used in a pinch.
 
 * Anaglyph Deck
 
@@ -37,7 +37,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 ### Jokers
 
 * Blueprint and Brainstorm
-   * The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra Consumable slot from Crystal Ball. 
+   * The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra consumable slot from Crystal Ball. 
 
 * Driver's License, Vampire
    * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into XMult growth and a powerful endgame strategy.
@@ -66,7 +66,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * Nebula Deck
 
-  * The -1 Consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty Consumable slot in order to function.
+  * The -1 consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty consumable slot in order to function.
 
 ## Trivia
 
