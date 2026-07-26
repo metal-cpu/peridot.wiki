@@ -44,7 +44,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 ### Jokers
 
 * Peridot
-  * Encourages playing 7s since they will hit X1.5 mult.
+  * Encourages playing 7s since they will hit X1.5 Mult.
 
 * DNA 
   * can be used to generate more 7s every blind.
