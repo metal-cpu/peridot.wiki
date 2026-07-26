@@ -34,7 +34,7 @@ Look for opportunities to reduce the amount of suits your Standing Ovation choos
 
 * Smeared Joker
 
-  * Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the joker more effective.
+  * Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the Joker more effective.
 
 * Hiker
 
