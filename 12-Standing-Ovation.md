@@ -10,9 +10,9 @@
 
 ## Strategy
 
-Try to enhance or apply editions to at least a couple of cards from all of your available suits.  This way your retriggers will net you more score and allow Standing Ovation to be useful for the long-term.
+Try to enhance or apply editions to at least a couple of cards from all of the available suits.  This way the retriggers will net more score and allow Standing Ovation to be useful for the long-term.
 
-Look for opportunities to reduce the amount of suits your Standing Ovation chooses from per round.  Smeared Joker in one of your Joker slots will do just that.  Another way that can take some work is to completely eliminate one suit from your deck.  That way Standing Ovation has 3 instead of 4 decks to randomize out of.
+Look for opportunities to reduce the amount of suits Standing Ovation chooses from per round.  Smeared Joker in one of the Joker slots will do just that.  Another way that can take some work is to completely eliminate one suit from the deck.  That way Standing Ovation has 3 instead of 4 decks to randomize out of.
 
 ## Synergies
 
@@ -24,7 +24,7 @@ Look for opportunities to reduce the amount of suits your Standing Ovation choos
 
 * Erratic Deck
 
-   * Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit your desired suit sooner.
+   * Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit the desired suit sooner.
 
 ### Poker Hands
 
@@ -58,11 +58,11 @@ Look for opportunities to reduce the amount of suits your Standing Ovation choos
 
 * Hierophant, Empress, Magician, Justice
 
-   * Bonus, Mult, Lucky, and Glass cards in your deck if retriggered can help you gain lots of score.
+   * Bonus, Mult, Lucky, and Glass cards in the deck if retriggered can help gain lots of score.
 
 * Hanged Man
 
-    * If you're going with the deck-fixing angle, removing all of one suit will make Standing Ovation more likely to land on your desired suit for scoring.
+    * If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
 
 * Aura
 
