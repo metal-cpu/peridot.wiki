@@ -83,7 +83,7 @@ Build your Joker setup by pairing The Call with Mime and other triggering-on-hel
 
 * Merry Andy, Stuntman
 
-  * These jokers reduce hand size, and so should be avoided.
+  * These Jokers reduce hand size, and so should be avoided.
 
 ### Blinds
 
