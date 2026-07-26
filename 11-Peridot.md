@@ -38,7 +38,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 * Slot Machine
 
-  * Encourages the player to seek out 7s for some Consumable card generation.
+  * Encourages the player to seek out 7s for some consumable card generation.
 
 * Standing Ovation
 
