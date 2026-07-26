@@ -6,11 +6,11 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/08af5a90-f416-4cd3-9beb-928b3230c1e9" /><br> <kbd>Buy Price: $7</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: Effect</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Slot Machine** is an Uncommon Effect Joker that gives a 1 in 4 chance of creating a random consumable when a 7 is played.  Must have room in your consumable area.
+**Slot Machine** is an Uncommon Effect Joker that gives a 1 in 4 chance of creating a random consumable when a 7 is played.  Must have room in the consumable area.
 
 ## Strategy
 
-Be assured as as you keep playing 7s in your deck, Slot Machine will prove valuable.  It is worth it to get this Joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
+As the player keeps playing 7s in the deck, Slot Machine will prove valuable.  It is worth it to get this Joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
 
 The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
