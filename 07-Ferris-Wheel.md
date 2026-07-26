@@ -35,7 +35,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
   * Since Paredolia will make every ranked card in your deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for mult gain, from 2 to Ace.
 
 * Photograph, Midas Mask, Business Card
-  * Having jokers that trigger on played and scored face cards will help grow Ferris Wheel's mult.
+  * Having Jokers that trigger on played and scored face cards will help grow Ferris Wheel's mult.
 
 * Smiley Face
   * Encourages playing more face cards for the +5 Mult and the chance for the mult gain for Ferris Wheel.
@@ -81,7 +81,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
   * The avoidance of Kings will make building Ferris Wheel more difficult, especially when Ferris Wheel is on Kings.
 
 * Reserved Parking
-  * This joker encourages holding any face cards instead of playing them.
+  * This Joker encourages holding any face cards instead of playing them.
 
 ### Blinds
 
