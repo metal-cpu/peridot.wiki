@@ -38,7 +38,7 @@ Look for opportunities to reduce the amount of suits your Standing Ovation choos
 
 * Hiker
 
-  * With the retriggers, each card will permanently gain another +5 chips.
+  * With the retriggers, each card will permanently gain another +5 Chips.
 
 * Suit-based Jokers such as Bloodstone, Onyx Agate, and Greedy Joker.
 
