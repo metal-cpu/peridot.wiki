@@ -8,13 +8,13 @@
 
 **Lightning** is an Uncommon Multiplicative Mult Joker in which the first played randomly-selected rank gives X2 Mult when scored.  Rank changes every round.
 
-If your deck will contain non-rank cards, such as Stone cards, Lightning will default to Ace.
+If the deck will contain non-rank cards, such as Stone cards, Lightning will default to Ace.
 
 ## Strategy
 
 It's generally better to place a card of the chosen scoring rank on the rightmost side of the poker hand so that they activate later (unless paired with Hanging Chad). This is because of the sequence scoring activation. By having Lightning activate its X2 Mult later, Jokers that give +Mult from played scoring cards, the Holographic edition, and/or the Mult enhancement from playing cards will contribute to the Mult of the score before it's doubled by Lightning.
 
-Deck-fixing is key to long-term use and strength of Lightning.  With removal of ranks from your deck, the likelihood of Lightning landing on your preferred rank increases.
+Deck-fixing is key to long-term use and strength of Lightning.  With removal of ranks from the deck, the likelihood of Lightning landing on the preferred rank increases.
 
 ## Synergies
 
@@ -46,7 +46,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 * The Idol, Flashlight
   * Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
 * Ancient Joker
-  * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in your deck, it can be less consistent in the later antes or when your deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+  * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
 * Merry Andy
   * Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
 * Drunkard
