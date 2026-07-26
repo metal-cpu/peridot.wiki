@@ -10,9 +10,9 @@
 
 ## Strategy
 
-Consistently playing the same hands will result in a constantly increasing Mult boost, but unlike with Supernova, across all played hands, which can stay useful until late game. The effect is retroactive, meaning players immediately benefit from all the accumulated mult before buying this Joker.
+Consistently playing the same hands will result in a constantly increasing Mult boost, but unlike with Supernova, across all played hands, which can stay useful until late game. The effect is retroactive, meaning players immediately benefit from all the accumulated Mult before buying this Joker.
 
-Unlike other scaling Jokers which start at 0 of their respective element, Rising Tide will immediately give you mult upon discovery or purchase.
+Unlike other scaling Jokers which start at 0 of their respective element, Rising Tide will immediately give you Mult upon discovery or purchase.
 
 ## Synergies
 
@@ -24,7 +24,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Poker Hands
 
-* The key to Rising Tide is to play one same hand consistently for optimal growth (High Card, Pair, or Flushes if on Checkered Deck).  As a result, in situations where playing a different hand will make sense, the mult growth will be shared across *every* single poker hand.
+* The key to Rising Tide is to play one same hand consistently for optimal growth (High Card, Pair, or Flushes if on Checkered Deck).  As a result, in situations where playing a different hand will make sense, the Mult growth will be shared across *every* single poker hand.
 
 ### Jokers
 
@@ -32,7 +32,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
     * Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
 
 * Green Joker
-    * Green Joker is an additive mult card that grows as more hands are played (however, Green Joker also loses mult with discards, and having multiple additive mult cards can limit your run's potential above Ante 9 or 10).
+    * Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit your run's potential above Ante 9 or 10).
 
 * Card Sharp
     * Card Sharp gives X3 Mult when the same hand is played more than once in a round.
@@ -61,7 +61,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 * Obelisk
 
-    * If the player only ever plays one hand type, Obeliskwill never provide anything above X1 Mult.
+    * If the player only ever plays one hand type, Obelisk will never provide anything above X1 Mult.
 
 * Throwback
 
@@ -73,4 +73,4 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ## Trivia
 
-* The Joker effect is based on the expression "a rising tide lifts all boats".  The highest-played poker hand (rising tide) will make all other poker hands (boats) share the same xMult (be lifted).
+* The Joker effect is based on the expression "a rising tide lifts all boats".  The highest-played poker hand (rising tide) will make all other poker hands (boats) share the same +Mult (be lifted).
