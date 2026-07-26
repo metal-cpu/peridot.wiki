@@ -10,11 +10,11 @@
 
 ## Strategy
 
-Be ready to play lots of minimal-scoring hands to farm money from Coin Ship and to make the best use of this Joker.  One-shotting blinds (if playing anything other than The Needle) makes Coin Ship rather weak compared to with other Economy Jokers such as Mail-In Rebate and Golden Joker.  One-shot blinds with Coin Ship in your Joker slot if necessary.
+Be ready to play lots of minimal-scoring hands to farm money from Coin Ship and to make the best use of this Joker.  One-shotting blinds (if playing anything other than The Needle) makes Coin Ship rather weak compared to with other Economy Jokers such as Mail-In Rebate and Golden Joker.  One-shot blinds with Coin Ship in the Joker slot if necessary.
 
 Coin Ship gives the player $1 for playing any hand even if the hand consists of one or more debuffed playing cards.
 
-Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net you a lot of money.  Also, this setup is extremely useful while playing against The Tooth, as Coin Ship can counter some or all of the dollars lost right after you start playing your hands.
+Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net the player a lot of money.  Also, this setup is extremely useful while playing against The Tooth, as Coin Ship can counter some or all of the dollars lost right after playing hands.
 
 ## Synergies
 
