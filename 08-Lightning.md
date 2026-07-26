@@ -81,4 +81,4 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ## Trivia
 
-* The naming of the joker and its given effect comes from the idiom and myth "lightning never strikes twice in the same place", i.e. the random selection of rank (place) each round assigned the X2 Mult trigger (lightning strike).
+* The naming of the Joker and its given effect comes from the idiom and myth "lightning never strikes twice in the same place", i.e. the random selection of rank (place) each round assigned the X2 Mult trigger (lightning strike).
