@@ -1,4 +1,4 @@
-[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki)
+<a href="https://github.com/metal-cpu/peridot/wiki/07-Ferris-Wheel"><img src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" alt="Ferris Wheel" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/227d928c-d513-420d-99c5-d49c8c0039eb" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2dc11f66-6a15-427c-85a3-346a9315554d" alt="Slot Machine" width="25" /></a>
 
 # Lightning
 
