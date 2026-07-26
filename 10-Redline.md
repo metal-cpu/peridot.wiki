@@ -10,7 +10,7 @@
 
 ## Strategy
 
-One of the best Jokers to have in your Joker slot when playing Abandoned Deck.  Since Redline cards are around the mid- to high-rank of cards, there is incentive to play 8s and 9s with 10s, Aces, and face cards so as to have a decent Chip score by card rank alone in early antes.
+One of the best Jokers to have in the player's Joker slot when playing Abandoned Deck.  Since Redline cards are around the mid- to high-rank of cards, there is incentive to play 8s and 9s with 10s, Aces, and face cards so as to have a decent Chip score by card rank alone in early antes.
 
 ## Synergies
 
