@@ -1,4 +1,4 @@
-[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki) **::** << BACK << >> FORW >> 
+[Peridot Jokers Wiki Home Page](https://github.com/metal-cpu/peridot/wiki) **::** << <a href="https://github.com/metal-cpu/peridot/wiki/01-Pi"><img src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" alt="Pi" width="20" /></a> << >> <a href="https://github.com/metal-cpu/peridot/wiki/03-Coin-Ship"><img src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" alt="Coin Ship" width="20" /></a> >> 
 
 # Monument
 
