@@ -6,23 +6,23 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/e9f614f5-edee-4ceb-8c23-eb88b2413f29" /><br> <kbd>Buy Price: $4</kbd> <kbd>Sell Price: $2</kbd><br><kbd>Type: +m</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Sawtooth Wave** is a Common Additive Mult Joker that gives +4 Mult per scored randomly-determined rank. Rank increments every hand and resets after the highest rank in your deck.
+**Sawtooth Wave** is a Common Additive Mult Joker that gives +4 Mult per scored randomly-determined rank. Rank increments every hand and resets after the highest rank in the deck.
 
-If your deck entirely consists of cards of no rank (ex.: Stone cards), Sawtooth Wave will default to rank of 2.
+If the deck entirely consists of cards of no rank (ex.: Stone cards), Sawtooth Wave will default to rank of 2.
 
 ## Strategy
 
-Deck-fixing is a strength of this Joker.  As for an example, if you successfully remove all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Then after the trimming of cards, copying and duplicating the existing ranks in your deck can further improve scoring potential by making Sawtooth ranks more plentiful while cycling through the ranks faster.
+Deck-fixing is a strength of this Joker.  As for an example, if the player successfully removes all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Then after the trimming of cards, copying and duplicating the existing ranks in the deck can further improve scoring potential by making Sawtooth ranks more plentiful while cycling through the ranks faster.
 
 Keep an eye on what rank Sawtooth is on by checking the Joker description field often, since _rank increments every hand_, not every round.
 
-Be familiar with the ranks currently in your deck when you have Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks in a predictable manner (instead of randomly) towards the guarantee of hitting the rank you need in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits what you want.
+Be familiar with the ranks currently in the deck when having Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks in a predictable manner (instead of randomly) towards the guarantee of hitting the rank needed in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits the desired rank.
 
 ## Synergies
 
 ### Decks
 * Abandoned Deck
-  * The lack of face cards guarantees Sawtooth will loop all your deck's ranks quicker than usual.
+  * The lack of face cards guarantees Sawtooth will loop all the available ranks quicker than usual.
 * Painted Deck
   * The +1 hand size means increased chances of finding the card of the rank Sawtooth is on.
 * Erratic Deck
@@ -55,7 +55,7 @@ Be familiar with the ranks currently in your deck when you have Sawtooth.  Consi
    * Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
 
 * Hanged Man
-   * Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in your deck.
+   * Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in the deck.
 
 * Cryptid
    * Create more desirable ranks (Aces, any high-rank cards) with Cryptid.
@@ -83,7 +83,7 @@ Be familiar with the ranks currently in your deck when you have Sawtooth.  Consi
 ### Stakes
 
 * Blue Stake and higher
-   * With -1 hands, there is one less opportunity to increment Sawtooth towards hitting the rank you want to play and score the +4 Mult.
+   * With -1 hands, there is one less opportunity to increment Sawtooth towards hitting the needed rank to play and score the +4 Mult.
 
 ## Trivia
 
