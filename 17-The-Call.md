@@ -10,7 +10,7 @@
 
 ## Strategy
 
-Unlike with similarly-functioning Jokers such as Baron, Shoot The Moon, and Virtual Joker, the best and safest way to use The Call is with a more conservative amount of Wild cards in your deck rather than fixing your entire deck to be mostly Wild cards.  The reason is due to the fact that Wild cards can be completely debuffed by any of the suit-debuffing Boss Blinds.
+Unlike with similarly-functioning Jokers such as Baron, Shoot The Moon, and Virtual Joker, the best and safest way to use The Call is with a more conservative amount of Wild cards in your deck rather than fixing your entire deck to be mostly Wild cards.  The reason for this is due to the fact that Wild cards can be completely debuffed by any of the suit-debuffing Boss Blinds. But because of the X2 Mult on trigger (instead of X1.5 from Steel cards and Baron), there is incentive to have a relative few Wild cards in your deck.  So unlike Jokers such as Steel Joker, Lucky Cat, and Golden Eagle, getting Wild cards in your deck shouldn't be too much of a problem.  
 
 Build your Joker setup by pairing The Call with Mime and other triggering-on-held Jokers such as Shoot The Moon, Baron, and Virtual Joker.  Instead of enhancing every 5 or Queen or King into a Wild card, enhance every other of each rank.  The X2 mult trigger from Call is sufficient enough to get through many blinds with one or two Wild cards in hand.  Remember to move the held Wild cards to the right for more optimal scoring.
 
