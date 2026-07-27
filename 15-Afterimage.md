@@ -71,9 +71,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ## Decks
 
-* Black Deck
-
-   * Black Deck makes it difficult to use Afterimage on, as its -1 hand per round penalty means players will only have 2 hands to beat each blind.
+* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: This deck makes it difficult to use Afterimage, as its -1 hand per round penalty means players will only have 2 hands to beat each blind.
 
 ### Jokers
 
