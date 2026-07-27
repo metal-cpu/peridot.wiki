@@ -6,15 +6,15 @@
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/5463afc6-a9cc-4a46-8d75-81a4abca0cd9" /><br> <kbd>Buy Price: $10</kbd> <kbd>Sell Price: $5</kbd><br><kbd>Type: Effect</kbd> <kbd>Activation: Indep.</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: No</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
-**Prism** is a Rare Effect Joker which creates a random Spectral card after beating a Boss Blind.  There must be room in your consumable area.
+**Prism** is a Rare Effect Joker which creates a random Spectral card after beating a Boss Blind.  There must be room in the consumable area.
 
 ## Strategy
 
 A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one consumable slot open can be quite powerful.  And a Prism essentially pays for itself after 3 antes.
 
-This Joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since they encourage skipping blinds, you'll get to Boss Blinds quicker which will make Prism trigger sooner.
+This Joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since those Jokers encourage skipping blinds, the player will get to Boss Blinds quicker and will make Prism trigger sooner.
 
-You can wait until you have some scoring setup with at least 3 Jokers in place before adding a Prism.  One exception is where you pick up a Prism and either right away, or after at least one Prism trigger, you have a Hex in your consumable area.  Consider a Prism with some edition (Foil, Holographic, Polychrome) to add to your available Joker slot.  A Negative Prism should be an insta-grab.
+The player can wait until the player has some scoring setup with at least 3 Jokers in place before adding a Prism.  Consider a Prism with some edition (Foil, Holographic, preferably Polychrome) to add to an available Joker slot.  A Negative Prism should be an insta-grab.
 
 Any unneeded Spectral cards can be sold for $2 for a tiny amount of money generation every now and then.
 
@@ -48,7 +48,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 * Enhancement-type Jokers such as Golden Ticket, Steel Joker, Lucky Cat, Glass Joker, Stone Joker, and Golden Eagle will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 * Perkeo
-   * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve your play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
+   * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
 
 ### Vouchers
 
