@@ -10,9 +10,9 @@
 
 ## Strategy
 
-Once you have at least one playing card with a seal (or undoubtedly if you're playing on Ghost Deck), Sea Lion can be your go-to source of really good XMult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and you will have a strong High Card build in the works.
+Once the player has at least one playing card with a seal (or undoubtedly if playing on Ghost Deck), Sea Lion can be the go-to source of really good XMult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and the player will have a strong High Card build in the works.
 
-Apply seals to particular ranks for versatility.  Put Blue or Red Seals on: 5s if with Virtual Joker, Queens if with Shoot The Moon, or Kings if with Baron.  This way when you have mutiple sealed cards, you can play one for the Sea Lion trigger while you can leave the others held in hand for their Joker's respective effects to trigger.  Put Gold seals on other high-rank cards, while Purple seals can go to lower-ranks or those you don't mind discarding on a regular basis in your current run.
+Apply seals to particular ranks for versatility.  Put Blue or Red Seals on: 5s if with Virtual Joker, Queens if with Shoot The Moon, or Kings if with Baron.  This way when with mutiple sealed cards, the player can play one for the Sea Lion trigger while leaving the others held in hand for their Joker's respective effects to trigger.  Put Gold seals on other high-rank cards, while Purple seals can go to lower-ranks or those where the player doesn't mind discarding on a regular basis in the current run.
 
 Five-card hands benefit with having the card with the seal positioned last in the card-triggering order.
 
@@ -45,10 +45,10 @@ Five-card hands benefit with having the card with the seal positioned last in th
 ### Consumables
 
 * Deja Vu, Medium, Talisman, Trance 
-   * Add seal cards to your deck so that Sea Lion will need less discards to find a seal card to trigger.
+   * Add seal cards to the deck so that Sea Lion will need less discards to find a seal card to trigger.
 
 * Cryptid
-   * Make copies of sealed cards already in your deck.
+   * Make copies of sealed cards already in the deck.
 
 ## Anti-Synergies
 
