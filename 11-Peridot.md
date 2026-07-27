@@ -18,9 +18,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Decks
 
-* Abandoned Deck
-
-   * Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
+* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
 
 * Erratic Deck
 
