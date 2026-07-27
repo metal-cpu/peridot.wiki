@@ -21,8 +21,8 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 ## Synergies
 
 ### Decks
-* Black Deck
-    * Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
+
+* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: Having 6 Joker slots instead of 5 means Monument can have more +Chip value.
 * Anaglyph Deck
     * Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
 * Plasma Deck
