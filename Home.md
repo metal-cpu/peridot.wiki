@@ -11,7 +11,7 @@
 
 This is a relatively simple Balatro mod that adds 21 Jokers to the game.  The 21 Jokers follow the functional complexity of the vanilla 150 Jokers with minimal divergence.  
 
-This wiki will include discussions of each Joker, including some strategies on how to use Peridot Jokers together with the vanilla Jokers for optimal gameplay.
+This wiki will include discussions of each Joker, including some strategies on how to use Peridot Jokers for optimal gameplay.
 
 Please read the [Balatro Wiki](https://balatrowiki.org/w/Jokers#List_of_Jokers) for more details on the basics and for some terminology explanation.
 
