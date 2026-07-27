@@ -24,7 +24,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 * Painted Deck
   * The +1 hand size means increased chances of a 5 to be in hand before a play.
 * Erratic Deck
-  * This deck may start out with more 5s in the deck than usual.
+  * This deck may start out with more 5s than usual.
 
 ### Poker Hands
 
