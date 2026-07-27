@@ -66,8 +66,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 ## Anti-Synergies
 
 ## Decks
-* Abandoned Deck
-  * The complete lack of face cards will make Ferris Wheel useless (unless with Paredolia).
+* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The complete lack of face cards will make Ferris Wheel useless (unless with Paredolia).
 
 ### Jokers
 
