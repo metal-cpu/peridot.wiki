@@ -33,7 +33,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Jokers
 * Mime
-   * Duplicates the action of Virtual Joker including on the corresponding gold/steel enhancement applied on a 5.
+   * Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
 * The Bean, Juggler
    * The extra hand size offered by Bean and Juggler is certainly guaranteed to make a 5 show up when cards are drawn.
 * Trading Card
