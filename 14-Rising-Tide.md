@@ -53,9 +53,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Decks
 
-* Black Deck
-
-    * The Black Deck has poor synergy with Rising Tide due to their reduced number of hands.
+* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The Black Deck has poor synergy with Rising Tide due to their reduced number of hands.
 
 ### Jokers
 
