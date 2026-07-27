@@ -24,8 +24,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Decks
 
-* Abandoned Deck
-   * The smaller deck size allows for 7s to be played easier.
+* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The smaller deck size allows for 7s to be played easier.
 
 * Magic Deck
    * The extra consumable slot is very helpful to hold useful Planet, Tarot, and Spectral cards.
