@@ -23,8 +23,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 * Red Deck
   * The +1 discard will allow the player one more opportunity to find a Lightning card.
 
-* Abandoned Deck
-  * The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
+* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
 * Erratic Deck
   * An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
 
