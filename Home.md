@@ -1,4 +1,7 @@
-<a href="https://github.com/metal-cpu/peridot/wiki"><img src="https://github.com/user-attachments/assets/2a0d8435-2656-470e-be3e-c55edfe72867" alt="Peridot Jokers Wiki Home Page (current page)" width="33" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" />  <a href="https://github.com/metal-cpu/peridot/wiki/01-Pi"><img src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" alt="Pi" width="25" /></a> 
+<img width="25" alt="image" src="https://github.com/user-attachments/assets/cb9edc78-f690-46f6-a39e-fae892d7365d" /> <img width="25" alt="image" src="https://github.com/user-attachments/assets/cb9edc78-f690-46f6-a39e-fae892d7365d" /> <a href="https://github.com/metal-cpu/peridot/wiki"><img src="https://github.com/user-attachments/assets/2a0d8435-2656-470e-be3e-c55edfe72867" alt="Peridot Jokers Wiki Home Page (current page)" width="33" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" />  <a href="https://github.com/metal-cpu/peridot/wiki/01-Pi"><img src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" alt="Pi" width="25" /></a> 
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/cb9edc78-f690-46f6-a39e-fae892d7365d" />
+
 
 <img width="68" height="68" alt="image" src="https://github.com/user-attachments/assets/2a0d8435-2656-470e-be3e-c55edfe72867" /> Welcome to the **Peridot Jokers Wiki** home page!
 
