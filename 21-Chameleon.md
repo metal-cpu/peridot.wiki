@@ -12,9 +12,9 @@
 
 Chameleon is a unique Joker in that, given typically no suits are debuffed, it will guarantee XMult per hand without requiring much sophisticated setup or deck-fixing.  And this Joker can also benefit from "deck-bloating" (adding cards to the deck without much hesitation) almost as well as deck-fixing (where one suit is actively being changed to another or being completely removed from the deck for intensely strengthening a suit).
 
-If you get Chameleon in later antes, keep an eye on what suit Chameleon is on so that you can play on a hand that has the most XMult (assuming by that time you'll have modified the number of a few suits in your deck).
+If the player gets Chameleon in later antes, keep an eye on what suit Chameleon is on.  That way, the player can play on a hand that has the most XMult (assuming by that time the deck would have been modified to where the number of ranks per suit will change).
 
-Be aware that Chameleon will throttle down to X1 Mult if the suit it chooses for a particular hand is debuffed.  Have a reliable workaround in place just in case.
+Be aware that Chameleon will throttle all the way down to X1 Mult if the suit it chooses for a particular hand is debuffed.  Have a reliable workaround in place just in case.
 
 ## Synergies
 
@@ -49,7 +49,7 @@ Be aware that Chameleon will throttle down to X1 Mult if the suit it chooses for
 ### Consumables
 
 * Star, Moon, Sun, World
-  * Suit-changing Tarot cards can strengthen Chameleon when you need to in order to increase XMult.
+  * Suit-changing Tarot cards can strengthen Chameleon when needed to in order to increase XMult.
 
 * Lovers
   * A Wild card adds one of every suit to Chameleon's XMult calculation, making all of Chameleon's suit hits stronger.
