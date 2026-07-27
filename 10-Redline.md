@@ -16,8 +16,7 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 
 ### Decks
 
-* Abandoned Deck
-   * Lack of face cards and a reduced deck size will make Redline cards appear more frequently.
+* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Lack of face cards and a reduced deck size will make Redline cards appear more frequently.
 * Erratic Deck
    * Erratic Deck could also contain a great number of 8s or 9s which is preferred for Redline usage.
 
