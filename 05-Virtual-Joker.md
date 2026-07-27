@@ -28,7 +28,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Poker Hands
 
-* All hands that do not use 5s benefit from Virtual Joker, but moreso with card hands that are less than 5 cards
+* All hands that do not use 5s benefit from Virtual Joker, but moreso with poker hands that are less than 5 cards (ex.: High Card, Pair, etc.)
 * This Joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
 
 ### Jokers
