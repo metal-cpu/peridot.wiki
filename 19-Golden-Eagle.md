@@ -63,12 +63,6 @@ The side effect of this build is there will be hardly any Gold cards to keep hel
 
 ## Anti-Synergies
 
-### Jokers
-
-* Vampire
-
-  * Unless with Midas Mask, Vampire will remove any enhancement on played cards, possibly making Golden Eagle growth difficult.
-
 ### Blinds
 
 * The Pillar
