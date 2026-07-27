@@ -28,9 +28,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
    * Starting the deck with the Crystal Ball will give the player an extra consumable slot to hold more Spectral cards that can be used in a pinch.
 
-* Anaglyph Deck
-
-  * Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
+* <a href="https://balatrowiki.org/w/Anaglyph_Deck"><img src="https://github.com/user-attachments/assets/ae322d11-68c7-46eb-96f3-63493421d7af" alt="AnDeck" width="25" /></a> Anaglyph Deck: Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
 
 ### Jokers
 
