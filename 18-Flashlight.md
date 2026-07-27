@@ -10,11 +10,11 @@
 
 ## Strategy
 
-The sooner you get Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in XMult beyond X2 Mult.
+The sooner the player gets Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in XMult beyond X2 Mult.
 
 Retrigger Jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such Jokers will help too.
 
-Occasionally, the card Flashlight is on will bottom-deck (i.e. not draw even after using all discards and junk hand plays).  Be prepared for such by having other Jokers around or strengthening your deck and poker hands.
+Occasionally, the card Flashlight is on will bottom-deck (i.e. not draw even after using all discards and junk hand plays).  Be prepared for such by having other Jokers around or strengthening the deck and poker hands.
 
 Adding Smeared Joker can help a bit by cuting down the use of discards and junk hand plays for finding what Flashlight is on.
 
@@ -23,7 +23,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Decks
 
 * Abandoned Deck
-   * 40 cards in the deck will ensure you find your Flashlight card without hopefully expending all your discards.
+   * Though no 100% guarantee, the 40 cards in deck will ensure the Flashlight card is found without hopefully expending all the discards.
 
 * Checkered Deck
    * Having essentially two of each card can make finding the card Flashlight is on easier.
@@ -55,7 +55,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Consumables
 
 * Sun, Moon, Star, World
-  * Carry a suit-changing Tarot with you to the blind to help reduce the expense towards getting the card you need for Flashlight.
+  * Carry a suit-changing Tarot to the blind to help reduce the expense towards getting the card needed for Flashlight.
 
 * Death
   * Convert a card into what Flashlight is currently on and have at least one extra Flashlight trigger.
