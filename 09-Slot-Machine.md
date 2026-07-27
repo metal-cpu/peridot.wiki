@@ -80,7 +80,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 * Nebula Deck
   * Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
-* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a>Black Deck: The deck's fewer hands does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate consumables.
+* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The deck's fewer hands does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate consumables.
 
 ### Jokers
 
