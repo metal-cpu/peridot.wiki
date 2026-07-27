@@ -12,7 +12,7 @@
 
 Consistently playing the same hands will result in a constantly increasing Mult boost, but unlike with Supernova, across all played hands, which can stay useful until late game. The effect is retroactive, meaning players immediately benefit from all the accumulated Mult before buying this Joker.
 
-Unlike other scaling Jokers which start at 0 of their respective element, Rising Tide will immediately give you Mult upon discovery or purchase.
+Unlike other scaling Jokers which start at 0 of their respective element, Rising Tide will immediately give Mult upon discovery or purchase.
 
 ## Synergies
 
@@ -32,13 +32,13 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
     * Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
 
 * Green Joker
-    * Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit your run's potential above Ante 9 or 10).
+    * Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit the run's potential above Ante 9 or 10).
 
 * Card Sharp
     * Card Sharp gives X3 Mult when the same hand is played more than once in a round.
 
 * Space Joker
-    * Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, you can achieve very high levels for said hand.
+    * Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
 
 * Burnt Joker
     * Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
