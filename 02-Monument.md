@@ -57,8 +57,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Decks
 
-* Painted Deck
-   * Having 4 Joker slots will make Monument less effective compared to the more usual 5 Joker slots in most other decks.
+* <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck: Having 4 Joker slots will make Monument less effective compared to the more usual 5 Joker slots in most other decks.
 
 ### Jokers
 
