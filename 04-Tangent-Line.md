@@ -1,4 +1,9 @@
+<table><tr><td>
 <a href="https://github.com/metal-cpu/peridot/wiki/03-Coin-Ship"><img src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" alt="Coin Ship" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/2b1659bd-5d44-4c3f-97ef-80d0d3aee577" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/c63cf7c2-7674-47d1-a9e7-242709c7635b" alt="Virtual Joker" width="25" /></a>
+</td>
+</tr>
+</table>
+
 
 # Tangent Line
 
