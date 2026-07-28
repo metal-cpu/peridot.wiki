@@ -69,15 +69,14 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Blinds
 
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" />
-
-* <a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf
-   * Unless the player can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
+* <a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf: Unless the player can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
 
 ### Stakes
 
-* Gold Stake
-   * All Rental Jokers will have a $1 sell value. 
+<img width="58" height="58" alt="image" src="https://github.com/user-attachments/assets/d62fcd93-24ac-4585-b8ae-4d2e59044adb" />
+
+
+* <a href="https://balatrowiki.org/w/Stakes"><img src="https://github.com/user-attachments/assets/d62fcd93-24ac-4585-b8ae-4d2e59044adb" alt="GoldStake" width="25" /></a> Gold Stake: All Rental Jokers will have a $1 sell value. 
 
 ## Trivia
 
