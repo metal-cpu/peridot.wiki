@@ -33,8 +33,7 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net t
 
 ### Boss Blinds
 
-* <a href="https://balatrowiki.org/w/The_Needle"><img src="https://github.com/user-attachments/assets/d95601a9-3517-4535-8459-87804bd13382" alt="TheNeedle" width="25" /></a> The Needle
-   * Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
+* <a href="https://balatrowiki.org/w/The_Needle"><img src="https://github.com/user-attachments/assets/d95601a9-3517-4535-8459-87804bd13382" alt="TheNeedle" width="25" /></a> The Needle: Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
 
 ## Trivia
 * The Japanse kanji character written on the ship's main sail is the Japanese Kanji symbol 宝 (takara) which means "treasure".
