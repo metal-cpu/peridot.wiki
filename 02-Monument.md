@@ -69,7 +69,9 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Blinds
 
-* Verdant Leaf
+<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" />
+
+* <a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf
    * Unless the player can score enough with all playing cards debuffed, Monument will lose +Chips value since Verdant Leaf requires selling a Joker.
 
 ### Stakes
