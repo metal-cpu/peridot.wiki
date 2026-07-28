@@ -40,9 +40,10 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 * <a href="https://balatrowiki.org/w/Swashbuckler"><img src="https://github.com/user-attachments/assets/c3d53639-f13b-4080-9180-c308110e705c" alt="Swashbuckler" width="25" /></a> Swashbuckler: Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
 
 * <a href="https://balatrowiki.org/w/Egg"><img src="https://github.com/user-attachments/assets/39e303f8-e56e-499e-aaae-420b35d54966" alt="Egg" width="25" /></a> Egg: Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
-* Gift Card
-   * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
-      * Chip growth per round = ((Sell value of all other Jokers) + (Number of other Joker)) * 10 
+
+
+* Gift Card: adds to the sell value for all other jokers at once, effectively scaling Monument over time.
+
 
 ### Vouchers
 
