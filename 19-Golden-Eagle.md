@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/79ebdaba-4f98-4307-a8c8-3db5493fea5a" alt="Flashlight" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/2c935c41-8f9f-491a-a240-9d6b500733f9" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/20-Sea-Lion"><img src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" alt="Sea Lion" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/79ebdaba-4f98-4307-a8c8-3db5493fea5a" alt="Flashlight" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/2c935c41-8f9f-491a-a240-9d6b500733f9" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/20-Sea-Lion"><img src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" alt="Sea Lion" width="25" /></a>
 </td>
 </tr>
 </table>
