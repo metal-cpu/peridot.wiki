@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/d45b898e-5ea7-4538-942a-5088c573ad43" alt="Afterimage" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/98898455-5610-4fed-961d-d93f0dc6b5a9" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/c05f607f-945e-4a8a-b3b7-6ef4b4cd20fe" alt="The Call" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/d45b898e-5ea7-4538-942a-5088c573ad43" alt="Afterimage" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/98898455-5610-4fed-961d-d93f0dc6b5a9" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/c05f607f-945e-4a8a-b3b7-6ef4b4cd20fe" alt="The Call" width="25" /></a>
 </td>
 </tr>
 </table>
