@@ -37,11 +37,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 ### Jokers
 * All high-value Jokers of highest rarities or editioned versions benefit Monument by more effectively raising the +Chips value.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/c3d53639-f13b-4080-9180-c308110e705c" />
-
-
-* <a href="https://balatrowiki.org/w/Swashbuckler"><img src="https://github.com/user-attachments/assets/c3d53639-f13b-4080-9180-c308110e705c" alt="Swashbuckler" width="25" /></a>Swashbuckler
-   * Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
+* <a href="https://balatrowiki.org/w/Swashbuckler"><img src="https://github.com/user-attachments/assets/c3d53639-f13b-4080-9180-c308110e705c" alt="Swashbuckler" width="25" /></a> Swashbuckler: Since Swashbuckler is the Mult-equivalent of Monument, they too can grow by way of other Jokers' sell value.
 * Egg
    * Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 * Gift Card
