@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/b70b52ce-6438-4479-bc27-16420e519edc" alt="Peridot" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/a26c255a-bbec-467e-8d3e-ea7592ac75b6" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/b70b52ce-6438-4479-bc27-16420e519edc" alt="Peridot" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/a26c255a-bbec-467e-8d3e-ea7592ac75b6" width="30" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a>
 </td>
 </tr>
 </table>
