@@ -23,13 +23,9 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net t
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlDeck" width="25" /></a> Blue Deck: The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
+* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
 
 ### Jokers
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/4eb288d9-730c-47b9-a960-32ca55ac0f88" />
 
 * <a href="https://balatrowiki.org/w/Acrobat"><img src="https://github.com/user-attachments/assets/4eb288d9-730c-47b9-a960-32ca55ac0f88" alt="Acrobat" width="25" /></a> Acrobat, <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk: Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
 
