@@ -42,7 +42,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 * <a href="https://balatrowiki.org/w/Egg"><img src="https://github.com/user-attachments/assets/39e303f8-e56e-499e-aaae-420b35d54966" alt="Egg" width="25" /></a> Egg: Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 * Gift Card
    * Monument's +Chips total will grow each round based on the amount of Jokers getting the increase sell value
-      * Chip growth per round = (Sell value of all other Jokers) + (Number of other Joker)   
+      * Chip growth per round = 10 * (Sell value of all other Jokers) + (Number of other Joker)   
 
 ### Vouchers
 
