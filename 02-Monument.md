@@ -51,8 +51,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Consumables
 
-* Wheel of Fortune
-  * Turning a clean Joker in the player's Joker Slots into an editioned version will instantly increase Monument's +Chips.
+* <a href="https://balatrowiki.org/w/The_Wheel_of_Fortune"><img src="https://github.com/user-attachments/assets/18d0f15d-fe05-4d4e-be26-c3ec00c168d8" alt="WheelOfFortune" width="25" /></a> Wheel of Fortune: Turning a clean Joker in the player's Joker Slots into an editioned version will instantly increase Monument's +Chips.
 
 ## Anti-Synergies
 
