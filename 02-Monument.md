@@ -41,8 +41,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 * <a href="https://balatrowiki.org/w/Egg"><img src="https://github.com/user-attachments/assets/39e303f8-e56e-499e-aaae-420b35d54966" alt="Egg" width="25" /></a> Egg: Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 
-
-* Gift Card: adds to the sell value for all other jokers at once, effectively scaling Monument over time.
+* <a href="https://balatrowiki.org/w/Gift_Card"><img src="https://github.com/user-attachments/assets/f3fed0d0-1b05-4d2f-b47f-11ed1197069d" alt="Egg" width="25" /></a> Gift Card: adds to the sell value for all other jokers at once, effectively scaling Monument over time.
 
 
 ### Vouchers
