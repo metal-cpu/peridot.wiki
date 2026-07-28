@@ -1,4 +1,8 @@
+<table><tr><td>
 <a href="https://github.com/metal-cpu/peridot/wiki/16-Prism"><img src="https://github.com/user-attachments/assets/5e0bbf49-99e1-4a52-8450-180780e80770" alt="Prism" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/902733d2-74b7-44bb-b04f-fb3b99ebf12d" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/79ebdaba-4f98-4307-a8c8-3db5493fea5a" alt="Flashlight" width="25" /></a>
+</td>
+</tr>
+</table>
 
 # The Call
 
