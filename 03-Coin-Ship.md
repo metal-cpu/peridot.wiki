@@ -2,7 +2,6 @@
 <a href="https://github.com/metal-cpu/peridot/wiki/02-Monument"><img src="https://github.com/user-attachments/assets/4657809f-7c05-4164-b0ea-41418f8e814f" alt="Monument" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" width="35" />  </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/04-Tangent-Line"><img src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" alt="Tangent Line" width="25" /></a>
 </td></tr></table>
 
-
 # Coin Ship
 
 <img align="left" src="https://github.com/user-attachments/assets/184826a9-8d79-4535-85f6-2ab4c10f5250" width="95" />
