@@ -46,10 +46,9 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Hone"><img src="https://github.com/user-attachments/assets/b43229ec-cc95-4785-8b0e-efb1eff5a6ac" alt="Hone" width="25" /></a> Hone, <a href="https://balatrowiki.org/w/Glow_Up"><img src="https://github.com/user-attachments/assets/ce1e5e75-d4f8-49e5-a4e1-5b1837f31ebe" alt="GlowUp" width="25" /></a> Glow Up
-   * Hone and Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
-* Antimatter
-   * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
+* <a href="https://balatrowiki.org/w/Hone"><img src="https://github.com/user-attachments/assets/b43229ec-cc95-4785-8b0e-efb1eff5a6ac" alt="Hone" width="25" /></a> Hone, <a href="https://balatrowiki.org/w/Glow_Up"><img src="https://github.com/user-attachments/assets/ce1e5e75-d4f8-49e5-a4e1-5b1837f31ebe" alt="GlowUp" width="25" /></a> Glow Up: Hone and Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
+
+* <a href="https://balatrowiki.org/w/Hone"><img src="https://github.com/user-attachments/assets/30e4a3f2-c48b-4aea-8eec-de44c0b0bff2" alt="Hone" width="25" /></a> Antimatter: Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
 
 ### Consumables
 
