@@ -23,6 +23,9 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net t
 
 ### Decks
 
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" />
+
+
 * Blue Deck
    * The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
 
