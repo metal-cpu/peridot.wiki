@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/06-Sawtooth-Wave"><img src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" alt="Sawtooth Wave" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/9dd34b38-2d41-46be-a7f9-621096573900" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/06-Sawtooth-Wave"><img src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" alt="Sawtooth Wave" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/9dd34b38-2d41-46be-a7f9-621096573900" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a>
 </td>
 </tr>
 </table>
