@@ -1,4 +1,8 @@
+<table><tr><td>
 <a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a> <img width="25" alt="image" src="https://github.com/user-attachments/assets/e3df50d5-4022-434d-8743-c500fdda97d6" /> <img src="https://github.com/user-attachments/assets/a2e3a354-ef8e-4fdd-9196-6a6df2361644" width="30" />  <img width="25" alt="image" src="https://github.com/user-attachments/assets/b5e449fb-7343-4f01-a6ca-8f3572e62c00" /> <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/d45b898e-5ea7-4538-942a-5088c573ad43" alt="Afterimage" width="25" /></a>
+</td>
+</tr>
+</table>
 
 # Rising Tide
 
