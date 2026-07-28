@@ -41,13 +41,13 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 * <a href="https://balatrowiki.org/w/Egg"><img src="https://github.com/user-attachments/assets/39e303f8-e56e-499e-aaae-420b35d54966" alt="Egg" width="25" /></a> Egg: Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 
-* <a href="https://balatrowiki.org/w/Gift_Card"><img src="https://github.com/user-attachments/assets/f3fed0d0-1b05-4d2f-b47f-11ed1197069d" alt="Egg" width="25" /></a> Gift Card: adds to the sell value for all other jokers at once, effectively scaling Monument over time.
+* <a href="https://balatrowiki.org/w/Gift_Card"><img src="https://github.com/user-attachments/assets/f3fed0d0-1b05-4d2f-b47f-11ed1197069d" alt="GiftCard" width="25" /></a> Gift Card: adds to the sell value for all other jokers at once, effectively scaling Monument over time.
 
 
 ### Vouchers
 
-* Hone / Glow Up
-   * Hone / Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
+* <a href="https://balatrowiki.org/w/Hone"><img src="https://github.com/user-attachments/assets/b43229ec-cc95-4785-8b0e-efb1eff5a6ac" alt="Hone" width="25" /></a> Hone, <a href="https://balatrowiki.org/w/Glow_Up"><img src="https://github.com/user-attachments/assets/ce1e5e75-d4f8-49e5-a4e1-5b1837f31ebe" alt="GlowUp" width="25" /></a> Glow Up
+   * Hone and Glow Up will make editioned Jokers (Foil, Holographic, Polychrome, Negative) appear in the shop much more frequent.
 * Antimatter
    * Adding a Joker to the extra Joker slot provided by Antimatter will help Monument grow. 
 
