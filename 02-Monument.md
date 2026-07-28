@@ -28,11 +28,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 * <a href="https://balatrowiki.org/w/Anaglyph_Deck"><img src="https://github.com/user-attachments/assets/ae322d11-68c7-46eb-96f3-63493421d7af" alt="AnDeck" width="25" /></a> Anaglyph Deck: Using Double Tags on Negative Tags can easily help add more Jokers and significantly increase Monument's effectiveness.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/e51891b3-7c00-41ab-b8d0-bfcdc81c612e" />
-
-
-* <a href="https://balatrowiki.org/w/Plasma_Deck"><img src="https://github.com/user-attachments/assets/e51891b3-7c00-41ab-b8d0-bfcdc81c612e" alt="PlasmaDeck" width="25" /></a> Plasma Deck
-    * Benefits from the large amount of Chips, which, when balanced, greatly boost the score for the played hand.
+* <a href="https://balatrowiki.org/w/Plasma_Deck"><img src="https://github.com/user-attachments/assets/e51891b3-7c00-41ab-b8d0-bfcdc81c612e" alt="PlasmaDeck" width="25" /></a> Plasma Deck:  Benefits from the large amount of Chips, which, when balanced, greatly boost the score for the played hand.
 
 ### Poker Hands
 
