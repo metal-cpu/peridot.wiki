@@ -65,10 +65,6 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 
 ### Vouchers
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/1d08212c-804c-4424-96c6-25a30b2f135c" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/f35c7ec1-b69f-4b62-aa0d-e5f215c57419" />
-
    * <a href="https://balatrowiki.org/w/Clearance_Sale"><img src="https://github.com/user-attachments/assets/1d08212c-804c-4424-96c6-25a30b2f135c" alt="ClearanceSale" width="25" /></a> Clearance Sale, <a href="https://balatrowiki.org/w/Liquidation"><img src="https://github.com/user-attachments/assets/f35c7ec1-b69f-4b62-aa0d-e5f215c57419" alt="Liquidation" width="25" /></a> Liquidation: These vouchers will reduce the sell price of all Jokers, including those already in the player's Joker slots.
 
 ### Blinds
