@@ -24,14 +24,11 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Decks
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" />
+* <a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck: The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
 
-* Red Deck
-  * The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
-* Painted Deck
-  * The +1 hand size means increased chances of a 5 to be in hand before a play.
-* Erratic Deck
-  * This deck may start out with more 5s than usual.
+* <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck: The +1 hand size means increased chances of a 5 to be in hand before a play.
+
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: This deck may start out with more 5s than usual.
 
 ### Poker Hands
 
