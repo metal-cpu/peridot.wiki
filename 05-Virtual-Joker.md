@@ -67,17 +67,13 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Apply a red seal to a 5 for an extra trigger.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/2f9dabb8-f478-48d4-bbe8-9e9fd3eeaa17" />
-
 * <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Incantation" width="25" /></a> Incantation: Worthwhile chance to get some enhanced 5s.
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/1e0958c7-9cc5-407a-a975-041e0a4a6678" />
 
 * <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Cryptid" width="25" /></a> Cryptid: Create more 5s with Cryptid.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="Cryptid" width="25" /></a> The Serpent: As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
 
 ## Anti-Synergies
 
