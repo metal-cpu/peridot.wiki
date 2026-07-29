@@ -67,9 +67,9 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Apply a red seal to a 5 for an extra trigger.
 
-* <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Incantation" width="25" /></a> Incantation: Worthwhile chance to get some enhanced 5s.
+* <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation: Worthwhile chance to get some enhanced 5s.
 
-* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Cryptid" width="25" /></a> Cryptid: Create more 5s with Cryptid.
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Create more 5s with Cryptid.
 
 ### Blinds
 
