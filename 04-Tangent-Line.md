@@ -26,8 +26,7 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 
 ### Decks
 
-* Blue Deck
-   * The extra playable hand allows Tangent Line to grow an extra +5 Chips.
+* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: The extra playable hand allows Tangent Line to grow an extra +5 Chips.
 
 ### Poker Hands
   * All except the previously-played poker hand benefit from this Joker.
