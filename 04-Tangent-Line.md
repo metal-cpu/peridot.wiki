@@ -32,8 +32,8 @@ Tangent Line can work even when there's no particular deck-fixing route discover
   * All except the previously-played poker hand benefit from this Joker.
 
 ### Jokers
-* Obelisk
-   * After setting up Obelisk with some many-played card hand, alternate between two barely played card hands to grow both Obelisk and Tangent Line.
+
+* <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk: After setting up Obelisk with some many-played card hand, alternate between two barely played card hands to grow both Obelisk and Tangent Line.
 
 ## Anti-synergies
 
