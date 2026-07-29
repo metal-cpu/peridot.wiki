@@ -73,7 +73,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: Increasing hand size increases the chances of having multiple 5s drawn to hand. 
 
 ## Anti-Synergies
 
