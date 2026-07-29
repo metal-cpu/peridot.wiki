@@ -33,9 +33,9 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a>Square Joker: The four-card combinations played in a way to build Tangent Line can also grow Square Joker by +4 Chips.
+* <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker: The four-card combinations played in a way to build Tangent Line can also grow Square Joker by +4 Chips.
 
-* Four Fingers: Have more poker hand options available to alternate from with using 4 instead of 5 cards to make Flushes and Straights.
+* <a href="https://balatrowiki.org/w/Four_Fingers"><img src="https://github.com/user-attachments/assets/5d2eb31a-ac2b-474a-a313-90dc60dfd27a" alt="FourFingers" width="25" /></a> Four Fingers: Have more poker hand options available to alternate from with using 4 instead of 5 cards to make Flushes and Straights.
 
 * <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk: After setting up Obelisk with some many-played card hand, alternate between two barely played card hands to grow both Obelisk and Tangent Line.
 
