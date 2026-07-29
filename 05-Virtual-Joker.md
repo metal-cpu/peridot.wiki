@@ -77,11 +77,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Jokers
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" />
-
-* Stuntman and Merry Andy
+* <a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman, <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy
   * The reduction of hand size will reduce the chances of drawing a 5.
 
 ### Blinds
