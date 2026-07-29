@@ -51,26 +51,22 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Consumables
 
-* Death and Strength
-   * Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
+* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
 
-* Hanged Man
-   * Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in the deck.
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in the deck.
 
-* Cryptid
-   * Create more desirable ranks (Aces, any high-rank cards) with Cryptid.
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Create more desirable ranks (Aces, any high-rank cards) with Cryptid.
 
 ### Blinds
 
-* The Serpent
-   * Hand size growth increases the odds of the Sawtooth rank drawing. 
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: Hand size growth increases the odds of the Sawtooth rank drawing. 
 
 ## Anti-Synergies
 
 ### Jokers
 
 * Stuntman and Merry Andy
-  * The reduction of hand size will reduce the chances of drawing a 5.
+  * The reduction of hand size will reduce the chances of drawing a Sawtooth rank.
 
 ### Blinds
 
