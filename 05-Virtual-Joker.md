@@ -84,14 +84,11 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 * <a href="https://balatrowiki.org/w/The_Hook"><img src="https://github.com/user-attachments/assets/f7f2d644-5e07-4606-afb4-4d35b09638b2" alt="TheHook" width="25" /></a> The Hook: This boss blind may randomly discard any or all 5s held in hand.
 
 
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/287aba51-9fd1-4038-b467-35bc3eba7f66" />
 
-* The Psychic
+* <a href="https://balatrowiki.org/w/The_Psychic"><img src="https://github.com/user-attachments/assets/287aba51-9fd1-4038-b467-35bc3eba7f66" alt="ThePsychic" width="25" /></a> The Psychic
    * Requiring to play 5 cards per hand may force the player to play 5s.
 
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" />
-
-* The Manacle
+* <a href="https://balatrowiki.org/w/The_Manacle"><img src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" alt="TheManacle" width="25" /></a> The Manacle
    * -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
 
 <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" />
