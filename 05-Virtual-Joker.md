@@ -39,12 +39,11 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime: Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
 
-* <a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean, <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler
-   * The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up when cards are drawn.
-* Trading Card
-   * Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
-* The Call
-   * Wild 5s will score their +Mult before Call's XMult triggers.
+* <a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean, <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler: The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up when cards are drawn.
+
+* <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card: Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
+
+* <a href="https://github.com/metal-cpu/peridot/17-The-Call"><img src="https://github.com/user-attachments/assets/740e227b-f5ba-4833-a43e-6b49570ee275" alt="TheCall" width="25" /></a> The Call: Wild 5s will score their +Mult before Call's XMult triggers.
 
 ### Booster Packs
 
