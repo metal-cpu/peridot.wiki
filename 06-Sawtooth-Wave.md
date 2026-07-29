@@ -65,20 +65,17 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Jokers
 
-* Stuntman and Merry Andy
-  * The reduction of hand size will reduce the chances of drawing a Sawtooth rank.
+* <a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman, <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy: The reduction of hand size will reduce the chances of drawing a Sawtooth rank.
 
 ### Blinds
 
-* Cerulean Bell
-   * May force a different rank to be played and complicate any pre-existing setup with Sawtooth.
+* <a href="https://balatrowiki.org/w/Cerulean_Bell"><img src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" alt="CeruleanBell" width="25" /></a> Cerulean Bell: May force a different rank to be played and complicate any pre-existing setup with Sawtooth.
 
-* The Manacle
-   * -1 hand size can possibly limit the chances of drawing a Sawtooth rank during the round.
+* <a href="https://balatrowiki.org/w/The_Manacle"><img src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" alt="TheManacle" width="25" /></a> The Manacle: -1 hand size can possibly limit the chances of drawing a Sawtooth rank during the round.
 
 ### Stakes
 
-* Blue Stake and higher
+* <a href="https://balatrowiki.org/w/Stakes"><img src="https://github.com/user-attachments/assets/ab5366ae-5c7a-4e08-afb5-7b8d3564e53e" alt="BlueStake" width="25" /></a> Blue Stake and higher
    * With -1 hands, there is one less opportunity to increment Sawtooth towards hitting the needed rank to play and score the +4 Mult.
 
 ## Trivia
