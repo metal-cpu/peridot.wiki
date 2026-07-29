@@ -36,10 +36,10 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 * This Joker may encourage more Straights, especially of high ranks such as the Ace-high straight.
 
 ### Jokers
-* Mime
-   * Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
+
+* <a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime: Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
 * The Bean, Juggler
-   * The extra hand size offered by Bean and Juggler is certainly guaranteed to make a 5 show up when cards are drawn.
+   * The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up when cards are drawn.
 * Trading Card
    * Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
 * The Call
