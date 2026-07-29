@@ -43,13 +43,11 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Booster Packs
 
-* <a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/8c9bb1a2-8fb2-4dd8-acef-3cdc1a7bc73b" alt="ArcanaPack" width="25" /></a> Arcana Packs
-   * Hanged Man, Death, and Strength cards are great for deck-fixing alongside Sawtooth Wave.
+* <a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/8c9bb1a2-8fb2-4dd8-acef-3cdc1a7bc73b" alt="ArcanaPack" width="25" /></a> Arcana Pack: Hanged Man, Death, and Strength cards are great for deck-fixing alongside Sawtooth Wave.
 
 ### Vouchers
 
-* Paintbrush and Palette
-   * Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
+* Paintbrush, Palette: Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
 
 ### Consumables
 
