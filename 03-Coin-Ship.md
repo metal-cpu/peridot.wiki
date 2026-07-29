@@ -28,6 +28,13 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net t
 
 * <a href="https://balatrowiki.org/w/Acrobat"><img src="https://github.com/user-attachments/assets/4eb288d9-730c-47b9-a960-32ca55ac0f88" alt="Acrobat" width="25" /></a> Acrobat, <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk: Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
 
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" />
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" />
+
+
+* <a href="https://balatrowiki.org/w/Blueprint"><img src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" alt="Blueprint" width="25" /></a> Blueprint, <a href="https://balatrowiki.org/w/Brainstorm"><img src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" alt="Brainstorm" width="25" /></a> Brainstorm: As these Copy Jokers are quite strong in almost every single situation, they each have the awesome power of doubling the amount of money earned at the time each hand starts to be played.
+
 ## Anti-synergies
 
 ### Boss Blinds
