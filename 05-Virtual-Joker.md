@@ -23,6 +23,9 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 ## Synergies
 
 ### Decks
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" />
+
 * Red Deck
   * The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
 * Painted Deck
