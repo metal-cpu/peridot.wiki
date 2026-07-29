@@ -87,19 +87,9 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/The_Manacle"><img src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" alt="TheManacle" width="25" /></a> The Manacle: -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
 
-
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" />
-
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" />
-
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" />
-
 * <a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window: Debuffing a suit via any of the 4 may significantly reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
 
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" />
-
-* Cerulean Bell
-   * May force a 5 in the hand to be either played or discarded.
+* <a href="https://balatrowiki.org/w/Cerulean_Bell"><img src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" alt="CeruleanBell" width="25" /></a> Cerulean Bell: May force a 5 in the hand to be either played or discarded.
 
 * <a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf: Debuffs all cards drawn to hand, including 5s, until a Joker is sold.
 
