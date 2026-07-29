@@ -37,15 +37,14 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 * Hands containing a Pair or a Three-of-a-Kind of the Sawtooth rank. 
 
 ### Jokers
-* Turtle Bean
-   * The extra hand size increases likelihood of Sawtooth rank appearing.
-* Trading Card
-   * Trading Card can help towards trimming off all of a particular lower-rank. 
+* <a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean, <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler: The extra hand size increases likelihood of Sawtooth rank appearing.
+
+* <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card: Trading Card can help towards trimming off all of a particular lower-rank. 
 
 ### Booster Packs
 
-* Arcana Packs
-   * Hanged Man, Death, and Strength cards are great for deck-fixing around Sawtooth Wave.
+* <a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/8c9bb1a2-8fb2-4dd8-acef-3cdc1a7bc73b" alt="ArcanaPack" width="25" /></a> Arcana Packs
+   * Hanged Man, Death, and Strength cards are great for deck-fixing alongside Sawtooth Wave.
 
 ### Vouchers
 
