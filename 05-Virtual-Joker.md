@@ -57,27 +57,27 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Convert non-5s into 5s, and make more 5s in the deck by converting any drawn 4s into 5s.
 
-* <a href="https://balatrowiki.org/w/Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out non-5s to make 5s easier to draw.
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out non-5s to make the existing 5s in the deck easier to draw.
 
-* Chariot
-   * Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
 
-* Devil
-   * Turn a 5 into a gold 5 for an additional post-score $3.
 
-* Deja Vu
-   * Apply a red seal to a 5 for an extra trigger.
+* <a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot: Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
 
-* Incantation
-   * One of, if not multiple, added enhanced cards can be 5s.
+* <a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil: Turn a 5 into a gold 5 for an additional earned $3.
 
-* Cryptid
-   * Create more 5s with Cryptid.
+* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Apply a red seal to a 5 for an extra trigger.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/2f9dabb8-f478-48d4-bbe8-9e9fd3eeaa17" />
+
+* <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Incantation" width="25" /></a> Incantation: Worthwhile chance to get some enhanced 5s.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/1e0958c7-9cc5-407a-a975-041e0a4a6678" />
+
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="Cryptid" width="25" /></a> Cryptid: Create more 5s with Cryptid.
 
 ### Blinds
 
-* The Serpent
-   * As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="Cryptid" width="25" /></a> The Serpent: As hand size increases per minimal discard/play, the chances of having multiple 5s drawn to hand increase. 
 
 ## Anti-Synergies
 
