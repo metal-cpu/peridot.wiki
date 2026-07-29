@@ -81,8 +81,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Blinds
 
-* The Hook
-   * This boss blind may randomly discard any or all 5s held in hand.
+* <a href="https://balatrowiki.org/w/The_Hook"><img src="https://github.com/user-attachments/assets/f7f2d644-5e07-4606-afb4-4d35b09638b2" alt="TheHook" width="25" /></a>The Hook: This boss blind may randomly discard any or all 5s held in hand.
 
 * The Psychic
    * Requiring to play 5 cards per hand may force the player to play 5s.
