@@ -55,8 +55,8 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Consumables
 
-* Death and Strength
-   * Convert non-5s into 5s, and make more 5s in the deck by converting any 4s come across into 5s.
+* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death,<a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
+   * Convert non-5s into 5s, and make more 5s in the deck by converting any drawn 4s into 5s.
 
 * Hanged Man
    * Trim out non-5s to make 5s easier to draw.
