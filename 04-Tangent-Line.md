@@ -4,7 +4,6 @@
 </tr>
 </table>
 
-
 # Tangent Line
 
 <img align="left" src="https://github.com/user-attachments/assets/2b1659bd-5d44-4c3f-97ef-80d0d3aee577" width="95" />
@@ -20,7 +19,6 @@ The +5 Chips gain will only trigger if the player doesn't play the same card han
 Pick two different card hands to play every other hand, and Tangent Line will play well for most of the blinds.  The card hands which are among the most easy to draw per hand are the lower-tier, such as High Card, Pair, Two-Pair, and Three-of-a-Kind.
 
 Tangent Line can work even when there's no particular deck-fixing route discovered as of yet or pivoting opportunity presented. As play progresses, once the player does pivot to a certain gameplay route, they'll by that time probably have Tangent Line with a decent amount of Chips to help score with and not be concerned for its continuing growth, or just outright sell it for something better during the later antes.
-
 
 ## Synergies
 
