@@ -75,7 +75,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Stakes
 
-* <a href="https://balatrowiki.org/w/Stakes"><img src="https://github.com/user-attachments/assets/ab5366ae-5c7a-4e08-afb5-7b8d3564e53e" alt="BlueStake" width="25" /></a> Blue Stake and higher: With -1 hands, there is one less opportunity to increment Sawtooth towards hitting the needed rank to play and score the +4 Mult.
+* <a href="https://balatrowiki.org/w/Stakes"><img src="https://github.com/user-attachments/assets/ab5366ae-5c7a-4e08-afb5-7b8d3564e53e" alt="BlueStake" width="25" /></a> Blue Stake and higher: With -1 hands per round, there will be generally one less opportunity per round in the higher stakes for guiding Sawtooth towards hitting the needed rank for scoring the +4 Mult.  
 
 ## Trivia
 
