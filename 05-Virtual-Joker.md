@@ -59,8 +59,6 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 * <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out non-5s to make the existing 5s in the deck easier to draw.
 
-
-
 * <a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot: Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
 
 * <a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil: Turn a 5 into a gold 5 for an additional earned $3.
@@ -78,6 +76,10 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 ## Anti-Synergies
 
 ### Jokers
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" />
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" />
 
 * Stuntman and Merry Andy
   * The reduction of hand size will reduce the chances of drawing a 5.
