@@ -38,8 +38,8 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 ## Anti-synergies
 
 ### Blinds
-* The Mouth
-   * Only one possible Tangent Line trigger in this blind since only one hand type can be played.
+
+* <a href="https://balatrowiki.org/w/The_Mouth"><img src="https://github.com/user-attachments/assets/55e40b11-3f7d-49cc-beff-6fcdd45dc06c" alt="Obelisk" width="25" /></a> The Mouth: Only one possible Tangent Line trigger in this blind since only one hand type can be played.
 
 ## Trivia
 
