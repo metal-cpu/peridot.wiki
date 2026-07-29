@@ -47,7 +47,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Vouchers
 
-* Paintbrush, Palette: Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
+* <a href="https://balatrowiki.org/w/Paint_Brush"><img src="https://github.com/user-attachments/assets/8d993234-bb3e-4012-9d90-69be2f26b46c" alt="Paintbrush" width="25" /></a> Paintbrush, <a href="https://balatrowiki.org/w/Palette"><img src="https://github.com/user-attachments/assets/f0eef617-b5d3-4f08-bbfc-de59ae1ed156" alt="Palette" width="25" /></a> Palette: Permanently increase the player's hand size, enabling more chances of the Sawtooth rank drawing.
 
 ### Consumables
 
