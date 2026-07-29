@@ -47,8 +47,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Booster Packs
 
-* Standard Packs
-   * Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to the deck
+* <a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/34487207-6a38-4e15-b877-2dc0cb8ccd7f" alt="StandardPack" width="25" /></a> Standard Packs: Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to the deck
 
 ### Vouchers
 
