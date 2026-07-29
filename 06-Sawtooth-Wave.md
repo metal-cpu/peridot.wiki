@@ -29,7 +29,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 * <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck: The +1 hand size means increased chances of finding the card of the rank Sawtooth is on.
 
-*  Erratic Deck: This deck may start out with a complete lack of one or multiple ranks, making Sawtooth more effective.
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: This deck may start out with a complete lack of one or multiple ranks, making Sawtooth more effective.
 
 ### Poker Hands
 
@@ -37,7 +37,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 * Hands containing a Pair or a Three-of-a-Kind of the Sawtooth rank. 
 
 ### Jokers
-* The Bean
+* Turtle Bean
    * The extra hand size increases likelihood of Sawtooth rank appearing.
 * Trading Card
    * Trading Card can help towards trimming off all of a particular lower-rank. 
