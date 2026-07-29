@@ -29,9 +29,13 @@ Tangent Line can work even when there's no particular deck-fixing route discover
 * <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: The extra playable hand allows Tangent Line to grow an extra +5 Chips.
 
 ### Poker Hands
-  * All except the previously-played poker hand benefit from this Joker.
+  * Any poker hand consisting of fewer cards, such as High Card and Pair, can be considered the strongest hands for building up the Joker.  Three-of-a-Kind and Two-Pair poker hands are very good too.
 
 ### Jokers
+
+* <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a>Square Joker: The four-card combinations played in a way to build Tangent Line can also grow Square Joker by +4 Chips.
+
+* Four Fingers: Have more poker hand options available to alternate from with using 4 instead of 5 cards to make Flushes and Straights.
 
 * <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk: After setting up Obelisk with some many-played card hand, alternate between two barely played card hands to grow both Obelisk and Tangent Line.
 
