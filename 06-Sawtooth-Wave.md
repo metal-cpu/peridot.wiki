@@ -26,10 +26,10 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 
 ### Decks
 * <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck:  The lack of face cards guarantees Sawtooth will loop all the available ranks quicker than usual.
-* Painted Deck
-  * The +1 hand size means increased chances of finding the card of the rank Sawtooth is on.
-* Erratic Deck
-  * This deck may start out with a complete lack of one or multiple ranks, making Sawtooth more effective.
+
+* <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck: The +1 hand size means increased chances of finding the card of the rank Sawtooth is on.
+
+*  Erratic Deck: This deck may start out with a complete lack of one or multiple ranks, making Sawtooth more effective.
 
 ### Poker Hands
 
