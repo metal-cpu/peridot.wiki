@@ -24,9 +24,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 * <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
 
-* Erratic Deck
-
-  * Playing on Erratic Deck can give the player a card deck with lots of 6s, lots of 7s, or have both 6s and 7s in abundance.
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: Playing on Erratic Deck can give the player a card deck with lots of 6s, lots of 7s, or have both 6s and 7s in abundance.
 
 ### Poker Hands
 
@@ -34,9 +32,19 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Jokers
 
-* Hanging Chad
+* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad: Two more X1.5 Mult triggers on either a 6 or 7.
 
-  * Two more X1.5 Mult triggers on either a 6 or 7.
+* <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker: High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
+
+* <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers: Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
+
+* <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus: Accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
+
+* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
+
+* <a href="https://balatrowiki.org/w/Odd_Todd"><img src="https://github.com/user-attachments/assets/f1ec0549-0113-4de4-bdcd-e7aac6767fe2" alt="OddTodd" width="25" /></a> Odd Todd: Odd Todd gives +31 Chips for 7s.
+
+* <a href="https://balatrowiki.org/w/Even_Steven"><img src="https://github.com/user-attachments/assets/3361f26f-5809-4e8f-89fc-5def67cfdda1" alt="EvenSteven" width="25" /></a> Even Steven: Even Steven gives +4 Mult for 6s.
 
 * Slot Machine
 
@@ -46,22 +54,6 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
   * Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
 
-* Square Joker
-
-  * High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
-
-* Spare Trousers
-
-  * Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
-
-* Ride the Bus
-  * accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
-* Splash
-  * allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
-* Odd Todd
-   * Odd Todd gives +31 Chips for 7s.
-* Even Steven
-   * Even Steven gives +4 Mult for 6s.
 
 ### Consumables
 
