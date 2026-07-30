@@ -17,7 +17,7 @@ This wiki will include discussions of each Joker, including some strategies on h
 
 Please read the [Balatro Wiki](https://balatrowiki.org/w/Jokers#List_of_Jokers) for more details on the basics and for some terminology explanation.
 
-The general intent of the **Peridot Jokers** mod:
+The general benefits for playing Balatro with the **Peridot Jokers** mod:
 1. Allow ranks in or around the mid-range (`6`, `7`, `8`, `9`) to have better scoring potential
 2. Deliver more options while playing on `Abandoned Deck`
 3. Make `Wild` cards more useful
@@ -25,6 +25,8 @@ The general intent of the **Peridot Jokers** mod:
 5. Further encourage the practice of `deck fixing`
 
 ## The Peridot Jokers
+
+The 21 Peridot Jokers are evenly divided by rarity: 7 Common, 7 Uncommon, and 7 Rare.  There are none of either the Legendary type or some custom-designed version in this mod.
 
 Below is a table consisting of all 21 Jokers, including top-level information of each of the Jokers such as rarity, price, and effect description.  
 
