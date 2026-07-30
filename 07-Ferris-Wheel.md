@@ -48,22 +48,17 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 * <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to build Mult.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/94add1f5-711b-49b8-a072-f26cc6dcfa07" />
-
 * <a href="https://balatrowiki.org/w/Shortcut"><img src="https://github.com/user-attachments/assets/94add1f5-711b-49b8-a072-f26cc6dcfa07" alt="Shortcut" width="25" /></a> Shortcut: Can allow straights to be made easier with Ferris Wheel's chosen face card and help grow Mult faster.
 
 * <a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet: If the player is lucky enough to find this Joker on a run and Ferris Wheel lands on either a King or a Queen, Triboulet will trigger for guaranteed X2 Mult while Ferris Wheel gains +1 Mult.
 
 ### Consumables
 
-* Strength
-  * Convert 10s to Jacks so that Ferris Wheel will have an increased chance to hit Jacks.
+* <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Convert 10s to Jacks so that Ferris Wheel will have an increased chance to hit Jacks.
 
-* Hanged Man
-  * Trim any non-face cards to make face cards more easily drawable.
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim any non-face cards to make face cards more easily drawable.
 
-* Death
-  * Change non-face cards to face cards.
+* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death: Change non-face cards to face cards.
 
 ## Anti-Synergies
 
@@ -72,11 +67,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 ### Jokers
 
-* Ride the Bus
-  * Completely discourages playing face cards.
+* <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus: Completely discourages playing face cards.
 
-* Faceless Joker
-  * Encourages discarding face cards, making building Ferris Wheel difficult with even more limited face cards to play.
+* <a href="https://balatrowiki.org/w/Faceless_Joker"><img src="https://github.com/user-attachments/assets/dd15257d-cadb-462a-911e-00df60ca0baa" alt="Faceless" width="25" /></a> Faceless Joker: Discarding face cards makes building Ferris Wheel difficult with even more limited face cards to play.
 
 * Baron
   * The avoidance of Kings will make building Ferris Wheel more difficult, especially when Ferris Wheel is on Kings.
