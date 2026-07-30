@@ -77,8 +77,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 ### Blinds
 
-* The Plant
-  * Ferris Wheel will not be able to grow Mult when all face cards are debuffed.
+* <a href="https://balatrowiki.org/w/The_Plant"><img src="https://github.com/user-attachments/assets/c7239f52-9d31-4f08-bf76-9cdf153699f3" alt="ThePlant" width="25" /></a> The Plant: Ferris Wheel will not be able to grow Mult when all face cards are debuffed.
 
 ## Trivia
 
