@@ -71,8 +71,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Vouchers
 
-* Crystal Ball
-  * As Slot Machine can generate more than 2 consumables per hand, Crystal Ball is integral to getting the most value out of it.
+* <a href="https://balatrowiki.org/w/Crystal_Ball"><img src="https://github.com/user-attachments/assets/a1899681-3ea4-4b88-9169-7f46df16cadd" alt="CrystalBall" width="25" /></a> Crystal Ball: As Slot Machine can generate more than 2 consumables per hand, Crystal Ball is integral to getting the most value out of it.
 
 ## Anti-Synergies
 
