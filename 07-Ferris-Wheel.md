@@ -71,11 +71,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 * <a href="https://balatrowiki.org/w/Faceless_Joker"><img src="https://github.com/user-attachments/assets/dd15257d-cadb-462a-911e-00df60ca0baa" alt="Faceless" width="25" /></a> Faceless Joker: Discarding face cards makes building Ferris Wheel difficult with even more limited face cards to play.
 
-* Baron
-  * The avoidance of Kings will make building Ferris Wheel more difficult, especially when Ferris Wheel is on Kings.
+* <a href="https://balatrowiki.org/w/Baron"><img src="https://github.com/user-attachments/assets/0945c54c-a32f-4973-82e8-3b4ac815dc12" alt="Baron" width="25" /></a> Baron: The avoidance of Kings will make building Ferris Wheel more difficult, especially when Ferris Wheel is on Kings.
 
-* Reserved Parking
-  * This Joker encourages holding any face cards instead of playing them.
+* <a href="https://balatrowiki.org/w/Reserved_Parking"><img src="https://github.com/user-attachments/assets/f63b2c24-dcfd-4324-8a4d-bf114d6ef036" alt="ReservedParking" width="25" /></a> Reserved Parking: This Joker encourages holding any face cards instead of playing them.
 
 ### Blinds
 
