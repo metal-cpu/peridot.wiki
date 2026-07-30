@@ -26,8 +26,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 ### Decks
 
-* Erratic Deck
-  * The player may get a deck with lots of face cards to help build up Ferris Wheel faster than with a normal deck.
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: The player may get a deck with lots of face cards to help build up Ferris Wheel faster than with a normal deck.
 
 ### Poker Hands
 
@@ -35,23 +34,26 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 ### Jokers
 
-* Paredolia
-  * Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
+* <a href="https://balatrowiki.org/w/Paredolia"><img src="https://github.com/user-attachments/assets/0f037407-5748-4a38-bbb0-0f31145ea8db" alt="Paredolia" width="25" /></a> Paredolia: Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
 
-* Photograph, Midas Mask, Business Card
-  * Having Jokers that trigger on played and scored face cards will help grow Ferris Wheel's Mult.
+* <a href="https://balatrowiki.org/w/Photograph"><img src="https://github.com/user-attachments/assets/0e11f60f-487c-41f8-933d-a7d17be8842f" alt="Photograph" width="25" /></a> Photograph: Place the Ferris Wheel card at the end of the hand to get Photograph's X2 Mult trigger.
 
-* Smiley Face
-  * Encourages playing more face cards for the +5 Mult and the chance for the Mult gain for Ferris Wheel.
+* <a href="https://balatrowiki.org/w/Midas_Mask"><img src="https://github.com/user-attachments/assets/6cffee45-d875-40d0-bbc9-cc3e6a785ba7" alt="MidasMask" width="25" /></a> Midas Mask: Play clean face cards while including a Ferris Wheel card among them for more Gold card conversions and steadily building a source of Econ with Gold cards.
 
-* DNA
-  * Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
+* <a href="https://balatrowiki.org/w/Business_Card"><img src="https://github.com/user-attachments/assets/d6831f94-f287-414b-9d1b-1f770ef16082" alt="BusinessCard" width="25" /></a> Business Card: Playing any face card, including a Ferris Wheel card, can give you a 1 in 2 chance of $1.
 
-* Splash
-  * Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
+* <a href="https://balatrowiki.org/w/Smiley_Face"><img src="https://github.com/user-attachments/assets/0d4b794a-288b-4bae-ba34-008fa5c3c84c" alt="SmileyFace" width="25" /></a> Smiley Face: Encourages playing more face cards for the +5 Mult and the chance for the Mult gain for Ferris Wheel.
+
+* <a href="https://balatrowiki.org/w/DNA"><img src="https://github.com/user-attachments/assets/c46a1519-4056-4ecf-a61d-9759ca3b38db" alt="DNA" width="25" /></a> DNA: Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
+
+* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/94add1f5-711b-49b8-a072-f26cc6dcfa07" />
 
 * Shortcut
-  * Can allow straights to be made with Ferris Wheel's chosen face card much easier and help grow Mult faster.
+  * Can allow straights to be made easier with Ferris Wheel's chosen face card and help grow Mult faster.
+
+<img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" />
 
 * Triboulet
   * If Ferris Wheel lands on either a King or a Queen, both Ferris Wheel and Triboulet will trigger.
