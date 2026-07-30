@@ -45,7 +45,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 * <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer: These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
 
-* <a href="https://balatrowiki.org/w/The_Idol"><img src="https://github.com/user-attachments/assets/6b72a702-96f3-4750-b022-6ad12cf7ba0a" alt="Idol" width="25" /></a> The Idol, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight: Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
+* <a href="https://balatrowiki.org/w/The_Idol"><img src="https://github.com/user-attachments/assets/6b72a702-96f3-4750-b022-6ad12cf7ba0a" alt="Idol" width="25" /></a> The Idol, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight: Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double or potentially more than double the rate at which this Joker skyrockets the score.
 
 * <a href="https://balatrowiki.org/w/Ancient_Joker"><img src="https://github.com/user-attachments/assets/80e63e38-ef40-412b-acf5-1e75b37ec202" alt="Ancient" width="25" /></a> Ancient Joker: Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
 
@@ -73,7 +73,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 * Green Joker
   * Green Joker will disincentivize players for using discards to find the Lightning rank.
 
-* Triboulet, Afterimage
+* Troubadour, Afterimage
   * The -1 hand penalty will make playing Lightning cards more infrequent.
 
 ### Blinds
