@@ -46,17 +46,13 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 
 * <a href="https://balatrowiki.org/w/DNA"><img src="https://github.com/user-attachments/assets/c46a1519-4056-4ecf-a61d-9759ca3b38db" alt="DNA" width="25" /></a> DNA: Playing the selected face card will both make a copy of the face card (making more available) and grow Ferris Wheel.
 
-* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to built Mult.
+* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Splash will allow the player to play and score a face card in an otherwise non-scoring fashion in order to build Mult.
 
 <img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/94add1f5-711b-49b8-a072-f26cc6dcfa07" />
 
-* Shortcut
-  * Can allow straights to be made easier with Ferris Wheel's chosen face card and help grow Mult faster.
+* <a href="https://balatrowiki.org/w/Shortcut"><img src="https://github.com/user-attachments/assets/94add1f5-711b-49b8-a072-f26cc6dcfa07" alt="Shortcut" width="25" /></a> Shortcut: Can allow straights to be made easier with Ferris Wheel's chosen face card and help grow Mult faster.
 
-<img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" />
-
-* Triboulet
-  * If Ferris Wheel lands on either a King or a Queen, both Ferris Wheel and Triboulet will trigger.
+* <a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet: If the player is lucky enough to find this Joker on a run and Ferris Wheel lands on either a King or a Queen, Triboulet will trigger for guaranteed X2 Mult while Ferris Wheel gains +1 Mult.
 
 ### Consumables
 
