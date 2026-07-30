@@ -21,8 +21,7 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 ### Decks
 
 * <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Lack of face cards and a reduced deck size will make Redline cards appear more frequently.
-* Erratic Deck
-   * Erratic Deck could also contain a great number of 8s or 9s which is preferred for Redline usage.
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: Erratic Deck could also contain a great number of 8s or 9s which is preferred for Redline usage.
 
 ### Poker Hands
 
@@ -30,65 +29,43 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 
 ### Jokers
 
-* Hanging Chad
-   * Hanging Chad retriggers the first scoring card in a played hand twice, giving +18 Chips and +18 Mult if the first scored card triggers Redline.
+* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad: Hanging Chad retriggers the first scoring card in a played hand twice, giving +18 Chips and +18 Mult if the first scored card triggers Redline.
 
-* 8-Ball
-   * Playing an 8 can also have a chance at a random Tarot card.
+* <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball: Playing an 8 can also have a chance at a random Tarot card.
 
-* Fibonacci
-   * Any played 8s will also trigger Fibonacci and score an additional +8 Mult.
+* <a href="https://balatrowiki.org/w/Fibonacci"><img src="https://github.com/user-attachments/assets/8687e31d-a6e8-4536-b48a-0b3f0017acce" alt="Fibonacci" width="25" /></a> Fibonacci: Any played 8s will also trigger Fibonacci and score an additional +8 Mult.
 
-* Ride the Bus
-   * Ride the Bus accumulates +Mult very easily when paired with Redline, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
+* <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus: Ride the Bus accumulates +Mult very easily when paired with Redline, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
 
-* Splash
-   * Splash allows tossing Redline cards into a poker hand that otherwise wouldn't score them for extra Chips and Mult.
+* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Splash allows tossing Redline cards into a poker hand that otherwise wouldn't score them for extra Chips and Mult.
 
-* Odd Todd
-   * Odd Todd gives +31 Chips for 9s.
+* <a href="https://balatrowiki.org/w/Odd_Todd"><img src="https://github.com/user-attachments/assets/f1ec0549-0113-4de4-bdcd-e7aac6767fe2" alt="OddTodd" width="25" /></a> Odd Todd: Odd Todd gives +31 Chips for 9s.
 
-* Even Steven
-   * Even Steven gives +4 Mult for 8s.
+* <a href="https://balatrowiki.org/w/Even_Steven"><img src="https://github.com/user-attachments/assets/3361f26f-5809-4e8f-89fc-5def67cfdda1" alt="EvenSteven" width="25" /></a> Even Steven: Even Steven gives +4 Mult for 8s.
 
 ### Consumables
 
-* Death
+* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death: Converting more cards to either 8s or 9s will increase the amount of Redline triggers.
 
-  * Converting more cards to either 8s or 9s will increase the amount of Redline triggers.
+* <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Make 7s into 8s, especially if playing with 8-Ball.
 
-* Strength
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out other ranks so that 8s and 9s would be easily reachable.
 
-  * Make 7s into 8s, especially if playing with 8-Ball.
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: Aura can add an edition to an 8 or 9 to make them favorable to search for while looking for a decent scoring hand with Redline.
 
-* Hanged Man
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: A great way to make more 8s and 9s, especially if they're enhanced or editioned.
 
-  * Trim out other ranks so that 8s and 9s would be easily reachable.
-
-* Aura
-
-  * Aura can add an edition to an 8 or 9 to make them favorable to search for while looking for a decent scoring hand with Redline.
-
-* Cryptid
-
-  * A great way to make more 8s and 9s, especially if they're enhanced or editioned.
-
-* Deja Vu
-
-  * A red seal 8 or 9 will gain an extra +9 Chips and +9 Mult trigger.
+* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: A red seal 8 or 9 will gain an extra +9 Chips and +9 Mult trigger.
 
 ### Blinds
 
-* The Serpent
-
-   * More 8s and 9s can appear if deliberately growing the hand size during this boss blind.
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: More 8s and 9s can appear if deliberately growing the hand size during this boss blind.
 
 ## Anti-Synergies
 
 ### Blinds
 
-* The Plant
-   * The Plant prevents playing some high-rank straights which include the Redline cards.
+* <a href="https://balatrowiki.org/w/The_Plant"><img src="https://github.com/user-attachments/assets/c7239f52-9d31-4f08-bf76-9cdf153699f3" alt="ThePlant" width="25" /></a> The Plant: The Plant prevents playing some high-rank straights which include the Redline cards.
 
 ## Trivia
 
