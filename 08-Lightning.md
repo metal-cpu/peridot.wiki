@@ -45,23 +45,17 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 * <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer: These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
 
-* The Idol, Flashlight
-  * Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
+* <a href="https://balatrowiki.org/w/The_Idol"><img src="https://github.com/user-attachments/assets/6b72a702-96f3-4750-b022-6ad12cf7ba0a" alt="Idol" width="25" /></a> The Idol, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight: Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
 
-* Ancient Joker
-  * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+* <a href="https://balatrowiki.org/w/Ancient_Joker"><img src="https://github.com/user-attachments/assets/80e63e38-ef40-412b-acf5-1e75b37ec202" alt="Ancient" width="25" /></a> Ancient Joker: Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
 
-* Merry Andy
-  * Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
+* <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy: Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
 
-* Drunkard
-  * The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
+* <a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard: The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
 
-* Splash
-  * Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
+* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
 
-* Triboulet
-  * An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
+* <a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet: An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
 
 
 ### Consumables
