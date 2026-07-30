@@ -24,12 +24,11 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Decks
 
-* Red Deck
-  * The +1 discard will allow the player one more opportunity to find a Lightning card.
+* <a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck: The +1 discard will allow the player one more opportunity to find a Lightning card.
 
 * <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
-* Erratic Deck
-  * An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
+
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
 
 ### Poker Hands
 
@@ -38,26 +37,36 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Jokers
 
-* Hanging Chad
-   * Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. As an example, if the first scored card in hand is an Ace, the Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace.
-* Wrathful Joker, Fibonacci, Walkie Talkie
-  * These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
+* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad: Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. As an example, if the first scored card in hand is an Ace, the Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/9bf46d13-c6fc-4d6a-9dec-d1bf3308f832" />
+
+* <a href="https://balatrowiki.org/w/Wrathful_Joker"><img src="https://github.com/user-attachments/assets/9bf46d13-c6fc-4d6a-9dec-d1bf3308f832" alt="Wrathful" width="25" /></a> Wrathful Joker, <a href="https://balatrowiki.org/w/Fibonacci"><img src="https://github.com/user-attachments/assets/8687e31d-a6e8-4536-b48a-0b3f0017acce" alt="Fibonacci" width="25" /></a> Fibonacci, <a href="https://balatrowiki.org/w/Walkie_Talkie"><img src="https://github.com/user-attachments/assets/28f09f3d-8bce-42a0-b593-4aa22aa1b82c" alt="WalkieTalkie" width="25" /></a> Walkie Talkie: These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
+
 * Sock and Buskin
   * Only if Lighting in on a face card, retriggering the chosen face card will double Lightning's effect. This combo is most effective when the player has stacked up many Glass cards and/or Polychrome face cards, as they can shoot the Mult value way higher even after Lightning is done triggering.
+
 * Dusk and Seltzer
   * These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
+
 * The Idol, Flashlight
   * Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double the rate at which this Joker skyrockets the score. At base, it only has a 3/13 (~23.1%) chance of choosing any face card at the end of a round, but deck manipulation through the likes of Tarot cards such as Strength, The Lovers, and especially Death (which can unify suits while also copying other card Modifiers stronger than the Wild Enhancement) can make it significantly easier to activate.
+
 * Ancient Joker
   * Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+
 * Merry Andy
   * Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
+
 * Drunkard
   * The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
-* Triboulet
-  * An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
+
 * Splash
   * Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
+
+* Triboulet
+  * An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
+
 
 ### Consumables
 
