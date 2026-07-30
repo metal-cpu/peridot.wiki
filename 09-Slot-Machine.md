@@ -28,16 +28,15 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Decks
 
+* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: Blue Deck gives an extra hand, giving Slot Machine more chances to hit.
+
 * <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The smaller deck size allows for 7s to be played easier.
 
-* Magic Deck
-   * The extra consumable slot is very helpful to hold useful Planet, Tarot, and Spectral cards.
-* Ghost Deck and Zodiac Deck
-   * Both decks can potentially benefit from Slot Machine thanks to Spectral and Tarot cards that allow more 7s to be created.
-* Erratic Deck
-   * This deck can benefit from Slot Machine if the deck is randomized to have lots of 7s.
-* Blue Deck
-   * Blue Deck gives an extra hand, giving Slot Machine more chances to hit.
+* <a href="https://balatrowiki.org/w/Magic_Deck"><img src="https://github.com/user-attachments/assets/f3af7c24-8ffb-45b4-86d9-086f1e96609c" alt="MagicDeck" width="25" /></a> Magic Deck: The extra consumable slot is very helpful to hold useful Planet, Tarot, and Spectral cards.
+
+* <a href="https://balatrowiki.org/w/Ghost_Deck"><img src="https://github.com/user-attachments/assets/a71f6595-0e29-42b9-a0cb-af521652f427" alt="GhostDeck" width="25" /></a> Ghost Deck, <a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck: Both decks can potentially benefit from Slot Machine thanks to Spectral and Tarot cards that allow more 7s to be created.
+
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: This deck can benefit from Slot Machine if the deck is randomized to have lots of 7s.
 
 ### Poker Hands
 
