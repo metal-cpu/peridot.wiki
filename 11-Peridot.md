@@ -46,14 +46,9 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 * <a href="https://balatrowiki.org/w/Even_Steven"><img src="https://github.com/user-attachments/assets/3361f26f-5809-4e8f-89fc-5def67cfdda1" alt="EvenSteven" width="25" /></a> Even Steven: Even Steven gives +4 Mult for 6s.
 
-* Slot Machine
+* <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine: Encourages the player to seek out 7s for some consumable card generation.
 
-  * Encourages the player to seek out 7s for some consumable card generation.
-
-* Standing Ovation
-
-  * Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
-
+* <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation: Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
 
 ### Consumables
 
