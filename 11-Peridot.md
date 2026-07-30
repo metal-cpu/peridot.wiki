@@ -1,12 +1,12 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/10-Redline"><img src="https://github.com/user-attachments/assets/6d1878f0-fb0a-456c-beb3-abf56a474b09" alt="Redline" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/ef215560-37cf-4568-97d1-033a14413dc9" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/f9d91c75-d08c-48d4-a4b2-b00f863897fb" alt="Standing Ovation" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/10-Redline"><img src="https://github.com/user-attachments/assets/6d1878f0-fb0a-456c-beb3-abf56a474b09" alt="Redline" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/f9d91c75-d08c-48d4-a4b2-b00f863897fb" alt="Standing Ovation" width="25" /></a>
 </td>
 </tr>
 </table>
 
 # Peridot
 
-<img align="left" src="https://github.com/user-attachments/assets/ef215560-37cf-4568-97d1-033a14413dc9" width="95" />
+<img align="left" src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" width="95" />
 
 <img width="93" height="29" alt="image" src="https://github.com/user-attachments/assets/08af5a90-f416-4cd3-9beb-928b3230c1e9" /><br> <kbd>Buy Price: $6</kbd> <kbd>Sell Price: $3</kbd><br><kbd>Type: Xm</kbd> <kbd>Activation: On Scored</kbd><br><kbd>Copyable: Yes</kbd> <kbd>Perishable: Yes</kbd> <kbd>Eternal: Yes</kbd><br><br>
 
