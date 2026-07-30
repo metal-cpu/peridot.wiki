@@ -45,30 +45,37 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Jokers
 
-* Peridot
-  * Encourages playing 7s since they will hit X1.5 Mult.
+* <a href="https://balatrowiki.org/w/DNA"><img src="https://github.com/user-attachments/assets/c46a1519-4056-4ecf-a61d-9759ca3b38db" alt="DNA" width="25" /></a> DNA: can be used to generate more 7s every blind.
 
-* DNA 
-  * can be used to generate more 7s every blind.
-* 7s do not have a retrigger Joker associated with their rank. However, Hanging Chad, Dusk and Seltzer (and Sock and Buskin if Pareidolia is owned) can still be used to roll the dice for more Planet, Tarots, and Spectrals. Hanging Chad is particularly effective, as even if the player is not playing towards Slot Machine, a stray High Card 7 is much more likely to provide value.
-* Oops! All 6s
-  * boosts the chances of a consumable spawning to 1 in 2. A second copy guarantees a consumable from Slot Machine with every trigger, though this is usually excessive.
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/52380cb2-a3da-447d-8de5-67e3e49c6f87" />
+
+* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad, <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/52380cb2-a3da-447d-8de5-67e3e49c6f87" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer: 7s do not have a retrigger Joker associated with their rank. However, these Jokers (and Sock and Buskin if Pareidolia is owned) can still be used to roll the dice for more Planet, Tarots, and Spectrals. Hanging Chad is particularly effective, as even if the player is not playing towards Slot Machine, a stray High Card 7 is much more likely to provide value.
+
+* <a href="https://balatrowiki.org/w/Oops!_All_6s"><img src="https://github.com/user-attachments/assets/379741f0-6ad4-4a3d-a185-d2916145db04" alt="OopsAll6s" width="25" /></a> Oops! All 6s: Boosts the chances of a consumable spawning to 1 in 2. A second copy guarantees a consumable from Slot Machine with every trigger, though this is usually excessive.
+
 * The Idol and Flashlight
   * Either The Idol or Flashlight (or both!) makes for a natural endgame for a good Slot Machine run, should the player fix their deck to consist mainly of 7s.
+
 * Campfire
   * Can also scale faster if the any of the consumable cards that Slot Machine generates are not needed.
+
 * Fortune Teller, Driver's License, Vampire
   * These Jokers can be built around using the Tarot and Spectral cards that Slot Machine generates.
 
 * Odd Todd
    * Provides +31 Chips for every played 7.
 
+* Peridot
+  * Encourages playing 7s since they will hit X1.5 Mult.
+
 ### Consumables
 
 * Death, Strength, Cryptid
   * can make more 7s.
+
 * The Hanged Man
   * can remove non-7 cards.
+
 * Deja Vu
   * can apply Red Seal to 7s, allowing more chances for Slot Machine to generate Planet, Tarot, and Spectral cards.
 
@@ -83,6 +90,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 * Nebula Deck
   * Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
+
 * <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The deck's fewer hands does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate consumables.
 
 ### Jokers
