@@ -77,19 +77,17 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 ### Decks
 
-* Nebula Deck
-  * Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
+* <a href="https://balatrowiki.org/w/Nebula_Deck"><img src="https://github.com/user-attachments/assets/cd0cc275-614f-47f0-a982-1e5e81d139fa" alt="NebulaDeck" width="25" /></a> Nebula Deck: Nebula Deck's fewer consumable slots makes it harder to hold and use the Planet, Tarot, and Spectral cards from Slot Machine.
 
 * <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The deck's fewer hands does not work well with Slot Machine due to their lower amount of hands, which reduces the chances for Slot Machine to generate consumables.
 
 ### Jokers
 
-* Any Joker that limits the amount of 7s that can be played, such as Half Joker, will also reduce the chances for Slot Machine to generate consumables.
+* <a href="https://balatrowiki.org/w/Half_Joker"><img src="https://github.com/user-attachments/assets/9a349df6-9905-4b6a-9329-43eb47aafb3d" alt="HalfJoker" width="25" /></a> Half Joker: Any Joker that limits the amount of 7s that can be played, such as Half Joker, will also reduce the chances for Slot Machine to generate consumables.
 
 ### Card Modifiers
 
-* Blue Seal
-   * Slot Machine may prevent the player from maximizing value from Blue Seals, especially when the consumables generate during the last hand and fill up all consumable slots.
+* <a href="https://balatrowiki.org/w/Blue_Seal"><img src="https://github.com/user-attachments/assets/1e81c90f-13a7-4982-80d8-27d096b1969a" alt="BlueSeal" width="25" /></a> Blue Seal: Slot Machine may prevent the player from maximizing value from Blue Seals, especially when the consumables generate during the last hand and fill up all consumable slots.
 
 ## Trivia
 
