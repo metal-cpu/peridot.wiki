@@ -59,7 +59,7 @@ So every 7 played has: ~10.7% chance for a Planet card, ~10.7% chance for a Taro
 
 * <a href="https://balatrowiki.org/w/Odd_Todd"><img src="https://github.com/user-attachments/assets/f1ec0549-0113-4de4-bdcd-e7aac6767fe2" alt="OddTodd" width="25" /></a> Odd Todd: Provides +31 Chips for every played 7.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/1623eeff-580f-4d77-9731-a8353cf6eef5" alt="Peridot" width="25" /></a> Peridot: Provides X1.5 Mult for every played 7.
+* <a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" alt="Peridot" width="25" /></a> Peridot: Provides X1.5 Mult for every played 7.
 
 ### Consumables
 
