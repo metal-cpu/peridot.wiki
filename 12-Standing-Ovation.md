@@ -50,21 +50,13 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
    * Bonus, Mult, Lucky, and Glass cards in the deck if retriggered can help gain lots of score.
 
-* Hanged Man
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
 
-    * If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
+* <a href="https://balatrowiki.org/w/Aura”><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
 
-* Aura
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
 
-   * Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
-
-* Cryptid
-
-   * Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
-
-* Deja Vu
-
-   * The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
+* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
 
 * Talisman
 
@@ -74,9 +66,7 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Blinds
 
-* The Club, The Goad, The Head, The Window
-
-   * Debuffing one of the suits will make Standing Ovation less effective.
+* <a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window: Debuffing one of the suits will make Standing Ovation less effective.
 
 ## Trivia
 
