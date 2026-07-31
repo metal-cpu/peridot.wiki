@@ -52,35 +52,21 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Consumables
 
-* Death
+* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death: Converting more cards to either 6s or 7s will increase the amount of Peridot triggers.
 
-  * Converting more cards to either 6s or 7s will increase the amount of Peridot triggers.
+* <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength:  Make 5s into 6s.  If playing with Slot Machine, make 6s into 7s.
 
-* Strength
+* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out other ranks so that 6s and 7s would be easily reachable.
 
-  * Make 5s into 6s.  If playing with Slot Machine, make 6s into 7s.
+* <a href="https://balatrowiki.org/w/Aura”><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
 
-* Hanged Man
+* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: A great way to make more 6s and 7s, especially if they're enhanced or editioned.
 
-  * Trim out other ranks so that 6s and 7s would be easily reachable.
-
-* Aura
-
-  * The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
-
-* Cryptid
-
-  * A great way to make more 6s and 7s, especially if they're enhanced or editioned.
-
-* Deja Vu
-
-  * A red seal 6 or 7 will gain an extra X1.5 Mult trigger.
+* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: A red seal 6 or 7 will gain an extra X1.5 Mult trigger.
 
 ### Blinds
 
-* The Serpent
-
-   * More 6s and 7s can appear if deliberately growing the hand size during this boss blind.
+* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent:  More 6s and 7s can appear if deliberately growing the hand size during this boss blind.
 
 ## Anti-Synergies
 
@@ -90,9 +76,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Jokers
 
-* Sixth Sense
-
-  * Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
+* <a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense: Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
 
 ## Trivia
 
