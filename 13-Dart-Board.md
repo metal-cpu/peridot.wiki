@@ -48,8 +48,6 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Vouchers
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" />
-
 * <a href="https://balatrowiki.org/w/Omen_Globe"><img src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" alt="OmenGlobe" width="25" /></a> Omen Globe: Gives more access to Spectrals, since Omen Globe allows Spectral card to appear in Arcana Packs.
 
 * <a href="https://balatrowiki.org/w/Tarot_Merchant"><img src="https://github.com/user-attachments/assets/e3e9c483-11c5-418d-999c-fcb1355badea" alt="TarotMerchant" width="25" /></a> Tarot Merchant, <a href="https://balatrowiki.org/w/Tarot_Tycoon"><img src="https://github.com/user-attachments/assets/f4e4c057-aeea-4942-9f3f-59eca7e947bd" alt="TarotTycoon" width="25" /></a> Tarot Tycoon: Make Tarot cards even more likely to appear in the shop.  Care should be taken though, since Tycoon can likely limit the amount of Jokers appearing in the shop as a result.
