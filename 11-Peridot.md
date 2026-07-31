@@ -59,7 +59,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 * <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out other ranks so that 6s and 7s would be easily reachable.
 
 
-* <a href="https://balatrowiki.org/w/Aura”><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
+* <img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /> Aura: The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
 
 * <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: A great way to make more 6s and 7s, especially if they're enhanced or editioned.
 
