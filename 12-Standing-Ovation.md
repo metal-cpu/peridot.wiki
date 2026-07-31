@@ -22,13 +22,9 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Decks
 
-* Checkered Deck
+* <a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck: Checkered Deck having only two suits will make Standing Ovation be more effective.
 
-   * Checkered Deck having only two suits will make Standing Ovation be more effective.
-
-* Erratic Deck
-
-   * Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit the desired suit sooner.
+* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit the desired suit sooner.
 
 ### Poker Hands
 
@@ -36,27 +32,17 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Jokers
 
-* Smeared Joker
+* <a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker: Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the Joker more effective.
 
-  * Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the Joker more effective.
+* <a href="https://balatrowiki.org/w/Hiker"><img src="https://github.com/user-attachments/assets/e7bb6a89-2598-4696-8a94-4fd20dc886c1" alt="Hiker" width="25" /></a> Hiker: With the retriggers, each card will permanently gain another +5 Chips.
 
-* Hiker
+* <a href="https://balatrowiki.org/w/Bloodstone"><img src="https://github.com/user-attachments/assets/b8841001-63f3-4f30-bd5d-2a1c6a467378" alt="Bloodstone" width="25" /></a> Bloodstone, <a href="https://balatrowiki.org/w/Onyx_Agate"><img src="https://github.com/user-attachments/assets/6bf7bc67-6c9b-45fa-b9d4-6ec53b6f42c6" alt="OnyxAgate" width="25" /></a> Onyx Agate, <a href="https://balatrowiki.org/w/Greedy_Joker"><img src="https://github.com/user-attachments/assets/8aceb022-e42c-41b4-a0f4-537e9cff7d26" alt="GreedyJoker" width="25" /></a> Greedy Joker: Suit-based Jokers like these and others can capitalize on the Standing Ovation suit to score their respective triggers.
 
-  * With the retriggers, each card will permanently gain another +5 Chips.
+* <a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat: Lucky card retriggers can potentially double the amount of growth for Lucky Cat.
 
-* Suit-based Jokers such as Bloodstone, Onyx Agate, and Greedy Joker.
+* <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker: Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
 
-* Lucky Cat
-
-  * Lucky card retriggers can potentially double the amount of growth for Lucky Cat.
-
-* Glass Joker
-
-  * Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
-
-* Chameleon
-
-  * Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
+* <a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon: Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
 
 ### Consumables
 
