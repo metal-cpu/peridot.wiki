@@ -12,7 +12,7 @@
 
 **Lightning** is an Uncommon Multiplicative Mult Joker in which the first played randomly-selected rank gives X2 Mult when scored.  Rank changes every round.
 
-If the deck will contain non-rank cards, such as Stone cards, Lightning will default to Ace.
+If the deck will contain only non-rank cards, such as Stone cards, Lightning will default to Ace.
 
 ## Strategy
 
