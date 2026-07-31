@@ -14,7 +14,9 @@
 
 ## Strategy
 
-Consistently playing the same hands will result in a constantly increasing Mult boost, but unlike with Supernova, across all played hands, which can stay useful until late game. The effect is retroactive, meaning players immediately benefit from all the accumulated Mult before buying this Joker.
+Consistently playing the same hands will result in an accumulative Mult that can be accessed by or scored across all played poker hands.  This can be useful late-game where the player can pivot to a different scoring strategy yet still benefit from whatever amount of Mult that Rising Tide has accumulated.
+
+Also, the effect is retroactive, meaning players immediately benefit from all the accumulated Mult before buying this Joker.
 
 Unlike other scaling Jokers which start at 0 of their respective element, Rising Tide will immediately give Mult upon discovery or purchase.
 
@@ -30,30 +32,17 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Jokers
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" />
+* <a href="https://balatrowiki.org/w/Burglar"><img src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" alt="Burglar" width="25" /></a> Burglar: Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
 
-* Burglar
-    * Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
+* <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker: Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit the run's potential above Ante 9 or 10).
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" />
-
-* Green Joker
-    * Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit the run's potential above Ante 9 or 10).
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" />
-
-* Card Sharp
-    * Card Sharp gives X3 Mult when the same hand is played more than once in a round.
+* <a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp: Card Sharp gives X3 Mult when the same hand is played more than once in a round.
 
 <img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" />
 
-* Space Joker
-    * Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
+* <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/280c135c-d42d-40f2-a0da-3e2d8ea4e7db" />
-
-* Burnt Joker
-    * Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
+* <a href="https://balatrowiki.org/w/Burnt_Joker"><img src="https://github.com/user-attachments/assets/280c135c-d42d-40f2-a0da-3e2d8ea4e7db" alt="BurntJoker" width="25" /></a> Burnt Joker: Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
 
 ### Vouchers
 
