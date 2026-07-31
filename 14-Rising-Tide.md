@@ -38,8 +38,6 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 * <a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp: Card Sharp gives X3 Mult when the same hand is played more than once in a round.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" />
-
 * <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
 
 * <a href="https://balatrowiki.org/w/Burnt_Joker"><img src="https://github.com/user-attachments/assets/280c135c-d42d-40f2-a0da-3e2d8ea4e7db" alt="BurntJoker" width="25" /></a> Burnt Joker: Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
