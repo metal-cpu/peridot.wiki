@@ -52,7 +52,7 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 * <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
 
-* <a href="https://balatrowiki.org/w/Aura"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a><a href="https://balatrowiki.org/w/Aura”><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
+* <a href="https://balatrowiki.org/w/Aura"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
 
 * <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
 
