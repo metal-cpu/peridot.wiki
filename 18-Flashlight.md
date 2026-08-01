@@ -73,15 +73,11 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Jokers
 
-<img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/a7137fa6-b3dd-4552-ac52-48c427da7dc2" />
+<a href="https://balatrowiki.org/w/Hologram"><img src="https://github.com/user-attachments/assets/a7137fa6-b3dd-4552-ac52-48c427da7dc2" alt="Hologram" width="25" /></a> Hologram
+* This Joker encourages adding cards which will make finding Flashlight's card more difficult.
 
-* Hologram
-  * This Joker encourages adding cards which will make finding Flashlight's card more difficult.
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" />
-
-* Certificate
-  * Every round a new card is added making searching for the chosen card harder.
+<a href="https://balatrowiki.org/w/Certificate"><img src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" alt="Certificate" width="25" /></a> Certificate
+* Every round a new card is added making searching for the chosen card harder.
 
 ### Blinds
 
