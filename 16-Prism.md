@@ -30,7 +30,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * <a href="https://balatrowiki.org/w/Magic_Deck"><img src="https://github.com/user-attachments/assets/f3af7c24-8ffb-45b4-86d9-086f1e96609c" alt="MagicDeck" width="25" /></a> Magic Deck: Starting the deck with the Crystal Ball will give the player an extra consumable slot to hold more Spectral cards that can be used in a pinch.
 
-* <a href="https://balatrowiki.org/w/Anaglyph_Deck"><img src="https://github.com/user-attachments/assets/ae322d11-68c7-46eb-96f3-63493421d7af" alt="AnDeck" width="25" /></a> Anaglyph Deck: Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
+* <a href="https://balatrowiki.org/w/Anaglyph_Deck"><img src="https://github.com/user-attachments/assets/ae322d11-68c7-46eb-96f3-63493421d7af" alt="AnDeck" width="25" /></a> Anaglyph Deck: Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds sooner and generate Spectral cards at a faster rate.
 
 ### Jokers
 
