@@ -28,35 +28,29 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The +1 Joker slot will allow Prism to take over the extra Joker slot without compromising the scoring effectiveness of the other 5 slots.  Also, selling any unneeded Spectral cards after a Boss Blind can help very slightly mitigate the inherent poor early-game economy aspect of the deck.
 
-* Magic Deck
-
-   * Starting the deck with the Crystal Ball will give the player an extra consumable slot to hold more Spectral cards that can be used in a pinch.
+* <a href="https://balatrowiki.org/w/Magic_Deck"><img src="https://github.com/user-attachments/assets/f3af7c24-8ffb-45b4-86d9-086f1e96609c" alt="MagicDeck" width="25" /></a> Magic Deck: Starting the deck with the Crystal Ball will give the player an extra consumable slot to hold more Spectral cards that can be used in a pinch.
 
 * <a href="https://balatrowiki.org/w/Anaglyph_Deck"><img src="https://github.com/user-attachments/assets/ae322d11-68c7-46eb-96f3-63493421d7af" alt="AnDeck" width="25" /></a> Anaglyph Deck: Only if raw scoring potential from other Jokers will suffice, the encouragement of skipping blinds will make Prism reach the Boss Blinds and generate Spectral cards sooner.
 
 ### Jokers
 
-* Blueprint and Brainstorm
-   * The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra consumable slot from Crystal Ball. 
+* <a href="https://balatrowiki.org/w/Blueprint"><img src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" alt="Blueprint" width="25" /></a> Blueprint, <a href="https://balatrowiki.org/w/Brainstorm"><img src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" alt="Brainstorm" width="25" /></a> Brainstorm: The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra consumable slot from Crystal Ball. 
 
-* Driver's License, Vampire
-   * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into XMult growth and a powerful endgame strategy.
+* <a href="https://balatrowiki.org/w/Driver%27s_License"><img src="https://github.com/user-attachments/assets/51471309-a9f2-49d8-9bae-f827b0eb2e50" alt="DriversLicense" width="25" /></a> Driver's License, <a href="https://balatrowiki.org/w/Vampire"><img src="https://github.com/user-attachments/assets/24183a1a-5168-4ece-8e1c-40f2e4a41e54" alt="Vampire" width="25" /></a> Vampire: These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into XMult growth and a powerful endgame strategy.
 
-* Throwback
-   * This Joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
+* <a href="https://balatrowiki.org/w/Throwback"><img src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" alt="Throwback" width="25" /></a> Throwback: This Joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
 
-* Enhancement-type Jokers such as Golden Ticket, Steel Joker, Lucky Cat, Glass Joker, Stone Joker, and Golden Eagle will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
+* Golden Ticket, Steel Joker, <a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat, <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker, Stone Joker, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle
+  * Enhancement-type Jokers such as these will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 * Perkeo
    * Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
 
 ### Vouchers
 
-* Crystal Ball
+* <a href="https://balatrowiki.org/w/Crystal_Ball"><img src="https://github.com/user-attachments/assets/a1899681-3ea4-4b88-9169-7f46df16cadd" alt="CrystalBall" width="25" /></a> Crystal Ball: The extra consumable slot can be very essential to ensure Prism triggers the Spectral card.
 
-   * The extra consumable slot can be very essential to ensure Prism triggers the Spectral card.
-
-* Hieroglyph and Petroglyph
+* <a href="https://balatrowiki.org/w/Hieroglyph"><img src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" alt="Hieroglyph" width="25" /></a> Hieroglyph, Petroglyph
 
    * The extra antes each offer will guarantee Prism will trigger more times, but care must be taken since these vouchers reduce hands and discards, respectively.
 
@@ -64,7 +58,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 ### Decks
 
-* Nebula Deck
+* <a href="https://balatrowiki.org/w/Nebula_Deck"><img src="https://github.com/user-attachments/assets/cd0cc275-614f-47f0-a982-1e5e81d139fa" alt="NebulaDeck" width="25" /></a> Nebula Deck
 
   * The -1 consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty consumable slot in order to function.
 
