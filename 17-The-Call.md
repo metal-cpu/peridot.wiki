@@ -60,6 +60,9 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 
 ### Consumables
 
+<a href="https://balatrowiki.org/w/The_Lovers"><img src="https://github.com/user-attachments/assets/6dd09bab-272b-41ab-bc32-89ca8f2fd28d" alt="Lovers" width="25" /></a> The Lovers
+* The most reliable way to create Wild cards for the deck.
+
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
 * Convert some non-Wild card into a Wild card for more scoring potential.
 
