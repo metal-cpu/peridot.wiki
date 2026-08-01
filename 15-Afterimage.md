@@ -63,8 +63,6 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Jokers
 
-
-
 * <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker, <a href="https://balatrowiki.org/w/Supernova"><img src="https://github.com/user-attachments/assets/ff7639b3-f3c1-4ba3-a0c6-0a7086893e5c" alt="Supernova" width="25" /></a> Supernova, <a href="https://balatrowiki.org/w/Runner"><img src="https://github.com/user-attachments/assets/c7a6978b-894f-4210-8e8f-cc37cb702bc7" alt="Runner" width="25" /></a> Runner, <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker, <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus, <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers, <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk, <a href="https://github.com/metal-cpu/peridot/wiki/04-Tangent-Line"><img src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" alt="Tangent Line" width="25" /></a> Tangent Line, <a href="https://github.com/metal-cpu/peridot/wiki/07-Ferris-Wheel"><img src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" alt="Ferris Wheel" width="25" /></a> Ferris Wheel, <a href="https://github.com/metal-cpu/peridot/wiki/14-Rising-Tide"><img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" alt="Rising Tide" width="25" /></a> Rising Tide, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle: All of these and other Scaling Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
 
 * <a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
@@ -77,13 +75,9 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Tags
 
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/ce9a32d9-27dd-4f01-aaad-439a5e567c42" />
-
 * <a href="https://balatrowiki.org/w/Handy_Tag"><img src="https://github.com/user-attachments/assets/ce9a32d9-27dd-4f01-aaad-439a5e567c42" alt="HandyTag" width="25" /></a> Handy Tag: Handy Tag will give less money.
 
 ### Vouchers
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" />
 
 * <a href="https://balatrowiki.org/w/Hieroglyph"><img src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" alt="Hieroglyph" width="25" /></a> Hieroglyph: Since this voucher gives an additional -1 hand, Hieroglyph should be avoided if Afterimage is essential and long-term to the current Joker build.
 
