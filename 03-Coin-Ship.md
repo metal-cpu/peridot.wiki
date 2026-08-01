@@ -22,19 +22,23 @@ Having Coin Ship along with a copy Joker (Blueprint/Brainstorm) can easily net t
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
+<a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck
+* The Blue Deck allows one extra Coin Ship trigger due to the extra playable hand.
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Acrobat"><img src="https://github.com/user-attachments/assets/4eb288d9-730c-47b9-a960-32ca55ac0f88" alt="Acrobat" width="25" /></a> Acrobat, <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk: Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
+<a href="https://balatrowiki.org/w/Acrobat"><img src="https://github.com/user-attachments/assets/4eb288d9-730c-47b9-a960-32ca55ac0f88" alt="Acrobat" width="25" /></a> Acrobat, <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk
+* Since both Dusk and Acrobat's effects activate on last played hand, they encourage playing all available hands for maximum Coin Ship usage per round.
 
-* <a href="https://balatrowiki.org/w/Blueprint"><img src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" alt="Blueprint" width="25" /></a> Blueprint, <a href="https://balatrowiki.org/w/Brainstorm"><img src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" alt="Brainstorm" width="25" /></a> Brainstorm: As these Copy Jokers are quite strong in almost every single situation, they each have the awesome power of doubling the amount of money earned at the time each hand starts to be played.
+<a href="https://balatrowiki.org/w/Blueprint"><img src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" alt="Blueprint" width="25" /></a> Blueprint, <a href="https://balatrowiki.org/w/Brainstorm"><img src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" alt="Brainstorm" width="25" /></a> Brainstorm
+* As these Copy Jokers are quite strong in almost every single situation, they each have the awesome power of doubling the amount of money earned at the time each hand starts to be played.
 
 ## Anti-synergies
 
 ### Boss Blinds
 
-* <a href="https://balatrowiki.org/w/The_Needle"><img src="https://github.com/user-attachments/assets/d95601a9-3517-4535-8459-87804bd13382" alt="TheNeedle" width="25" /></a> The Needle: Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
+<a href="https://balatrowiki.org/w/The_Needle"><img src="https://github.com/user-attachments/assets/d95601a9-3517-4535-8459-87804bd13382" alt="TheNeedle" width="25" /></a> The Needle
+* Playing only one hand instead of multiple this round prevents playing throw-away hands for Coin Ship triggers.
 
 ## Trivia
 * The Japanse kanji character written on the ship's main sail is 宝 (takara) which means "treasure".
