@@ -55,15 +55,6 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Consumables
 
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" />
-
 <a href="https://balatrowiki.org/w/The_Star"><img src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" alt="Star" width="25" /></a> The Star, <a href="https://balatrowiki.org/w/The_Moon"><img src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" alt="Moon" width="25" /></a> The Moon, <a href="https://balatrowiki.org/w/The_Sun"><img src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" alt="Sun" width="25" /></a> The Sun, <a href="https://balatrowiki.org/w/The_World"><img src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" alt="World" width="25" /></a> The World
 * Carry a suit-changing Tarot to the blind to help reduce the expense towards getting the card needed for Flashlight.
 
