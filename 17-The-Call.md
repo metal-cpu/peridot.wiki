@@ -51,16 +51,14 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
 * Can help trim the deck so that Wild cards can be reliably drawn without much expense.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/2e286353-1517-49e4-b037-36628a109092" alt="VirtualJoker" width="25" /></a>Virtual Joker
-   * A Wild 5 will get its Chips and Mult triggered first, then Call's XMult will trigger.
+<a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/2e286353-1517-49e4-b037-36628a109092" alt="VirtualJoker" width="25" /></a>Virtual Joker
+* A Wild 5 will get its Chips and Mult triggered first, then Call's XMult will trigger.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon
 * Chameleon encourages more Wild cards in the deck since each Wild card increases the amount of all suits by 1. 
 
-<img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/a9aeba5c-d032-45b4-b284-982793c60834" />
-
-* Chicot
-   * Keep a Chicot around for disabling any of the suit-debuffing Boss Blinds.
+<a href="https://balatrowiki.org/w/Chicot"><img src="https://github.com/user-attachments/assets/a9aeba5c-d032-45b4-b284-982793c60834" alt="Chicot" width="25" /></a> Chicot
+* Keep a Chicot around for disabling any of the suit-debuffing Boss Blinds.
 
 ### Consumables
 
