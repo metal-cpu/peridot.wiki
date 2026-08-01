@@ -40,7 +40,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 * <a href="https://balatrowiki.org/w/Throwback"><img src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" alt="Throwback" width="25" /></a> Throwback: This Joker encourages skipping blinds to help Prism make it to the Boss Blind quicker.
 
-* Golden Ticket, Steel Joker, <a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat, <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker, Stone Joker, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle
+* <a href="https://balatrowiki.org/w/Golden_Ticket"><img src="https://github.com/user-attachments/assets/fa4e8e28-469c-4da9-a7ef-536d18fa501a" alt="GoldenTicket" width="25" /></a> Golden Ticket, <a href="https://balatrowiki.org/w/Steel_Joker"><img src="https://github.com/user-attachments/assets/3f4a2bce-1a0d-4228-9d36-4d7e06eee0bc" alt="SteelJoker" width="25" /></a> Steel Joker, <a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat, <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker, Stone Joker, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle
   * Enhancement-type Jokers such as these will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 * Perkeo
@@ -58,9 +58,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Nebula_Deck"><img src="https://github.com/user-attachments/assets/cd0cc275-614f-47f0-a982-1e5e81d139fa" alt="NebulaDeck" width="25" /></a> Nebula Deck
-
-  * The -1 consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty consumable slot in order to function.
+* <a href="https://balatrowiki.org/w/Nebula_Deck"><img src="https://github.com/user-attachments/assets/cd0cc275-614f-47f0-a982-1e5e81d139fa" alt="NebulaDeck" width="25" /></a> Nebula Deck: The -1 consumable slot must be considered prior to finishing off a Boss Blind, as Prism will need an empty consumable slot in order to function.
 
 ## Trivia
 
