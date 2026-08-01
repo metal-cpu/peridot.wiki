@@ -44,13 +44,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Vouchers
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" />
-
-* Grabber, Nacho Tong
-
-   * give additional hands per round, allowing Rising Tide to scale faster.
+* <a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong: Each of these vouchers give additional hands per round, allowing Rising Tide to scale faster.
 
 ## Anti-Synergies
 
@@ -62,17 +56,9 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 * <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk: If the player only ever plays one hand type, Obelisk will never provide anything above X1 Mult.
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" />
+* <a href="https://balatrowiki.org/w/Throwback"><img src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" alt="Throwback" width="25" /></a> Throwback: If the player skips blinds to level up Throwback, the player will have fewer opportunities to play hands in order to increase Rising Tide's power.
 
-* Throwback
-
-    * If the player skips blinds to level up Throwback, the player will have fewer opportunities to play hands in order to increase Rising Tide's power.
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/749e9a53-b75c-4bb9-975e-62f04f6d08b3" />
-
-* To Do List
-
-    *  To Do List will always pick random hands to play, making a weird combo with Rising Tide.
+* <a href="https://balatrowiki.org/w/To_Do_List"><img src="https://github.com/user-attachments/assets/749e9a53-b75c-4bb9-975e-62f04f6d08b3" alt="ToDoList" width="25" /></a> To Do List: To Do List will always pick random hands to play, making a weird combo with Rising Tide.
 
 ## Trivia
 
