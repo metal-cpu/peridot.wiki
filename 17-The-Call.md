@@ -23,7 +23,7 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 ### Decks
 
 <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck
- * The larger hand size means The Call is easier to use.
+ * The larger hand size means Call is easier to use.
 
 ### Poker Hands
 
@@ -32,7 +32,7 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime
-* Mime will double the multiplier of The Call to X4 per Wild card.
+* Mime will double the multiplier of Call to X4 per Wild card.
 
 <a href="https://balatrowiki.org/w/Reserved_Parking"><img src="https://github.com/user-attachments/assets/f63b2c24-dcfd-4324-8a4d-bf114d6ef036" alt="ReservedParking" width="25" /></a> Reserved Parking
 * Making a Wild face card will also offer the chance for extra money.
