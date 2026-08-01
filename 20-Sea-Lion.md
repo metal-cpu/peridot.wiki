@@ -52,22 +52,18 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 ### Consumables
 
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/b04391b7-cd09-4a94-a7b0-94da0f81cf8d" />
-
-<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/6317c68a-ce75-4d73-9c07-38703103e65b" />
-
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu, <a href="https://balatrowiki.org/w/Medium"><img src="https://github.com/user-attachments/assets/b04391b7-cd09-4a94-a7b0-94da0f81cf8d" alt="Medium" width="25" /></a> Medium, <a href="https://balatrowiki.org/w/Talisman"><img src="https://github.com/user-attachments/assets/c4c7e938-76ad-4645-b117-b3d24c952b82" alt="Talisman" width="25" /></a> Talisman, <a href="https://balatrowiki.org/w/Trance"><img src="https://github.com/user-attachments/assets/6317c68a-ce75-4d73-9c07-38703103e65b" alt="Trance" width="25" /></a> Trance 
 * Add seal cards to the deck so that Sea Lion will need less discards to find a seal card to trigger.
 
-* Cryptid
-   * Make copies of sealed cards already in the deck.
+<a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
+* Make copies of sealed cards already in the deck.
 
 ## Anti-Synergies
 
 ### Blinds
 
-* The Pillar
-   * Unless supplied with countless amounts of sealed cards from Certificate, playing the Small and Big Blinds with the relatively few sealed cards in the deck will be debuffed here.
+<a href="https://balatrowiki.org/w/The_Pillar"><img src="https://github.com/user-attachments/assets/b7736cc7-f212-4d30-aba8-e223e19d2533" alt="Pillar" width="25" /></a> The Pillar
+* Unless supplied with countless amounts of sealed cards from Certificate, playing the Small and Big Blinds with the relatively few sealed cards in the deck will be debuffed here.
 
 ## Trivia
 
