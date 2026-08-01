@@ -45,21 +45,15 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Vouchers
 
-* Grabber and Nacho Tong
+* <a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong: The permanent +1 hand improvement from each can offset the -1 hand penalty.
 
-  * The permanent +1 hand improvement from each can offset the -1 hand penalty.
-
-* Antimatter
-
-   * Adding a decent Joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
+* <a href="https://balatrowiki.org/w/Antimatter"><img src="https://github.com/user-attachments/assets/30e4a3f2-c48b-4aea-8eec-de44c0b0bff2" alt="Antimatter" width="25" /></a> Antimatter: Adding a decent Joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
 
 ### Consumables
 
 * All Planet and Tarot cards can benefit from Afterimage.
 
-* Deja Vu
-
-   * Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
+* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
 
 ## Anti-Synergies
 
@@ -69,9 +63,9 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Jokers
 
-* Scaling Jokers such as Green Joker, Supernova, Runner, Square Joker, Ride the Bus, Spare Trousers, Obelisk, Tangent Line, Ferris Wheel, Rising Tide, Flashlight, and Golden Eagle.
+* <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker, Supernova, Runner, <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker, <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus, <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers, <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk, Tangent Line, Ferris Wheel, Rising Tide, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight, Golden Eagle:
 
-   * All of these Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
+   * All of these and other Scaling Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
 
 * Vagabond, Space Joker
 
