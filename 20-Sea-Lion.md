@@ -40,6 +40,9 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 * Jokers that retrigger on scoring cards such as Dusk, Seltzer, Standing Ovation, etc., can also retrigger Sea Lion.
 
+* Certificate
+ * Guarantees one newly-added playing card to the deck with a random seal and is in hand ready to play.  Though this does come at the risk of bloating the deck.
+
 ### Vouchers
 
 * Omen Globe
