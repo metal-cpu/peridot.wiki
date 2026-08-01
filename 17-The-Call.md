@@ -37,7 +37,7 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 <a href="https://balatrowiki.org/w/Reserved_Parking"><img src="https://github.com/user-attachments/assets/f63b2c24-dcfd-4324-8a4d-bf114d6ef036" alt="ReservedParking" width="25" /></a> Reserved Parking
 * Making a Wild face card will also offer the chance for extra money.
 
-<a href="https://balatrowiki.org/w/Shoot_The_Moon"><img src="https://github.com/user-attachments/assets/ee697dfd-ee78-40e3-b7b8-75f2dc4bdec4" alt="ShootTheMoon" width="25" /></a> Shoot The Moon
+<a href="https://balatrowiki.org/w/Shoot_the_Moon"><img src="https://github.com/user-attachments/assets/ee697dfd-ee78-40e3-b7b8-75f2dc4bdec4" alt="ShootTheMoon" width="25" /></a> Shoot The Moon
 * A Wild Queen will first trigger its Mult before Call's XMult.
 
 <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler, <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour
@@ -74,37 +74,31 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 
 ### Vouchers
 
-* Paint Brush and Palette
-
-  * These can permanently increase hand size, allowing the player to hold more Wild cards.
+<a href="https://balatrowiki.org/w/Paint_Brush"><img src="https://github.com/user-attachments/assets/8d993234-bb3e-4012-9d90-69be2f26b46c" alt="Paintbrush" width="25" /></a> Paint Brush, <a href="https://balatrowiki.org/w/Palette"><img src="https://github.com/user-attachments/assets/f0eef617-b5d3-4f08-bbfc-de59ae1ed156" alt="Palette" width="25" /></a> Palette
+* These can permanently increase hand size, allowing the player to hold more Wild cards.
 
 ### Blinds
 
-* The Serpent
-    
-  * The ability to temporarily increase hand size can help bring in all or most of the Wild cards to hand.
+<a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent
+* The ability to temporarily increase hand size can help bring in all or most of the Wild cards to hand.
 
 ## Anti-Synergies
 
 ### Jokers
 
-* Merry Andy, Stuntman
-
-  * These Jokers reduce hand size, and so should be avoided.
+<a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy, <a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman
+* These Jokers reduce hand size, and so should be avoided.
 
 ### Blinds
 
-* The Club, The Goad, The Head, The Window
+<a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window
+* These are the run killers, as they make The Call effectively debuffed for the entire Boss Blind.
 
-  * These are the run killers, as they make The Call effectively debuffed for the entire Boss Blind.
+<a href="https://balatrowiki.org/w/The_Psychic"><img src="https://github.com/user-attachments/assets/287aba51-9fd1-4038-b467-35bc3eba7f66" alt="ThePsychic" width="25" /></a> The Psychic
+* Requiring playing 5 cards may force the player to play a Wild card that would otherwise be kept in hand for a Call trigger.
 
-* The Psychic
-
-  * Requiring playing 5 cards may force the player to play a Wild card that would otherwise be kept in hand for a Call trigger.
-
-* Cerulean Bell
-
-  * May force a Wild card to be either played or discarded.
+<a href="https://balatrowiki.org/w/Cerulean_Bell"><img src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" alt="CeruleanBell" width="25" /></a> Cerulean Bell
+* May force a Wild card to be either played or discarded.
 
 ## Trivia
 
