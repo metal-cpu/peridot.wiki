@@ -67,21 +67,15 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
    * All of these and other Scaling Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
 
-* Vagabond, Space Joker
+* <a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
 
-   * These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
-
-* Card Sharp
-
-  * Will activate one less time.
+* <a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp: Will activate one less time.
 
 * Loyalty Card
 
   * Becomes harder to activate.
 
-* Troubadour
-
-  * Though the extra hand size is helpful, the extra -1 hand penalty can be too much of a risk, especially during advanced stakes.
+* <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour: Though the extra hand size is helpful, the extra -1 hand penalty can be too much of a risk, especially during advanced stakes.
 
 ### Tags
 
@@ -97,9 +91,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Blinds
 
-* The Water
-
-   * The 0 discards may great limit options for building a decent poker hand with Afterimage.
+* <a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water: The 0 discards may great limit options for building a decent poker hand with Afterimage.
 
 ## Trivia
 
