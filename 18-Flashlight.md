@@ -50,9 +50,8 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 <a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker
 * Finding the card with the particular suit will be easier since Clubs are the same as Spades and Hearts are the same as Diamonds.
 
-* Turtle Bean
-
-  * Greatly increasing hand size for the first couple of rounds can help find the Flashlight card easier.
+<a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean
+* Greatly increasing hand size for the first couple of rounds can help find the Flashlight card easier.
 
 ### Consumables
 
