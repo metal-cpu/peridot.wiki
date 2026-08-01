@@ -26,16 +26,17 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Though no 100% guarantee, the 40 cards in deck will ensure the Flashlight card is found without hopefully expending all the discards.
+<a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
+* Though no 100% guarantee, the 40 cards in deck will ensure the Flashlight card is found without hopefully expending all the discards.
 
-* Checkered Deck
-   * Having essentially two of each card can make finding the card Flashlight is on easier.
+<a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
+* Having essentially two of each card can make finding the card Flashlight is on easier.
 
-* Plasma Deck
-   * Because of the potential outscaling of Mult over Chips in the long run, Plasma Deck can help make the result score much higher.
+<a href="https://balatrowiki.org/w/Plasma_Deck"><img src="https://github.com/user-attachments/assets/e51891b3-7c00-41ab-b8d0-bfcdc81c612e" alt="PlasmaDeck" width="25" /></a> Plasma Deck
+* Because of the potential outscaling of Mult over Chips in the long run, Plasma Deck can help make the result score much higher.
 
-* Erratic Deck
-  * The most favorable decks that can come out of Erratic are those that completely lack a rank or two.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* The most favorable decks that can come out of Erratic are those that completely lack a rank or two.
 
 ### Poker Hands
 
@@ -43,15 +44,13 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Jokers
 
-* Hanging Chad, all other retrigger Jokers.
+<a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad
+* Hanging Chad, along with all other retrigger Jokers, are important to have alongside Flashlight as they can greatly help grow XMult.
 
-  * Important to have alongside Flashlight as they can greatly help grow XMult.
+<a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker
+* Finding the card with the particular suit will be easier since Clubs are the same as Spades and Hearts are the same as Diamonds.
 
-* Smeared Joker
-
-  * Finding the card with the particular suit will be easier since Clubs are the same as Spades and Hearts are the same as Diamonds.
-
-* The Bean
+* Turtle Bean
 
   * Greatly increasing hand size for the first couple of rounds can help find the Flashlight card easier.
 
