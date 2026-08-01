@@ -42,18 +42,22 @@ Five-card hands benefit with having the card with the seal positioned last in th
 <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/52380cb2-a3da-447d-8de5-67e3e49c6f87" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer, <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation
 * Jokers that retrigger on scoring cards such as these can also retrigger Sea Lion.
 
- Certificate
- * Guarantees one newly-added playing card to the deck with a random seal and is in hand ready to play.  Though this does come at the risk of bloating the deck.
+<a href="https://balatrowiki.org/w/Certificate"><img src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" alt="Certificate" width="25" /></a> Certificate
+* Guarantees one newly-added playing card to the deck with a random seal and is in hand ready to play.  Though this does come at the risk of bloating the deck.
 
 ### Vouchers
 
-* Omen Globe
-   * Spectral cards appearing in booster packs can contain Deja Vu, Medium, Talisman, and Trance cards..
+<a href="https://balatrowiki.org/w/Omen_Globe"><img src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" alt="OmenGlobe" width="25" /></a> Omen Globe
+* Spectral cards appearing in booster packs can contain Deja Vu, Medium, Talisman, and Trance cards..
 
 ### Consumables
 
-* Deja Vu, Medium, Talisman, Trance 
-   * Add seal cards to the deck so that Sea Lion will need less discards to find a seal card to trigger.
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/b04391b7-cd09-4a94-a7b0-94da0f81cf8d" />
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/6317c68a-ce75-4d73-9c07-38703103e65b" />
+
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu, <a href="https://balatrowiki.org/w/Medium"><img src="https://github.com/user-attachments/assets/b04391b7-cd09-4a94-a7b0-94da0f81cf8d" alt="Medium" width="25" /></a> Medium, <a href="https://balatrowiki.org/w/Talisman"><img src="https://github.com/user-attachments/assets/c4c7e938-76ad-4645-b117-b3d24c952b82" alt="Talisman" width="25" /></a> Talisman, <a href="https://balatrowiki.org/w/Trance"><img src="https://github.com/user-attachments/assets/6317c68a-ce75-4d73-9c07-38703103e65b" alt="Trance" width="25" /></a> Trance 
+* Add seal cards to the deck so that Sea Lion will need less discards to find a seal card to trigger.
 
 * Cryptid
    * Make copies of sealed cards already in the deck.
