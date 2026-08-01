@@ -55,35 +55,47 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 
 ### Consumables
 
-* Sun, Moon, Star, World
-  * Carry a suit-changing Tarot to the blind to help reduce the expense towards getting the card needed for Flashlight.
 
-* Death
-  * Convert a card into what Flashlight is currently on and have at least one extra Flashlight trigger.
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" />
 
-* Hanged Man
-  * Trim out ranks to have less of them for Flashlight to randomly choose from after every round.
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" />
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" />
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" />
+
+<a href="https://balatrowiki.org/w/The_Star"><img src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" alt="Star" width="25" /></a> The Star, <a href="https://balatrowiki.org/w/The_Moon"><img src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" alt="Moon" width="25" /></a> The Moon, <a href="https://balatrowiki.org/w/The_Sun"><img src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" alt="Sun" width="25" /></a> The Sun, <a href="https://balatrowiki.org/w/The_World"><img src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" alt="World" width="25" /></a> The World
+* Carry a suit-changing Tarot to the blind to help reduce the expense towards getting the card needed for Flashlight.
+
+<a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
+* Convert a card into what Flashlight is currently on and have at least one extra Flashlight trigger.
+
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
+* Trim out ranks to have less of them for Flashlight to randomly choose from after every round.
 
 ### Blinds
 
-* The Serpent
-   * Intentionally expanding the hand improves chances of landing the card Flashlight is on.
+<a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent
+* Intentionally expanding the hand improves chances of landing the card Flashlight is on.
 
 ## Anti-Synergies
 
 ### Jokers
 
+<img width="142" height="190" alt="image" src="https://github.com/user-attachments/assets/a7137fa6-b3dd-4552-ac52-48c427da7dc2" />
+
 * Hologram
   * This Joker encourages adding cards which will make finding Flashlight's card more difficult.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" />
 
 * Certificate
   * Every round a new card is added making searching for the chosen card harder.
 
 ### Blinds
 
-* The Water
-
-   * Starting with 0 discards means only having a couple of junk hands to play towards finding the chosen card. 
+<a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water
+* Starting with 0 discards means only having a couple of junk hands to play towards finding the chosen card. 
 
 ## Trivia
 
