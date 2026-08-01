@@ -34,8 +34,8 @@ The side effect of this build is there will be hardly any Gold cards to keep hel
 
 ### Decks
 
-* Zodiac Deck
-   * Increased amount of Tarot cards appearing in the shop means more chances to get the Devil card to convert a card into a Gold card.
+<a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck
+* Increased amount of Tarot cards appearing in the shop means more chances to get the Devil card to convert a card into a Gold card.
 
 ### Poker Hands
 
@@ -43,35 +43,34 @@ The side effect of this build is there will be hardly any Gold cards to keep hel
 
 ### Jokers
 
-* Midas Mask
-   * This Joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
-   * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
+<a href="https://balatrowiki.org/w/Midas_Mask"><img src="https://github.com/user-attachments/assets/6cffee45-d875-40d0-bbc9-cc3e6a785ba7" alt="MidasMask" width="25" /></a> Midas Mask
+* This Joker, _if positioned to the left of Golden Eagle_, will create more Gold cards from played face cards that Golden Eagle will register before the respective hand scores.
+  * If with Paredolia, then Golden Eagle's growth rate will vastly increase.
 
-* Golden Ticket
-  * Incentivizes playing Gold cards to get $4 per played Gold card and Mult gain.
+<a href="https://balatrowiki.org/w/Golden_Ticket"><img src="https://github.com/user-attachments/assets/fa4e8e28-469c-4da9-a7ef-536d18fa501a" alt="GoldenTicket" width="25" /></a> Golden Ticket
+* Incentivizes playing Gold cards to get $4 per played Gold card and Mult gain.
 
 ### Booster Packs
 
-* Standard Packs
-   * Gold cards can possibly be found in Standard Packs.  Gold cards with editions are especially worth looking for.
+<a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/34487207-6a38-4e15-b877-2dc0cb8ccd7f" alt="StandardPack" width="25" /></a> Standard Pack
+* Gold cards can possibly be found in Standard Packs.  Gold cards with editions are especially worth looking for.
 
 ### Vouchers
 
-* Tarot Merchant / Tycoon
-   * Increases the amount of Devil cards appearing with some decrease in Jokers appearing in the shop.
+<a href="https://balatrowiki.org/w/Tarot_Merchant"><img src="https://github.com/user-attachments/assets/e3e9c483-11c5-418d-999c-fcb1355badea" alt="TarotMerchant" width="25" /></a> Tarot Merchant, <a href="https://balatrowiki.org/w/Tarot_Tycoon"><img src="https://github.com/user-attachments/assets/f4e4c057-aeea-4942-9f3f-59eca7e947bd" alt="TarotTycoon" width="25" /></a> Tarot Tycoon
+* Increases the amount of Devil cards appearing with some decrease in Jokers appearing in the shop.
 
 ### Consumables
 
-* Devil
-   * Buy them as soon as they appear in the shop.  Keep one and a Fool card if possible before the next blind begins.
+<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil
+* Buy them as soon as they appear in the shop.  Keep one and a Fool card if possible before the next blind begins.
 
 ## Anti-Synergies
 
 ### Blinds
 
-* The Pillar
-
-  * Played Gold cards in the Small and Big Blinds will be debuffed here.
+<a href="https://balatrowiki.org/w/The_Pillar"><img src="https://github.com/user-attachments/assets/b7736cc7-f212-4d30-aba8-e223e19d2533" alt="Pillar" width="25" /></a> The Pillar
+* Played Gold cards in the Small and Big Blinds will be debuffed here.
 
 ## Trivia
 
