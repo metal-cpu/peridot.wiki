@@ -24,11 +24,11 @@ Be aware that Chameleon will throttle all the way down to X1 Mult if the suit it
 
 ### Decks
 
-* Checkered Deck
-  * Since Chameleon will only switch between Hearts and Spades per hand, XMult will be higher at X3.6 instead of X2.3 on a normal deck.
+<a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
+* Since Chameleon will only switch between Hearts and Spades per hand, XMult will be higher at X3.6 instead of X2.3 on a normal deck.
 
-* Erratic Deck
-  * May have a tremendous imbalance of suits that would make playing Chameleon on a certain suit a target strategy.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* May have a tremendous imbalance of suits that would make playing Chameleon on certain suits a target strategy.
 
 ### Poker Hands
 
@@ -36,37 +36,37 @@ Be aware that Chameleon will throttle all the way down to X1 Mult if the suit it
 
 ### Jokers
 
-* Smeared Joker
-  * Chameleon will register each individual suit as a combination of two suits' worth of cards and give X3.6 Mult.
+<a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker
+* Chameleon will register each individual suit as a combination of two suits' worth of cards and give X3.6 Mult.
 
-* Certificate
-  * More cards added to the deck means stronger XMult hits on certain suits.
+<a href="https://balatrowiki.org/w/Certificate"><img src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" alt="Certificate" width="25" /></a> Certificate
+* More cards added to the deck means stronger XMult hits on certain suits.
 
-* Cartomancer
-  * Increases the chances of getting suit-changing, Lovers, or Death Tarot cards for on-the-fly suit manipulation.
+<a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer
+* Increases the chances of getting suit-changing, Lovers, or Death Tarot cards for on-the-fly suit manipulation.
 
 ### Booster Packs
 
-* Standard Pack
-  * Adding more cards can increase XMult of that card's particular suit.
+<a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/34487207-6a38-4e15-b877-2dc0cb8ccd7f" alt="StandardPack" width="25" /></a> Standard Pack
+* Add more cards of a particular suit to increase Chameleon's XMult of that suit.
 
 ### Consumables
 
-* Star, Moon, Sun, World
-  * Suit-changing Tarot cards can strengthen Chameleon when needed to in order to increase XMult.
+<a href="https://balatrowiki.org/w/The_Star"><img src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" alt="Star" width="25" /></a> The Star, <a href="https://balatrowiki.org/w/The_Moon"><img src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" alt="Moon" width="25" /></a> The Moon, <a href="https://balatrowiki.org/w/The_Sun"><img src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" alt="Sun" width="25" /></a> The Sun, <a href="https://balatrowiki.org/w/The_World"><img src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" alt="World" width="25" /></a> The World
+* Suit-changing Tarot cards can strengthen Chameleon when needed to in order to increase XMult.
 
-* Lovers
-  * A Wild card adds one of every suit to Chameleon's XMult calculation, making all of Chameleon's suit hits stronger.
+<a href="https://balatrowiki.org/w/The_Lovers"><img src="https://github.com/user-attachments/assets/6dd09bab-272b-41ab-bc32-89ca8f2fd28d" alt="Lovers" width="25" /></a> The Lovers
+* A Wild card adds one of every suit to Chameleon's XMult calculation, making all of Chameleon's suit hits stronger.
 
 ## Anti-Synergies
 
 ### Blinds
 
-* The Club, The Goad, The Window, The Head
-  * Debuffing a suit of which Chameleon happens to be on that hand will drive its XMult down to the base X1 Mult.  Smeared will amplify that effect by including the accompanying suit.  And any Wild cards will be completely debuffed, driving Chameleon's XMult across all suits down.
+<a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window
+* Debuffing a suit of which Chameleon happens to be on that hand will drive its XMult down to the base X1 Mult.  Smeared will amplify that effect by including the accompanying suit.  And any Wild cards will be completely debuffed, driving Chameleon's XMult across all suits down.
 
-* The Pillar
-  * XMult will be reduced accordingly based on the suits of the cards played previously this ante.  A good strategy is to check for this Boss Blind before playing Small Blind of the same ante and try to limit play to mostly one suit, touching other suits rarely.
+<a href="https://balatrowiki.org/w/The_Pillar"><img src="https://github.com/user-attachments/assets/b7736cc7-f212-4d30-aba8-e223e19d2533" alt="Pillar" width="25" /></a> The Pillar
+* XMult will be reduced accordingly based on the suits of the cards played previously this ante.  A good strategy is to check for this Boss Blind before playing Small Blind of the same ante and try to limit play to mostly one suit, touching other suits rarely.
 
 ## Trivia
 
