@@ -22,8 +22,8 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 
 ### Decks
 
-* Painted Deck
-   * The larger hand size means The Call is easier to use.
+<a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck
+ * The larger hand size means The Call is easier to use.
 
 ### Poker Hands
 
@@ -31,29 +31,38 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 
 ### Jokers
 
-* Mime
-   * Mime will double the multiplier of The Call to X4 per Wild card.
+<a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime
+* Mime will double the multiplier of The Call to X4 per Wild card.
 
-* Reserved Parking
-   * Making a Wild face card will also offer the chance for extra money.
+<a href="https://balatrowiki.org/w/Reserved_Parking"><img src="https://github.com/user-attachments/assets/f63b2c24-dcfd-4324-8a4d-bf114d6ef036" alt="ReservedParking" width="25" /></a> Reserved Parking
+* Making a Wild face card will also offer the chance for extra money.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/ee697dfd-ee78-40e3-b7b8-75f2dc4bdec4" />
 
 * Shoot The Moon
    * A Wild Queen will first trigger its Mult before Call's XMult.
 
-* Juggler and Troubador
-   * These Jokers can allow an extra card to be dealt, increasing the chances of a Wild card from the deck to be drawn, if the deck contains one or many Wild cards.
+<a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler, <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour
+* These Jokers can allow an extra card to be dealt, increasing the chances of a Wild card from the deck to be drawn, if the deck contains one or many Wild cards.
 
-* Vagabond, Cartomancer, 8-Ball, Slot Machine
-   * Tarot-generating Jokers can provide deck-fixing tools such as Death and Hanged Man to trim the deck to make Wild cards easier to draw after a discard or played hand.
+<a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
+* Tarot-generating Jokers can provide deck-fixing tools such as Death and Hanged Man to trim the deck to make Wild cards easier to draw after a discard or played hand.
 
-* Trading Card
-   * Can help trim the deck so that Wild cards can be reliably drawn without much expense.
+<a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
+* Can help trim the deck so that Wild cards can be reliably drawn without much expense.
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/2e286353-1517-49e4-b037-36628a109092" />
 
 * Virtual Joker
    * A Wild 5 will get its Chips and Mult triggered first, then Call's XMult will trigger.
 
-* Chameleon
-   * Chameleon encourages more Wild cards in the deck since each Wild card increases the amount of all suits by 1. 
+<a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon
+* Chameleon encourages more Wild cards in the deck since each Wild card increases the amount of all suits by 1. 
+
+<img width="71" height="95" alt="image" src="https://github.com/user-attachments/assets/596be2a9-8205-4590-8012-f7f70787d52c" />
+
+* Chicot
+   * Keep a Chicot around for disabling any of the suit-debuffing Boss Blinds.
 
 ### Consumables
 
