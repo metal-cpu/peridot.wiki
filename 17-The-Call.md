@@ -14,7 +14,7 @@
 
 ## Strategy
 
-Unlike with similarly-functioning Jokers such as Baron, Shoot The Moon, and Virtual Joker, the best and safest way to use The Call is with a more conservative amount of Wild cards in the deck rather than fixing the entire deck to be mostly Wild cards.  The reason for this is due to the fact that Wild cards can be completely debuffed by any of the suit-debuffing Boss Blinds. But because of the X2 Mult on trigger (instead of X1.5 from Steel cards and Baron), there is incentive to have a relative few Wild cards in the deck.  So unlike Jokers such as Steel Joker, Lucky Cat, and Golden Eagle, getting Wild cards in the deck shouldn't be too much of a problem.  
+Unlike with similarly-functioning Jokers such as Baron, Shoot the Moon, and Virtual Joker, the best and safest way to use The Call is with a more conservative amount of Wild cards in the deck rather than fixing the entire deck to be mostly Wild cards.  The reason for this is due to the fact that Wild cards can be completely debuffed by any of the suit-debuffing Boss Blinds. But because of the X2 Mult on trigger (instead of X1.5 from Steel cards and Baron), there is incentive to have a relative few Wild cards in the deck.  So unlike Jokers such as Steel Joker, Lucky Cat, and Golden Eagle, getting Wild cards in the deck shouldn't be too much of a problem.  
 
 Build the Joker setup by pairing The Call with Mime and other triggering-on-held Jokers such as Shoot The Moon, Baron, and Virtual Joker.  Instead of enhancing every 5 or Queen or King into a Wild card, enhance every other of each rank.  The X2 Mult trigger from Call is sufficient enough to get through many blinds with one or two Wild cards in hand.  Remember to move the held Wild cards to the right for more optimal scoring.
 
@@ -37,7 +37,7 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 <a href="https://balatrowiki.org/w/Reserved_Parking"><img src="https://github.com/user-attachments/assets/f63b2c24-dcfd-4324-8a4d-bf114d6ef036" alt="ReservedParking" width="25" /></a> Reserved Parking
 * Making a Wild face card will also offer the chance for extra money.
 
-<a href="https://balatrowiki.org/w/Shoot_the_Moon"><img src="https://github.com/user-attachments/assets/ee697dfd-ee78-40e3-b7b8-75f2dc4bdec4" alt="ShootTheMoon" width="25" /></a> Shoot The Moon
+<a href="https://balatrowiki.org/w/Shoot_the_Moon"><img src="https://github.com/user-attachments/assets/ee697dfd-ee78-40e3-b7b8-75f2dc4bdec4" alt="ShootTheMoon" width="25" /></a> Shoot the Moon
 * A Wild Queen will first trigger its Mult before Call's XMult.
 
 <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler, <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour
