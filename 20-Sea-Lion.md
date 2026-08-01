@@ -24,10 +24,11 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 ### Decks
 
-* Ghost Deck
-  * This deck will make Deja Vu, Medium, Talisman, and Trance more easily available for making cards with seals.
+<a href="https://balatrowiki.org/w/Ghost_Deck"><img src="https://github.com/user-attachments/assets/a71f6595-0e29-42b9-a0cb-af521652f427" alt="GhostDeck" width="25" /></a> Ghost Deck
+* This deck will make Deja Vu, Medium, Talisman, and Trance more easily available for making cards with seals.
 
-* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The reduced amount of cards in the deck will allow any sealed card to appear more frequently and with less work.
+<a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
+* The reduced amount of cards in the deck will allow any sealed card to appear more frequently and with less work.
 
 ### Poker Hands
 
@@ -35,12 +36,13 @@ Five-card hands benefit with having the card with the seal positioned last in th
 
 ### Jokers
 
-* Hanging Chad
-   * The playing card in the first position of the playing hand must be with a seal for it to be triggered twice more for powerful scoring potential.
+<a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad
+* The playing card in the first position of the playing hand must be with a seal for it to be triggered twice more for powerful scoring potential.
 
-* Jokers that retrigger on scoring cards such as Dusk, Seltzer, Standing Ovation, etc., can also retrigger Sea Lion.
+<a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/52380cb2-a3da-447d-8de5-67e3e49c6f87" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer, <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation
+* Jokers that retrigger on scoring cards such as these can also retrigger Sea Lion.
 
-* Certificate
+ Certificate
  * Guarantees one newly-added playing card to the deck with a random seal and is in hand ready to play.  Though this does come at the risk of bloating the deck.
 
 ### Vouchers
