@@ -51,7 +51,7 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
 * Can help trim the deck so that Wild cards can be reliably drawn without much expense.
 
-<a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/2e286353-1517-49e4-b037-36628a109092" alt="VirtualJoker" width="25" /></a>Virtual Joker
+<a href="https://github.com/metal-cpu/peridot/wiki/05-Virtual-Joker"><img src="https://github.com/user-attachments/assets/2e286353-1517-49e4-b037-36628a109092" alt="VirtualJoker" width="25" /></a> Virtual Joker
 * A Wild 5 will get its Chips and Mult triggered first, then Call's XMult will trigger.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon
@@ -62,17 +62,17 @@ Build the Joker setup by pairing The Call with Mime and other triggering-on-held
 
 ### Consumables
 
-* Death
-   * Convert some non-Wild card into a Wild card for more scoring potential.
+<a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
+Convert some non-Wild card into a Wild card for more scoring potential.
 
-* Hanged Man
-   * A very powerful deck-fixing tool to reduce the total amount of cards in the deck for making the desired Wild cards appear more frequent.
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+A very powerful deck-fixing tool to reduce the total amount of cards in the deck for making the desired Wild cards appear more frequent.
 
-* Deja Vu
-   * A red seal Wild card will retrigger when held for more X2 Mult triggers.
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
+A red seal Wild card will retrigger when held for more X2 Mult triggers.
 
-* Cryptid
-   * Copy any of the existing Wild cards to make more.
+<a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
+Copy any of the existing Wild cards to make more.
 
 ### Vouchers
 
