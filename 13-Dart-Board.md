@@ -53,7 +53,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 * Destroying a face card both powers up Canio and gives some money.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage
-* Use up all the saved Negative Fools to jolt up the number of Glass cards in the deck with Justice or for a huge windfall of money by way of Hanged Man especially in lower antes.
+* Use up all the saved Negative Fools to jolt up the number of Glass cards in the deck with Justice, or get a huge windfall of money by Fool'ing a Hanged Man especially in lower antes.
 
 ### Vouchers
 
