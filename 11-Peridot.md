@@ -22,9 +22,11 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
+<a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
+* Lack of face cards and a reduced deck size will make finding 6s and 7s easier.
 
-* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: Playing on Erratic Deck can give the player a card deck with lots of 6s, lots of 7s, or have both 6s and 7s in abundance.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* Playing on Erratic Deck can give the player a card deck with lots of 6s, lots of 7s, or have both 6s and 7s in abundance.
 
 ### Poker Hands
 
@@ -32,42 +34,57 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad: Two more X1.5 Mult triggers on either a 6 or 7.
+<a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad
+* Two more X1.5 Mult triggers on either a 6 or 7.
 
-* <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker: High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
+<a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker
+* High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
 
-* <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers: Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
+<a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers
+* Great when playing Two Pair, Full House, and Flush House with 6s and 7s to also grow Spare Trousers by +2 Mult.
 
-* <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus: Accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
+<a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus
+* Accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
 
-* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
+<a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash
+* Allows tossing 6s and 7s into a poker hand that otherwise wouldn't score them for extra X1.5 Mult.
 
-* <a href="https://balatrowiki.org/w/Odd_Todd"><img src="https://github.com/user-attachments/assets/f1ec0549-0113-4de4-bdcd-e7aac6767fe2" alt="OddTodd" width="25" /></a> Odd Todd: Odd Todd gives +31 Chips for 7s.
+<a href="https://balatrowiki.org/w/Odd_Todd"><img src="https://github.com/user-attachments/assets/f1ec0549-0113-4de4-bdcd-e7aac6767fe2" alt="OddTodd" width="25" /></a> Odd Todd
+* Odd Todd gives +31 Chips for 7s.
 
-* <a href="https://balatrowiki.org/w/Even_Steven"><img src="https://github.com/user-attachments/assets/3361f26f-5809-4e8f-89fc-5def67cfdda1" alt="EvenSteven" width="25" /></a> Even Steven: Even Steven gives +4 Mult for 6s.
+<a href="https://balatrowiki.org/w/Even_Steven"><img src="https://github.com/user-attachments/assets/3361f26f-5809-4e8f-89fc-5def67cfdda1" alt="EvenSteven" width="25" /></a> Even Steven
+* Even Steven gives +4 Mult for 6s.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine: Encourages the player to seek out 7s for some consumable card generation.
+<a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
+* Encourages the player to seek out 7s for some consumable card generation.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation: Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
+<a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation
+* Get one extra X1.5 Mult trigger for every 6 or 7 in hand with the suit Standing Ovation is on.
 
 ### Consumables
 
-* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death: Converting more cards to either 6s or 7s will increase the amount of Peridot triggers.
+<a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
+* Converting more cards to either 6s or 7s will increase the amount of Peridot triggers.
 
-* <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength:  Make 5s into 6s.  If playing with Slot Machine, make 6s into 7s.
+<a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
+*  Make 5s into 6s.  If playing with Slot Machine, make 6s into 7s.
 
-* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out other ranks so that 6s and 7s would be easily reachable.
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
+* Trim out other ranks so that 6s and 7s would be easily reachable.
 
+<img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /> Aura
+* The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
 
-* <img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /> Aura: The X1.5 Mult trigger will be more effective if the card has either the Holographic or the Polychrome edition.
+<a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
+* A great way to make more 6s and 7s, especially if they're enhanced or editioned.
 
-* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: A great way to make more 6s and 7s, especially if they're enhanced or editioned.
-
-* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: A red seal 6 or 7 will gain an extra X1.5 Mult trigger.
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
+* A red seal 6 or 7 will gain an extra X1.5 Mult trigger.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent:  More 6s and 7s can appear if deliberately growing the hand size during this boss blind.
+<a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent
+* More 6s and 7s can appear if deliberately growing the hand size during this boss blind.
 
 ## Anti-Synergies
 
@@ -77,7 +94,8 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense: Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
+<a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense
+* Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
 
 ## Trivia
 
