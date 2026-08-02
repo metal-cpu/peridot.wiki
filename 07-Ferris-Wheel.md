@@ -47,6 +47,9 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 <a href="https://balatrowiki.org/w/Business_Card"><img src="https://github.com/user-attachments/assets/d6831f94-f287-414b-9d1b-1f770ef16082" alt="BusinessCard" width="25" /></a> Business Card
 * Playing any face card, including a Ferris Wheel card, can give you a 1 in 2 chance of $1.
 
+<a href="https://balatrowiki.org/w/Scary_Face"><img src="https://github.com/user-attachments/assets/7f862a88-43a1-440e-9adf-8f9a6dbaab85" alt="ScaryFace" width="25" /></a> Scary Face
+* Score an extra +30 Chips per played face card.
+
 <a href="https://balatrowiki.org/w/Smiley_Face"><img src="https://github.com/user-attachments/assets/0d4b794a-288b-4bae-ba34-008fa5c3c84c" alt="SmileyFace" width="25" /></a> Smiley Face
 * Encourages playing more face cards for the +5 Mult and the chance for the Mult gain for Ferris Wheel.
 
