@@ -12,13 +12,11 @@
 
 ## Strategy
 
-Monument unconditionally provides +Chips as long as there is at least one other Joker in the player's Joker slot.  +Chips Jokers are solid during the first couple of antes, and this is definitely no exception.  Depending on the Joker build, Monument may remain among the player's Joker slots until ante 8's Big Blind.
+Monument unconditionally provides +Chips as long as there is at least one other Joker in the player's Joker slot. Look for opportunities to get Jokers with editions and of higher rarities so that the Chips awarded from Monument increases and significantly bolster the chip return value.
 
-When the player only have Monument in their Joker slots, look for opportunities to get more Jokers so that the Chips awarded from Monument increases, particularly those of Rare or Uncommon rarities (and, if lucky enough, Legendary).  Also, it's worth finding editioned Jokers (with Foil, Holographic, Polychrome, or Negative) to bolster the chip return value.
++Chips Jokers are solid during the first couple of antes, and this is definitely no exception. An early strong Monument is one with roughly +80 to +100 Chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
 
-An early strong Monument is one with roughly +80 to +100 Chips (total sell value of all other Jokers amounting to $8 to $10) and can one-shot or two-shot their way through the early blinds when the other Jokers include Additive Mult Jokers.
-
-Ideally, for the long-term, the player would like to pair up Monument with Swashbuckler.  They can also have some sell-value-increasing Joker such as Egg or Gift Card so that Monument can potentially grow to high 3-digit chip values by the time the player reaches the later antes.
+Ideally, for the long-term, the player would like to pair up Monument with Swashbuckler.  They can also have some sell-value-increasing Joker such as Egg or Gift Card in their Joker slots so that Monument can potentially grow to high 3-digit chip values by the time the player reaches the later antes (and Swashbuckler growing in the same manner if Swashbuckler is in a Joker slot).
 
 ## Synergies
 
