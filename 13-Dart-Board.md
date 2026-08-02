@@ -30,7 +30,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Poker Hands
 
-* Since Dart Board works independently of hand play, all poker hands equally benefit from Dart Board, as long as they can include at least one Glass card for the chance to break after play,
+* Since Dart Board works independently of hand play, all poker hands equally benefit from Dart Board as long as they can include at least one Glass card per played hand.
 
 ### Jokers
 
