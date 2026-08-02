@@ -14,7 +14,7 @@
 
 ## Strategy
 
-Try to enhance or apply editions to at least a couple of cards from all of the available suits.  This way the retriggers will net more score and allow Standing Ovation to be useful for the long-term.
+Try to enhance or apply editions to at least a couple of cards from all of the available suits.  This way the retriggers will help increase the frequency of higher score and allow Standing Ovation to be useful for the long-term.
 
 Look for opportunities to reduce the amount of suits Standing Ovation chooses from per round.  Smeared Joker in one of the Joker slots will do just that.  Another way that can take some work is to completely eliminate one suit from the deck.  That way Standing Ovation has 3 instead of 4 decks to randomize out of.
 
