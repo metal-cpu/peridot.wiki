@@ -41,7 +41,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 * High Card, Pair, Two-Pair, Three-of-a-Kind, or Four-of-a-Kind with 6s and 7s can grow Square Joker with the +4 Chips.
 
 <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers
-* Great when playing Two Pair, Full House, and Flush House with 6s and 7s to additionally also grow Spare Trousers by +2 Mult.
+* Great when playing Two Pair, Full House, and Flush House with 6s and 7s, since these particular hands will also grow Spare Trousers by +2 Mult each.
 
 <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus
 * Accumulates +Mult very easily when paired with Peridot, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
