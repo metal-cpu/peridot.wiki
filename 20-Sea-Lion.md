@@ -58,6 +58,11 @@ Five-card hands benefit with having the card with the seal positioned last in th
 <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
 * Make copies of sealed cards already in the deck.
 
+### Card Modifiers
+
+<a href="https://balatrowiki.org/w/Gold_Seal"><img src="https://github.com/user-attachments/assets/6f21ca04-e771-4272-9511-1533b752fa7c" alt="GoldSeal" width="25" /></a> Gold Seal, <a href="https://balatrowiki.org/w/Red_Seal"><img src="https://github.com/user-attachments/assets/d8799c86-396a-470e-964c-95d1932c761a" alt="RedSeal" width="25" /></a> Red Seal, <a href="https://balatrowiki.org/w/Blue_Seal"><img src="https://github.com/user-attachments/assets/1e81c90f-13a7-4982-80d8-27d096b1969a" alt="BlueSeal" width="25" /></a> Blue Seal, <a href="https://balatrowiki.org/w/Purple_Seal"><img src="https://github.com/user-attachments/assets/f11e0b74-1074-4be6-9729-f8d58f3be18c" alt="PurpleSeal" width="25" /></a> Purple Seal
+* Any card with any of the seals will trigger Sea Lion, including on Stone Cards.
+
 ## Anti-Synergies
 
 ### Blinds
