@@ -47,7 +47,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 * The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up sooner when cards are drawn.
 
 <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
-* Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
+* Trading Card can help trim off non-5s from the deck to make the existing 5s easier to draw.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/740e227b-f5ba-4833-a43e-6b49570ee275" alt="TheCall" width="25" /></a> The Call
 * Wild 5s will score their +Mult before Call's XMult triggers.
