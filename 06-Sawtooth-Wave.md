@@ -16,9 +16,9 @@ If the deck entirely consists of cards of no rank (ex.: Stone cards), Sawtooth W
 
 ## Strategy
 
-Deck-fixing is a strength of this Joker.  As an example, if the player successfully removes all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Copying and duplicating the existing ranks in the deck can further improve scoring potential by making Sawtooth ranks more plentiful while cycling through the ranks faster.
-
 Keep an eye on what rank Sawtooth is on by checking the Joker description field often, since _rank increments every hand_, not every round.
+
+Deck-fixing is a strength of this Joker.  As an example, if the player successfully removes all cards of at least one single rank, Sawtooth Wave will take at least one less rank to increment through and cycle back to the lowest rank.  Copying and duplicating the existing ranks in the deck can further improve scoring potential by making Sawtooth ranks more plentiful while cycling through the ranks faster.
 
 Be familiar with the ranks currently in the deck when having Sawtooth.  Consider situations where after x amount of hands, Sawtooth will cycle through the ranks in a predictable manner (instead of randomly) towards the guarantee of hitting the rank needed in order to score big.  This means possibly intentionally playing weak hands so that Sawtooth hits the desired rank.
 
