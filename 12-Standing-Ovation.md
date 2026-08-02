@@ -30,7 +30,7 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Poker Hands
 
-* Playing Flushes are Standing Ovation's strength, as they will retrigger on the chosen suit.
+* Flushes are Standing Ovation's strength, as they will retrigger on the chosen suit.
 
 ### Jokers
 
