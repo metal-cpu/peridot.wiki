@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/b3720a76-cc18-42d0-adc4-da4414c2bf52" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/10-Redline"><img src="https://github.com/user-attachments/assets/6d1878f0-fb0a-456c-beb3-abf56a474b09" alt="Redline" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/b3720a76-cc18-42d0-adc4-da4414c2bf52" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/10-Redline"><img src="https://github.com/user-attachments/assets/6d1878f0-fb0a-456c-beb3-abf56a474b09" alt="Redline" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
