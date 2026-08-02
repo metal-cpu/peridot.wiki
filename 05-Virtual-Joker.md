@@ -70,10 +70,10 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
 * Trim out non-5s to make the existing 5s in the deck easier to draw.
 
-<a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot
+<a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> The Chariot
 * Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
 
-<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil
+<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> The Devil
 * Turn a 5 into a gold 5 for an additional earned $3.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
