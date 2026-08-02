@@ -68,7 +68,7 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 * Aura can make an 8 or 9 into an Edition and favorable to search for while looking for a decent scoring hand with Redline.
 
 <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
-* A great way to make more 8s and 9s, especially if they're enhanced or editioned.
+* A great way to make more 8s and 9s, especially if they're an Enhanced or Editioned card.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
 * A red seal 8 or 9 will gain an extra +9 Chips and +9 Mult trigger.
