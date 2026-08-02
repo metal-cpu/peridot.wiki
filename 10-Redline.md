@@ -39,7 +39,7 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 * Playing an 8 can also have a chance at a random Tarot card.
 
 <a href="https://balatrowiki.org/w/Fibonacci"><img src="https://github.com/user-attachments/assets/8687e31d-a6e8-4536-b48a-0b3f0017acce" alt="Fibonacci" width="25" /></a> Fibonacci
-* Any played 8s will also trigger Fibonacci and score an additional +8 Mult.
+* Any played 8 will also trigger Fibonacci and score an additional +8 Mult.
 
 <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus
 * Ride the Bus accumulates +Mult very easily when paired with Redline, since the player wants to use ranks that are not face cards, boosting Ride the Bus in the process.
