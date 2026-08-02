@@ -67,7 +67,7 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 * Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
-* The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
+* The one extra trigger on cards with red seals can make a big difference, especially with Red seal Glass or Red seal Polychrome.
 
 <a href="https://balatrowiki.org/w/Talisman"><img src="https://github.com/user-attachments/assets/c4c7e938-76ad-4645-b117-b3d24c952b82" alt="Talisman" width="25" /></a> Talisman
 * Retriggering a playing card with a Gold seal can net the player $6 instead of $3.
