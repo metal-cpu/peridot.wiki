@@ -83,7 +83,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/e9788976-a1f8-400e-96ff-3ca5d9fbccaa" alt="GreenJoker" width="25" /></a> Green Joker
-* Green Joker will disincentivize players for using discards to find the Lightning rank.
+* Green Joker will disincentivize players from using discards to find the Lightning rank.
 
 <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour, <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage
 * The -1 hand penalty will make playing Lightning cards more infrequent.
