@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/f9d91c75-d08c-48d4-a4b2-b00f863897fb" alt="Standing Ovation" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/96cbb534-790a-467b-9f88-0d0e58d0f157" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/14-Rising-Tide"><img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" alt="Rising Tide" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/f9d91c75-d08c-48d4-a4b2-b00f863897fb" alt="Standing Ovation" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/96cbb534-790a-467b-9f88-0d0e58d0f157" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/14-Rising-Tide"><img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" alt="Rising Tide" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
