@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/c05f607f-945e-4a8a-b3b7-6ef4b4cd20fe" alt="The Call" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/aa2862e6-1087-4440-9a22-424c1778d25b" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/c05f607f-945e-4a8a-b3b7-6ef4b4cd20fe" alt="The Call" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/aa2862e6-1087-4440-9a22-424c1778d25b" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
