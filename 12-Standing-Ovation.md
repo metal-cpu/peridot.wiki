@@ -22,9 +22,11 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck: Checkered Deck having only two suits will make Standing Ovation be more effective.
+<a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
+* Checkered Deck having only two suits will make Standing Ovation be more effective.
 
-* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit the desired suit sooner.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* Certain decks given with uneven amount of suits can be used to trim out all of one weaker suit, essentially allowing Standing O to hit the desired suit sooner.
 
 ### Poker Hands
 
@@ -32,37 +34,50 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker: Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the Joker more effective.
+<a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker
+* Smeared Joker will effectively reduce the randomness of Standing O's suit selection, making the Joker more effective.
 
-* <a href="https://balatrowiki.org/w/Hiker"><img src="https://github.com/user-attachments/assets/e7bb6a89-2598-4696-8a94-4fd20dc886c1" alt="Hiker" width="25" /></a> Hiker: With the retriggers, each card will permanently gain another +5 Chips.
+<a href="https://balatrowiki.org/w/Hiker"><img src="https://github.com/user-attachments/assets/e7bb6a89-2598-4696-8a94-4fd20dc886c1" alt="Hiker" width="25" /></a> Hiker
+* With the retriggers, each card will permanently gain another +5 Chips.
 
-* <a href="https://balatrowiki.org/w/Bloodstone"><img src="https://github.com/user-attachments/assets/b8841001-63f3-4f30-bd5d-2a1c6a467378" alt="Bloodstone" width="25" /></a> Bloodstone, <a href="https://balatrowiki.org/w/Onyx_Agate"><img src="https://github.com/user-attachments/assets/6bf7bc67-6c9b-45fa-b9d4-6ec53b6f42c6" alt="OnyxAgate" width="25" /></a> Onyx Agate, <a href="https://balatrowiki.org/w/Greedy_Joker"><img src="https://github.com/user-attachments/assets/8aceb022-e42c-41b4-a0f4-537e9cff7d26" alt="GreedyJoker" width="25" /></a> Greedy Joker: Suit-based Jokers like these and others can capitalize on the Standing Ovation suit to score their respective triggers.
+<a href="https://balatrowiki.org/w/Bloodstone"><img src="https://github.com/user-attachments/assets/b8841001-63f3-4f30-bd5d-2a1c6a467378" alt="Bloodstone" width="25" /></a> Bloodstone, <a href="https://balatrowiki.org/w/Onyx_Agate"><img src="https://github.com/user-attachments/assets/6bf7bc67-6c9b-45fa-b9d4-6ec53b6f42c6" alt="OnyxAgate" width="25" /></a> Onyx Agate, <a href="https://balatrowiki.org/w/Greedy_Joker"><img src="https://github.com/user-attachments/assets/8aceb022-e42c-41b4-a0f4-537e9cff7d26" alt="GreedyJoker" width="25" /></a> Greedy Joker
+* Suit-based Jokers like these and others can capitalize on the Standing Ovation suit to score their respective triggers.
 
-* <a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat: Lucky card retriggers can potentially double the amount of growth for Lucky Cat.
+<a href="https://balatrowiki.org/w/Lucky_Cat"><img src="https://github.com/user-attachments/assets/7736cdf4-7677-4100-a64e-a61bdb3be4f3" alt="LuckyCat" width="25" /></a> Lucky Cat
+* Lucky card retriggers can potentially double the amount of growth for Lucky Cat.
 
-* <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker: Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
+<a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker
+* Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon: Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
+<a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon
+* Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
 
 ### Consumables
 
-* <a href="https://balatrowiki.org/w/The_Hierophant"><img src="https://github.com/user-attachments/assets/23073cb1-f736-4219-8bb7-1c504b221309" alt="Hierophant" width="25" /></a> Hierophant, <a href="https://balatrowiki.org/w/The_Empress"><img src="https://github.com/user-attachments/assets/0a866af4-49d6-417d-8cba-d51a3af5e303" alt="Empress" width="25" /></a> Empress, <a href="https://balatrowiki.org/w/The_Magician"><img src="https://github.com/user-attachments/assets/f626068c-de6a-46c4-90ec-cd6eb3720c06" alt="Magician" width="25" /></a> Magician, <a href="https://balatrowiki.org/w/Justice"><img src="https://github.com/user-attachments/assets/cca8035e-09b1-48da-bd7f-c45f643e0cd8" alt="Justice" width="25" /></a> Justice: Bonus, Mult, Lucky, and Glass cards in the deck if retriggered can help gain lots of score.
+<a href="https://balatrowiki.org/w/The_Hierophant"><img src="https://github.com/user-attachments/assets/23073cb1-f736-4219-8bb7-1c504b221309" alt="Hierophant" width="25" /></a> Hierophant, <a href="https://balatrowiki.org/w/The_Empress"><img src="https://github.com/user-attachments/assets/0a866af4-49d6-417d-8cba-d51a3af5e303" alt="Empress" width="25" /></a> Empress, <a href="https://balatrowiki.org/w/The_Magician"><img src="https://github.com/user-attachments/assets/f626068c-de6a-46c4-90ec-cd6eb3720c06" alt="Magician" width="25" /></a> Magician, <a href="https://balatrowiki.org/w/Justice"><img src="https://github.com/user-attachments/assets/cca8035e-09b1-48da-bd7f-c45f643e0cd8" alt="Justice" width="25" /></a> Justice
+* Bonus, Mult, Lucky, and Glass cards in the deck if retriggered can help gain lots of score.
 
-* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
+* If the player is going with the deck-fixing angle for the run, removing all of one suit will make Standing Ovation more likely to land on the desired suit for scoring.
 
-* <a href="https://balatrowiki.org/w/Aura"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura: Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
+<a href="https://balatrowiki.org/w/Aura"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura
+* Applying an edition to a playing card whose suit happens to be what Standing Ovation is on should give the player more of a reason to play them instead of base cards with no editions.
 
-* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
+<a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
+* Make more of one particular suit or of an editioned or enhanced card, such as a Glass card, so that Standing Ovation can retrigger them.
 
-* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
+* The one extra trigger on cards with red seals can make a big difference, especially with red seal Glass or red seal Polychrome.
 
-* <a href="https://balatrowiki.org/w/Talisman"><img src="https://github.com/user-attachments/assets/c4c7e938-76ad-4645-b117-b3d24c952b82" alt="Talisman" width="25" /></a> Talisman: Retriggering a playing card with a Gold seal can net the player $6 instead of $3.
+<a href="https://balatrowiki.org/w/Talisman"><img src="https://github.com/user-attachments/assets/c4c7e938-76ad-4645-b117-b3d24c952b82" alt="Talisman" width="25" /></a> Talisman
+* Retriggering a playing card with a Gold seal can net the player $6 instead of $3.
 
 ## Anti-Synergies
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window: Debuffing one of the suits will make Standing Ovation less effective.
+<a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window
+* Debuffing one of the suits will make Standing Ovation less effective.
 
 ## Trivia
 
