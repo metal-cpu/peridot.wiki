@@ -35,7 +35,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 ### Jokers
 
 <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
-* Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.
+* Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.  And Slot Machine can generate Spectral cards for more card-destroying opportunities.
 
 <a href="https://balatrowiki.org/w/Erosion"><img src="https://github.com/user-attachments/assets/d712ce43-92c0-428f-a2e1-35052fa8c41d" alt="Erosion" width="25" /></a> Erosion
 * By way of utilizing Dart Board with deck size reduction, Erosion scales up in power to help scoring.
