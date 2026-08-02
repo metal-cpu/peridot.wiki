@@ -61,7 +61,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
 * Change cards' ranks for reducing the amount of ranks Sawtooth must increment through.
 
-<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
 * Trim out unfavored ranks (aka lower-ranks, 2s, 3s, etc.) so that only mid- and high-level cards are in the deck.
 
 <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
@@ -77,7 +77,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman, <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy
-* The reduction of hand size will reduce the chances of drawing a Sawtooth rank.
+* The reduction of hand size will reduce the chances of drawing a Sawtooth rank per hand.
 
 ### Blinds
 
