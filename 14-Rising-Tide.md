@@ -24,7 +24,8 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck: Although generally all decks benefit from Rising Tide, Checkered Deck can easily include Flushes as the commonly-played hands for growing Rising Tide.
+<a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
+* Although generally all decks benefit from Rising Tide, Checkered Deck can easily include Flushes as the commonly-played hands for growing Rising Tide.
 
 ### Poker Hands
 
@@ -32,33 +33,43 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Burglar"><img src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" alt="Burglar" width="25" /></a> Burglar: Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
+<a href="https://balatrowiki.org/w/Burglar"><img src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" alt="Burglar" width="25" /></a> Burglar
+* Burglar replaces discards with hands, resulting in more available hands, thus allowing Rising Tide to scale faster.
 
-* <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker: Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit the run's potential above Ante 9 or 10).
+<a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker
+* Green Joker is an additive Mult card that grows as more hands are played (however, Green Joker also loses Mult with discards, and having multiple additive Mult cards can limit the run's potential above Ante 9 or 10).
 
-* <a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp: Card Sharp gives X3 Mult when the same hand is played more than once in a round.
+<a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp
+* Card Sharp gives X3 Mult when the same hand is played more than once in a round.
 
-* <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
+<a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker
+* Space Joker gives a 1 in 4 chance of upgrading a hand when it's played. By playing only one hand type consistently to boost Rising Tide, the player can achieve very high levels for said hand.
 
-* <a href="https://balatrowiki.org/w/Burnt_Joker"><img src="https://github.com/user-attachments/assets/280c135c-d42d-40f2-a0da-3e2d8ea4e7db" alt="BurntJoker" width="25" /></a> Burnt Joker: Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
+<a href="https://balatrowiki.org/w/Burnt_Joker"><img src="https://github.com/user-attachments/assets/280c135c-d42d-40f2-a0da-3e2d8ea4e7db" alt="BurntJoker" width="25" /></a> Burnt Joker
+* Burnt Joker easily allows leveling up a poker hand without planet cards (at the effective cost of 1 discard), which is extra beneficial when a single poker hand type is being played.
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong: Each of these vouchers give additional hands per round, allowing Rising Tide to scale faster.
+<a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong
+* Each of these vouchers give additional hands per round, allowing Rising Tide to scale faster.
 
 ## Anti-Synergies
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: The Black Deck has poor synergy with Rising Tide due to their reduced number of hands.
+<a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck
+* The Black Deck has poor synergy with Rising Tide due to their reduced number of hands.
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk: If the player only ever plays one hand type, Obelisk will never provide anything above X1 Mult.
+<a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk
+* If the player only ever plays one hand type, Obelisk will never provide anything above X1 Mult.
 
-* <a href="https://balatrowiki.org/w/Throwback"><img src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" alt="Throwback" width="25" /></a> Throwback: If the player skips blinds to level up Throwback, the player will have fewer opportunities to play hands in order to increase Rising Tide's power.
+<a href="https://balatrowiki.org/w/Throwback"><img src="https://github.com/user-attachments/assets/883bb69a-c1f2-4be6-9bf5-5987060a047b" alt="Throwback" width="25" /></a> Throwback
+* If the player skips blinds to level up Throwback, the player will have fewer opportunities to play hands in order to increase Rising Tide's power.
 
-* <a href="https://balatrowiki.org/w/To_Do_List"><img src="https://github.com/user-attachments/assets/749e9a53-b75c-4bb9-975e-62f04f6d08b3" alt="ToDoList" width="25" /></a> To Do List: To Do List will always pick random hands to play, making a weird combo with Rising Tide.
+<a href="https://balatrowiki.org/w/To_Do_List"><img src="https://github.com/user-attachments/assets/749e9a53-b75c-4bb9-975e-62f04f6d08b3" alt="ToDoList" width="25" /></a> To Do List
+* To Do List will always pick random hands to play, making a weird combo with Rising Tide.
 
 ## Trivia
 
