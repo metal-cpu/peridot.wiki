@@ -14,7 +14,7 @@
 
 ## Strategy
 
-The best Joker to have with Peridot is Slot Machine, as playing 7s both score X1.5 Mult and take a chance at creating a random consumable.  And since Peridot operates at the mid-rank range of cards, having a Chips Joker, especially during the early antes, is a good idea to maintain decent scoring up until around mid-ante.
+The best Joker to have with Peridot is Slot Machine, as playing a 7 scores X1.5 Mult and takes a chance at creating a random consumable.  And since Peridot operates at the mid-rank range of cards, having a Chips Joker, especially during the early antes, is a good idea to maintain decent scoring up until around mid-ante.
 
 A long-term strategy with Peridot can include retrigger Jokers such as a Hanging Chad for played 6s and 7s along with Mime to retrigger (1) either Jokers such as Baron, Shoot The Moon, Virtual Joker, or The Call, or (2) retrigger held Blue seals to level up the winning poker hands and encourage more of their usage all the way up to ante 8. 
 
