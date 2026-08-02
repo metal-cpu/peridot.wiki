@@ -30,7 +30,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 
 ### Poker Hands
 
-* Poker hands that allow the player to play multiple 6s and 7s from the deck are the more favorable, such as High Card, Pair, Two-Pair, Three-of-a-Kind, Full House, Four-of-a-Kind, Five-of-a-Kind, Flush House, and Flush Five.
+* Poker hands that allow the player to play multiple 6s and 7s from the deck are favorable, such as High Card, Pair, Two-Pair, Three-of-a-Kind, Full House, Four-of-a-Kind, Five-of-a-Kind, Flush House, and Flush Five.
 
 ### Jokers
 
