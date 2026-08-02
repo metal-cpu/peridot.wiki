@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/01-Pi"><img src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" alt="Pi" width="25" /></a></td> <td><img src="https://github.com/user-attachments/assets/2612cc22-15f5-4431-be2a-c725ec082bcb" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/03-Coin-Ship"><img src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" alt="Coin Ship" width="25" /></a> 
+<a href="https://github.com/metal-cpu/peridot/wiki/01-Pi"><img src="https://github.com/user-attachments/assets/88cbda4e-714d-45ca-80a3-576f501777fe" alt="Pi" width="25" /></a><br><<<</td> <td><img src="https://github.com/user-attachments/assets/2612cc22-15f5-4431-be2a-c725ec082bcb" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/03-Coin-Ship"><img src="https://github.com/user-attachments/assets/976f67d8-1a77-4a18-bd5a-fc03c52c8afc" alt="Coin Ship" width="25" /></a><br>>>> 
 </td></tr></table>
 
 # Monument
