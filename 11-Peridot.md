@@ -95,7 +95,7 @@ A long-term strategy with Peridot can include retrigger Jokers such as a Hanging
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense
-* Even though the player will get the XMult trigger, the 6 that was played will be destroyed and make the deck be one less triggerable card for Peridot.
+* Even though the player will get the XMult trigger, the 6 that was played will be destroyed and reduce a Peridot rank from the deck.
 
 ## Trivia
 
