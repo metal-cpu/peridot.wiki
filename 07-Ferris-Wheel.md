@@ -42,7 +42,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 * Place the triggering face card at the end of the hand to get Photograph's X2 Mult trigger.
 
 <a href="https://balatrowiki.org/w/Midas_Mask"><img src="https://github.com/user-attachments/assets/6cffee45-d875-40d0-bbc9-cc3e6a785ba7" alt="MidasMask" width="25" /></a> Midas Mask
-* Play clean face cards while including a Ferris Wheel card among them for more Gold card conversions and steadily building a source of Econ with Gold cards.
+* Play clean face cards while including a Ferris Wheel card among them for more Gold card conversions and steadily building a source of econ with Gold cards.
 
 <a href="https://balatrowiki.org/w/Business_Card"><img src="https://github.com/user-attachments/assets/d6831f94-f287-414b-9d1b-1f770ef16082" alt="BusinessCard" width="25" /></a> Business Card
 * Playing any face card, including a Ferris Wheel card, can give you a 1 in 2 chance of $1.
