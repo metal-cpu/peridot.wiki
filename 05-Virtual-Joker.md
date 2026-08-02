@@ -24,11 +24,14 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck: The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
+<a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck
+* The +1 discard will allow one extra chance at drawing at least one extra 5 to the hand.
 
-* <a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck: The +1 hand size means increased chances of a 5 to be in hand before a play.
+<a href="https://balatrowiki.org/w/Painted_Deck"><img src="https://github.com/user-attachments/assets/332fe4a1-2368-4ab2-a1c5-2d1903021ed9" alt="PaintDeck" width="25" /></a> Painted Deck
+* The +1 hand size means increased chances of a 5 to be in hand before a play.
 
-* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: This deck may start out with more 5s than usual.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* This deck may start out with more 5s than usual.
 
 ### Poker Hands
 
@@ -37,61 +40,82 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime: Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
+<a href="https://balatrowiki.org/w/Mime"><img src="https://github.com/user-attachments/assets/3f83b6b9-0876-4c5c-8cff-fbb5606c4d87" alt="Mime" width="25" /></a> Mime
+* Duplicates the action of Virtual Joker including if there is a gold or steel enhancement applied to a 5.
 
-* <a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean, <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler: The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up when cards are drawn.
+<a href="https://balatrowiki.org/w/Turtle_Bean"><img src="https://github.com/user-attachments/assets/e022641d-988d-4839-935e-779b28f6a164" alt="Bean" width="25" /></a> Turtle Bean, <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler
+* The extra hand size offered by Bean (temporarily) and Juggler (permanently as long as at a Joker slot) is certainly guaranteed to make a 5 show up when cards are drawn.
 
-* <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card: Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
+<a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
+* Trading Card can help trim off non-5s from the deck, particularly 2s, 3s, and 4s, to make the existing 5s easier to draw.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/740e227b-f5ba-4833-a43e-6b49570ee275" alt="TheCall" width="25" /></a> The Call: Wild 5s will score their +Mult before Call's XMult triggers.
+<a href="https://github.com/metal-cpu/peridot/wiki/17-The-Call"><img src="https://github.com/user-attachments/assets/740e227b-f5ba-4833-a43e-6b49570ee275" alt="TheCall" width="25" /></a> The Call
+* Wild 5s will score their +Mult before Call's XMult triggers.
 
 ### Booster Packs
 
-* <a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/34487207-6a38-4e15-b877-2dc0cb8ccd7f" alt="StandardPack" width="25" /></a> Standard Pack: Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to the deck
+<a href="https://balatrowiki.org/w/Booster_Packs"><img src="https://github.com/user-attachments/assets/34487207-6a38-4e15-b877-2dc0cb8ccd7f" alt="StandardPack" width="25" /></a> Standard Pack
+* Worthwhile to look for red seal 5s with either a gold or steel enhancement to add to the deck
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Paint_Brush"><img src="https://github.com/user-attachments/assets/8d993234-bb3e-4012-9d90-69be2f26b46c" alt="Paintbrush" width="25" /></a> Paintbrush, <a href="https://balatrowiki.org/w/Palette"><img src="https://github.com/user-attachments/assets/f0eef617-b5d3-4f08-bbfc-de59ae1ed156" alt="Palette" width="25" /></a> Palette: Permanently increase the player's hand size, enabling more 5s to be held at once.
+<a href="https://balatrowiki.org/w/Paint_Brush"><img src="https://github.com/user-attachments/assets/8d993234-bb3e-4012-9d90-69be2f26b46c" alt="Paintbrush" width="25" /></a> Paintbrush, <a href="https://balatrowiki.org/w/Palette"><img src="https://github.com/user-attachments/assets/f0eef617-b5d3-4f08-bbfc-de59ae1ed156" alt="Palette" width="25" /></a> Palette
+* Permanently increase the player's hand size, enabling more 5s to be held at once.
 
 ### Consumables
 
-* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Convert non-5s into 5s, and make more 5s in the deck by converting any drawn 4s into 5s.
+<a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
+* Convert non-5s into 5s, and make more 5s in the deck by converting any drawn 4s into 5s.
 
-* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Trim out non-5s to make the existing 5s in the deck easier to draw.
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+* Trim out non-5s to make the existing 5s in the deck easier to draw.
 
-* <a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot: Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
+<a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot
+* Turn a 5 into a steel 5 for a follow-up x1.5 Mult trigger.
 
-* <a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil: Turn a 5 into a gold 5 for an additional earned $3.
+<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil
+* Turn a 5 into a gold 5 for an additional earned $3.
 
-* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Apply a red seal to a 5 for an extra trigger.
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
+* Apply a red seal to a 5 for an extra trigger.
 
-* <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation: Worthwhile chance to get some enhanced 5s.
+<a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation
+* Worthwhile chance to get some enhanced 5s.
 
-* <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid: Create more 5s with Cryptid.
+<a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
+* Create more 5s with Cryptid.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent: Increasing hand size increases the chances of having multiple 5s drawn to hand. 
+<a href="https://balatrowiki.org/w/The_Serpent"><img src="https://github.com/user-attachments/assets/7c906054-7736-494e-84b5-796147e2617a" alt="TheSerpent" width="25" /></a> The Serpent
+* Increasing hand size increases the chances of having multiple 5s drawn to hand. 
 
 ## Anti-Synergies
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman, <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy: The reduction of hand size will reduce the chances of drawing a 5.
+<a href="https://balatrowiki.org/w/Stuntman"><img src="https://github.com/user-attachments/assets/e91087c1-2077-4a56-a1d1-1dd3637ab67b" alt="Stuntman" width="25" /></a> Stuntman, <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy
+* The reduction of hand size will reduce the chances of drawing a 5.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Hook"><img src="https://github.com/user-attachments/assets/f7f2d644-5e07-4606-afb4-4d35b09638b2" alt="TheHook" width="25" /></a> The Hook: This boss blind may randomly discard any or all 5s held in hand.
+<a href="https://balatrowiki.org/w/The_Hook"><img src="https://github.com/user-attachments/assets/f7f2d644-5e07-4606-afb4-4d35b09638b2" alt="TheHook" width="25" /></a> The Hook
+* This boss blind may randomly discard any or all 5s held in hand.
 
-* <a href="https://balatrowiki.org/w/The_Psychic"><img src="https://github.com/user-attachments/assets/287aba51-9fd1-4038-b467-35bc3eba7f66" alt="ThePsychic" width="25" /></a> The Psychic: Requiring to play 5 cards per hand may force the player to play 5s.
+<a href="https://balatrowiki.org/w/The_Psychic"><img src="https://github.com/user-attachments/assets/287aba51-9fd1-4038-b467-35bc3eba7f66" alt="ThePsychic" width="25" /></a> The Psychic
+* Requiring to play 5 cards per hand may force the player to play 5s.
 
-* <a href="https://balatrowiki.org/w/The_Manacle"><img src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" alt="TheManacle" width="25" /></a> The Manacle: -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
+<a href="https://balatrowiki.org/w/The_Manacle"><img src="https://github.com/user-attachments/assets/7c8cc10b-ffef-4181-9081-06224337636f" alt="TheManacle" width="25" /></a> The Manacle
+* -1 hand size can possibly limit the amount of 5s in hand while trying to build a decent scoring hand.
 
-* <a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window: Debuffing a suit via any of the 4 may significantly reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
+<a href="https://balatrowiki.org/w/The_Club"><img src="https://github.com/user-attachments/assets/e99f3c57-d6d3-43c2-9722-9f7cece6a0e2" alt="TheClub" width="25" /></a> The Club, <a href="https://balatrowiki.org/w/The_Goad"><img src="https://github.com/user-attachments/assets/3ab31da3-1aa1-4d33-b682-f33c838abe0a" alt="TheGoad" width="25" /></a> The Goad, <a href="https://balatrowiki.org/w/The_Head"><img src="https://github.com/user-attachments/assets/3ecdbcc8-404b-4b13-b355-df3cdbc72c57" alt="TheHead" width="25" /></a> The Head, <a href="https://balatrowiki.org/w/The_Window"><img src="https://github.com/user-attachments/assets/afda0dfb-a667-45c3-89d2-42121a55a007" alt="TheWindow" width="25" /></a> The Window
+* Debuffing a suit via any of the 4 may significantly reduce the amount of 5s available for scoring, as a debuffed 5 held in hand is just the same as a debuffed 5 played.
 
-* <a href="https://balatrowiki.org/w/Cerulean_Bell"><img src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" alt="CeruleanBell" width="25" /></a> Cerulean Bell: May force a 5 in the hand to be either played or discarded.
+<a href="https://balatrowiki.org/w/Cerulean_Bell"><img src="https://github.com/user-attachments/assets/ac42d313-9674-4078-b197-5e7511c00faa" alt="CeruleanBell" width="25" /></a> Cerulean Bell
+* May force a 5 in the hand to be either played or discarded.
 
-* <a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf: Debuffs all cards drawn to hand, including 5s, until a Joker is sold.
+<a href="https://balatrowiki.org/w/Verdant_Leaf"><img src="https://github.com/user-attachments/assets/f0e20e25-1836-46e0-b262-d6972c6a1a68" alt="VerdantLeaf" width="25" /></a> Verdant Leaf
+* Debuffs all cards drawn to hand, including 5s, until a Joker is sold.
 
 ## Trivia
 
