@@ -47,7 +47,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 * Every round played will see Monument's +Chips total unconditionally grow by +30 Chips.
 
 <a href="https://balatrowiki.org/w/Gift_Card"><img src="https://github.com/user-attachments/assets/f3fed0d0-1b05-4d2f-b47f-11ed1197069d" alt="GiftCard" width="25" /></a> Gift Card
-* adds to the sell value for all other jokers at once, effectively scaling Monument over time.
+* Adds to the sell value for all other jokers at once, effectively scaling Monument over time.
 
 ### Vouchers
 
