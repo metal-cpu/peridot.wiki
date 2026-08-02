@@ -69,7 +69,7 @@ Unlike other scaling Jokers which start at 0 of their respective element, Rising
 * If the player skips blinds to level up Throwback, the player will have fewer opportunities to play hands in order to increase Rising Tide's power.
 
 <a href="https://balatrowiki.org/w/To_Do_List"><img src="https://github.com/user-attachments/assets/749e9a53-b75c-4bb9-975e-62f04f6d08b3" alt="ToDoList" width="25" /></a> To Do List
-* To Do List will always pick random hands to play, making a weird combo with Rising Tide.
+* To Do List will always pick random hands to play, making Rising Tide grow at a rather inconsistent rate.
 
 ## Trivia
 
