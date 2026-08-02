@@ -39,7 +39,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 * Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up to _all ranks_ for Mult gain.
 
 <a href="https://balatrowiki.org/w/Photograph"><img src="https://github.com/user-attachments/assets/0e11f60f-487c-41f8-933d-a7d17be8842f" alt="Photograph" width="25" /></a> Photograph
-* Place the Ferris Wheel card at the end of the hand to get Photograph's X2 Mult trigger.
+* Place the triggering face card at the end of the hand to get Photograph's X2 Mult trigger.
 
 <a href="https://balatrowiki.org/w/Midas_Mask"><img src="https://github.com/user-attachments/assets/6cffee45-d875-40d0-bbc9-cc3e6a785ba7" alt="MidasMask" width="25" /></a> Midas Mask
 * Play clean face cards while including a Ferris Wheel card among them for more Gold card conversions and steadily building a source of Econ with Gold cards.
