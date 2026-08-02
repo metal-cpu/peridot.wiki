@@ -27,63 +27,80 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck: The +1 hand can offset Afterimage's -1 hand penalty, making the Joker viable long-term.
+<a href="https://balatrowiki.org/w/Blue_Deck"><img src="https://github.com/user-attachments/assets/6c118b68-2716-450b-9b35-d7d80ca0b7bc" alt="BlueDeck" width="25" /></a> Blue Deck
+* The +1 hand can offset Afterimage's -1 hand penalty, making the Joker viable long-term.
 
-* <a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck:  More Planet and Tarot cards in the shop mean more opportunity for Negative Fool card usage.
+<a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck
+* More Planet and Tarot cards in the shop mean more opportunity for Negative Fool card usage.
 
 ### Poker Hands
 
-   * All poker hands benefit from Afterimage.
+* All poker hands benefit from Afterimage.
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Burglar"><img src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" alt="Burglar" width="25" /></a> Burglar: Add three extra hands, offsetting the -1 hand penalty of this Joker at the cost of no discards.
+<a href="https://balatrowiki.org/w/Burglar"><img src="https://github.com/user-attachments/assets/66fdb51c-f168-4891-bf58-5817afcc5828" alt="Burglar" width="25" /></a> Burglar
+* Add three extra hands, offsetting the -1 hand penalty of this Joker at the cost of no discards.
 
-* <a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard: The extra discard can somewhat help offset the hand size penalty by affording the player one more chance at seeing more cards.
+<a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard
+* The extra discard can somewhat help offset the hand size penalty by affording the player one more chance at seeing more cards.
 
-*  <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine: Planet- and Tarot-generating Jokers such as these Jokers will offer more choices sooner for what to use the Negative Fool on.
+<a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
+* Planet- and Tarot-generating Jokers such as these Jokers will offer more choices sooner for what to use the Negative Fool on.
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong: The permanent +1 hand improvement from each can offset the -1 hand penalty.
+<a href="https://balatrowiki.org/w/Grabber"><img src="https://github.com/user-attachments/assets/fe68eeb7-919a-4cd4-b9ca-c44b84efeb47" alt="Grabber" width="25" /></a> Grabber, <a href="https://balatrowiki.org/w/Nacho_Tong"><img src="https://github.com/user-attachments/assets/74cfd2a3-5630-45bd-8930-c10555221f63" alt="NachoTong" width="25" /></a> Nacho Tong
+* The permanent +1 hand improvement from each can offset the -1 hand penalty.
 
-* <a href="https://balatrowiki.org/w/Antimatter"><img src="https://github.com/user-attachments/assets/30e4a3f2-c48b-4aea-8eec-de44c0b0bff2" alt="Antimatter" width="25" /></a> Antimatter: Adding a decent Joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
+<a href="https://balatrowiki.org/w/Antimatter"><img src="https://github.com/user-attachments/assets/30e4a3f2-c48b-4aea-8eec-de44c0b0bff2" alt="Antimatter" width="25" /></a> Antimatter
+* Adding a decent Joker onto the extra Joker slot can make the -1 hand penalty be less detrimental for scoring.
 
 ### Consumables
 
 * All Planet and Tarot cards can benefit from Afterimage.
 
-* <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu: Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
+<a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
+* Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
 
 ## Anti-Synergies
 
 ## Decks
 
-* <a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck: This deck makes it difficult to use Afterimage, as its -1 hand per round penalty means players will only have 2 hands to beat each blind.
+<a href="https://balatrowiki.org/w/Black_Deck"><img src="https://github.com/user-attachments/assets/ce4eb9b8-9f2b-41e6-a268-315571dc32bb" alt="BlDeck" width="25" /></a> Black Deck
+* This deck makes it difficult to use Afterimage, as its -1 hand per round penalty means players will only have 2 hands to beat each blind.
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker, <a href="https://balatrowiki.org/w/Supernova"><img src="https://github.com/user-attachments/assets/ff7639b3-f3c1-4ba3-a0c6-0a7086893e5c" alt="Supernova" width="25" /></a> Supernova, <a href="https://balatrowiki.org/w/Runner"><img src="https://github.com/user-attachments/assets/c7a6978b-894f-4210-8e8f-cc37cb702bc7" alt="Runner" width="25" /></a> Runner, <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker, <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus, <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers, <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk, <a href="https://github.com/metal-cpu/peridot/wiki/04-Tangent-Line"><img src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" alt="Tangent Line" width="25" /></a> Tangent Line, <a href="https://github.com/metal-cpu/peridot/wiki/07-Ferris-Wheel"><img src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" alt="Ferris Wheel" width="25" /></a> Ferris Wheel, <a href="https://github.com/metal-cpu/peridot/wiki/14-Rising-Tide"><img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" alt="Rising Tide" width="25" /></a> Rising Tide, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle: All of these and other Scaling Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
+<a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/0a4c02bd-948c-4c73-8a9e-3cb2ee83cb9b" alt="Green_Joker" width="25" /></a> Green Joker, <a href="https://balatrowiki.org/w/Supernova"><img src="https://github.com/user-attachments/assets/ff7639b3-f3c1-4ba3-a0c6-0a7086893e5c" alt="Supernova" width="25" /></a> Supernova, <a href="https://balatrowiki.org/w/Runner"><img src="https://github.com/user-attachments/assets/c7a6978b-894f-4210-8e8f-cc37cb702bc7" alt="Runner" width="25" /></a> Runner, <a href="https://balatrowiki.org/w/Square_Joker"><img src="https://github.com/user-attachments/assets/29024310-6e6f-4bf5-89cf-7c242847f240" alt="SquareJoker" width="25" /></a> Square Joker, <a href="https://balatrowiki.org/w/Ride_the_Bus"><img src="https://github.com/user-attachments/assets/0c4665af-c7f3-4a47-ade4-4cf827cf4c70" alt="RideTheBus" width="25" /></a> Ride the Bus, <a href="https://balatrowiki.org/w/Spare_Trousers"><img src="https://github.com/user-attachments/assets/f7e4733c-ff06-4e41-b3af-ac4726228b52" alt="SpareTrousers" width="25" /></a> Spare Trousers, <a href="https://balatrowiki.org/w/Obelisk"><img src="https://github.com/user-attachments/assets/e17b649d-df6f-4a77-9b2b-b706b3e9d468" alt="Obelisk" width="25" /></a> Obelisk, <a href="https://github.com/metal-cpu/peridot/wiki/04-Tangent-Line"><img src="https://github.com/user-attachments/assets/d4dccfa9-dcda-455a-8097-2b0550137464" alt="Tangent Line" width="25" /></a> Tangent Line, <a href="https://github.com/metal-cpu/peridot/wiki/07-Ferris-Wheel"><img src="https://github.com/user-attachments/assets/94eba0d1-2058-4307-a629-fdb5b3942eaf" alt="Ferris Wheel" width="25" /></a> Ferris Wheel, <a href="https://github.com/metal-cpu/peridot/wiki/14-Rising-Tide"><img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" alt="Rising Tide" width="25" /></a> Rising Tide, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight, <a href="https://github.com/metal-cpu/peridot/wiki/19-Golden-Eagle"><img src="https://github.com/user-attachments/assets/b5bc6c67-d1c0-49ff-8373-32950044b0ff" alt="Golden Eagle" width="25" /></a> Golden Eagle
+* All of these and other Scaling Jokers' optimal scaling strategies rely on playing more hands than necessarily required per round.
 
-* <a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker: These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
+<a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Space_Joker"><img src="https://github.com/user-attachments/assets/7d5a6876-dbb4-43b9-897a-ab969ce1046a" alt="SpaceJoker" width="25" /></a> Space Joker
+* These Jokers suffer from the -1 hand penalty, as Jokers that generate a resource or trigger when a hand is played have fewer opportunities to trigger.
 
-* <a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp: Will activate one less time.
+<a href="https://balatrowiki.org/w/Card_Sharp"><img src="https://github.com/user-attachments/assets/d81bfe0f-ec11-4fd4-b754-4702c7bb9408" alt="CardSharp" width="25" /></a> Card Sharp
+* Will activate one less time.
 
-* <a href="https://balatrowiki.org/w/Loyalty_Card"><img src="https://github.com/user-attachments/assets/4d6ae6e3-d837-4906-a6e1-4d240b3279ed" alt="LoyaltyCard" width="25" /></a> Loyalty Card: Becomes harder to activate.
+<a href="https://balatrowiki.org/w/Loyalty_Card"><img src="https://github.com/user-attachments/assets/4d6ae6e3-d837-4906-a6e1-4d240b3279ed" alt="LoyaltyCard" width="25" /></a> Loyalty Card
+* Becomes harder to activate.
 
-* <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour: Though the extra hand size is helpful, the extra -1 hand penalty can be too much of a risk, especially during advanced stakes.
+<a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour
+* Though the extra hand size is helpful, the extra -1 hand penalty can be too much of a risk, especially during advanced stakes.
 
 ### Tags
 
-* <a href="https://balatrowiki.org/w/Handy_Tag"><img src="https://github.com/user-attachments/assets/ce9a32d9-27dd-4f01-aaad-439a5e567c42" alt="HandyTag" width="25" /></a> Handy Tag: Handy Tag will give less money.
+<a href="https://balatrowiki.org/w/Handy_Tag"><img src="https://github.com/user-attachments/assets/ce9a32d9-27dd-4f01-aaad-439a5e567c42" alt="HandyTag" width="25" /></a> Handy Tag
+* Handy Tag will give less money.
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Hieroglyph"><img src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" alt="Hieroglyph" width="25" /></a> Hieroglyph: Since this voucher gives an additional -1 hand, Hieroglyph should be avoided if Afterimage is essential and long-term to the current Joker build.
+<a href="https://balatrowiki.org/w/Hieroglyph"><img src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" alt="Hieroglyph" width="25" /></a> Hieroglyph
+* Since this voucher gives an additional -1 hand, Hieroglyph should be avoided if Afterimage is essential and long-term to the current Joker build.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water: The 0 discards may great limit options for building a decent poker hand with Afterimage.
+<a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water
+* The 0 discards may great limit options for building a decent poker hand with Afterimage.
 
 ## Trivia
 
