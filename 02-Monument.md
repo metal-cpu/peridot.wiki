@@ -70,7 +70,7 @@ Ideally, for the long-term, the player would like to pair up Monument with Swash
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Credit_Card"><img src="https://github.com/user-attachments/assets/4fb13464-9aae-4ead-a82e-d0620823e79d" alt="CreditCard" width="25" /></a> Credit Card, <a href="https://balatrowiki.org/w/Joker"><img src="https://github.com/user-attachments/assets/2bf86725-1295-49c5-997c-42d78c3a6923" alt="Joker" width="25" /></a> Joker, <a href="https://balatrowiki.org/w/Jolly_Joker"><img src="https://github.com/user-attachments/assets/02e6ba0e-6e4b-4221-89ad-7357e228aff5" alt="JollyJoker" width="25" /></a> Jolly Joker, <a href="https://balatrowiki.org/w/Sly_Joker"><img src="https://github.com/user-attachments/assets/5f331d70-072e-41a2-8b70-18d7c616c2f4" alt="SlyJoker" width="25" /></a> Sly Joker, <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash
-* Each of these Jokers' sell value is $1, and the presence of these Jokers in the Joker slots will make Monument grow weakly.
+* Each of these Jokers' sell value is $1 and will not contribute very much to +Chips growth.
 
 ### Vouchers
 
