@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/d45b898e-5ea7-4538-942a-5088c573ad43" alt="Afterimage" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/3fe0401d-d1ba-4270-b3fe-6005782c677e" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/d45b898e-5ea7-4538-942a-5088c573ad43" alt="Afterimage" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
