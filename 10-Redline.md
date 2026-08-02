@@ -65,7 +65,7 @@ One of the best Jokers to have in the player's Joker slot when playing Abandoned
 * Trim out other ranks so that 8s and 9s would be easily reachable.
 
 <a href="https://balatrowiki.org/w/Aura"><img src="https://github.com/user-attachments/assets/cbc079dc-d9df-4e35-9147-f599b7c511eb" alt="Aura" width="25" /></a> Aura
-* Aura can add an edition to an 8 or 9 to make them favorable to search for while looking for a decent scoring hand with Redline.
+* Aura can make an 8 or 9 into an Edition and favorable to search for while looking for a decent scoring hand with Redline.
 
 <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
 * A great way to make more 8s and 9s, especially if they're enhanced or editioned.
