@@ -67,7 +67,7 @@ Apply red seals to 5s as early as possible.  Then turn those 5s into steels and 
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
 * Convert non-5s into 5s, and make more 5s in the deck by converting any drawn 4s into 5s.
 
-<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
 * Trim out non-5s to make the existing 5s in the deck easier to draw.
 
 <a href="https://balatrowiki.org/w/The_Chariot"><img src="https://github.com/user-attachments/assets/ecca9611-373d-4ed0-97d7-3d6912e396cf" alt="Chariot" width="25" /></a> Chariot
