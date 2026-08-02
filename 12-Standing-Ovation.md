@@ -50,7 +50,7 @@ Look for opportunities to reduce the amount of suits Standing Ovation chooses fr
 * Retriggering a Glass card will increase the chances of it breaking and powering up Glass Joker.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/21-Chameleon"><img src="https://github.com/user-attachments/assets/9d48153b-7eb9-4b70-a6b8-ec717cf5186f" alt="Chameleon" width="25" /></a> Chameleon
-* Making more of one suit while lessening the amount of another can potentially overall strengthen Chameleon, making it vastly stronger in some hands than others.
+* Making more of one suit while lessening the amount of another can potentially strengthen Chameleon in an overall sense, making it vastly stronger in some hands than others.
 
 ### Consumables
 
