@@ -22,9 +22,11 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Ghost_Deck"><img src="https://github.com/user-attachments/assets/a71f6595-0e29-42b9-a0cb-af521652f427" alt="GhostDeck" width="25" /></a> Ghost Deck: Easier access to Spectral cards can help Dart Board earn the player money.
+<a href="https://balatrowiki.org/w/Ghost_Deck"><img src="https://github.com/user-attachments/assets/a71f6595-0e29-42b9-a0cb-af521652f427" alt="GhostDeck" width="25" /></a> Ghost Deck
+* Easier access to Spectral cards can help Dart Board earn the player money.
 
-* <a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck: Zodiac Deck may make desirable Tarot cards appear frequently in the shop, such as Hanged Man and Justice.
+<a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck
+* Zodiac Deck may make desirable Tarot cards appear frequently in the shop, such as Hanged Man and Justice.
 
 ### Poker Hands
 
@@ -32,43 +34,58 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine: Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.
+<a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
+* Tarot-generating Jokers like 8-Ball and Slot Machine will make Hanged Man and Justice more frequently appearing.
 
-* <a href="https://balatrowiki.org/w/Erosion"><img src="https://github.com/user-attachments/assets/d712ce43-92c0-428f-a2e1-35052fa8c41d" alt="Erosion" width="25" /></a> Erosion: By way of utilizing Dart Board with deck size reduction, Erosion scales up in power to help scoring.
+<a href="https://balatrowiki.org/w/Erosion"><img src="https://github.com/user-attachments/assets/d712ce43-92c0-428f-a2e1-35052fa8c41d" alt="Erosion" width="25" /></a> Erosion
+* By way of utilizing Dart Board with deck size reduction, Erosion scales up in power to help scoring.
 
-* <a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker: Glass breakage will scale Glass Joker and earn the player some money too.
+<a href="https://balatrowiki.org/w/Glass_Joker"><img src="https://github.com/user-attachments/assets/7417ded6-c3cd-48e7-a618-cbe83ab3d605" alt="GlassJoker" width="25" /></a> Glass Joker
+* Glass breakage will scale Glass Joker and earn the player some money too.
 
-* <a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense: Destroy a 6, get both a Spectral card and $4.
+<a href="https://balatrowiki.org/w/Sixth_Sense"><img src="https://github.com/user-attachments/assets/88e0cf28-63c3-495b-a393-e8d9e1e39584" alt="SixthSense" width="25" /></a> Sixth Sense
+* Destroy a 6, get both a Spectral card and $4.
 
-* <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card: Where Trading Card alone gives $3, together with Dart Board the player will make $7 total per destroyed card.
+<a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
+* Where Trading Card alone gives $3, together with Dart Board the player will make $7 total per destroyed card.
 
-* <a href="https://balatrowiki.org/w/Canio"><img src="https://github.com/user-attachments/assets/c5736593-6a73-4173-b834-2ee414d7c129" alt="Canio" width="25" /></a> Canio: Destroying a face card both powers up Canio and gives some money.
+<a href="https://balatrowiki.org/w/Canio"><img src="https://github.com/user-attachments/assets/c5736593-6a73-4173-b834-2ee414d7c129" alt="Canio" width="25" /></a> Canio
+* Destroying a face card both powers up Canio and gives some money.
 
-* <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage: Use up all the saved Negative Fools to jolt up the number of Glass cards in the deck with Justice or for a huge windfall of money by way of Hanged Man especially in lower antes.
+<a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage
+* Use up all the saved Negative Fools to jolt up the number of Glass cards in the deck with Justice or for a huge windfall of money by way of Hanged Man especially in lower antes.
 
 ### Vouchers
 
-* <a href="https://balatrowiki.org/w/Omen_Globe"><img src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" alt="OmenGlobe" width="25" /></a> Omen Globe: Gives more access to Spectrals, since Omen Globe allows Spectral card to appear in Arcana Packs.
+<a href="https://balatrowiki.org/w/Omen_Globe"><img src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" alt="OmenGlobe" width="25" /></a> Omen Globe
+* Gives more access to Spectrals, since Omen Globe allows Spectral card to appear in Arcana Packs.
 
-* <a href="https://balatrowiki.org/w/Tarot_Merchant"><img src="https://github.com/user-attachments/assets/e3e9c483-11c5-418d-999c-fcb1355badea" alt="TarotMerchant" width="25" /></a> Tarot Merchant, <a href="https://balatrowiki.org/w/Tarot_Tycoon"><img src="https://github.com/user-attachments/assets/f4e4c057-aeea-4942-9f3f-59eca7e947bd" alt="TarotTycoon" width="25" /></a> Tarot Tycoon: Make Tarot cards even more likely to appear in the shop.  Care should be taken though, since Tycoon can likely limit the amount of Jokers appearing in the shop as a result.
+<a href="https://balatrowiki.org/w/Tarot_Merchant"><img src="https://github.com/user-attachments/assets/e3e9c483-11c5-418d-999c-fcb1355badea" alt="TarotMerchant" width="25" /></a> Tarot Merchant, <a href="https://balatrowiki.org/w/Tarot_Tycoon"><img src="https://github.com/user-attachments/assets/f4e4c057-aeea-4942-9f3f-59eca7e947bd" alt="TarotTycoon" width="25" /></a> Tarot Tycoon
+* Make Tarot cards even more likely to appear in the shop.  Care should be taken though, since Tycoon can likely limit the amount of Jokers appearing in the shop as a result.
 
-* <a href="https://balatrowiki.org/w/Overstock"><img src="https://github.com/user-attachments/assets/aaa9666d-8cae-4002-a51e-89936ca85428" alt="Overstock" width="25" /></a> Overstock, <a href="https://balatrowiki.org/w/Overstock_Plus"><img src="https://github.com/user-attachments/assets/75f7909a-2a2b-4b34-80cf-89fd12f9a8bc" alt="OverstockPlus" width="25" /></a> Overstock Plus: With 1 or 2 extra total shop items per reroll, the desired Tarot cards will likely increase in appearance without too much effort.
+<a href="https://balatrowiki.org/w/Overstock"><img src="https://github.com/user-attachments/assets/aaa9666d-8cae-4002-a51e-89936ca85428" alt="Overstock" width="25" /></a> Overstock, <a href="https://balatrowiki.org/w/Overstock_Plus"><img src="https://github.com/user-attachments/assets/75f7909a-2a2b-4b34-80cf-89fd12f9a8bc" alt="OverstockPlus" width="25" /></a> Overstock Plus
+* With 1 or 2 extra total shop items per reroll, the desired Tarot cards will likely increase in appearance without too much effort.
 
-* <a href="https://balatrowiki.org/w/Magic_Trick"><img src="https://github.com/user-attachments/assets/dc8cfb7f-a9a2-47cc-b261-9b0cdf284a19" alt="MagicTrick" width="25" /></a> Magic Trick, <a href="https://balatrowiki.org/w/Illusion"><img src="https://github.com/user-attachments/assets/cc429acd-e1a1-40a0-a1de-032936524281" alt="Illusion" width="25" /></a> Illusion: Replenish destroyed cards if need be by making playing cards available in the shop.  Illusion can help replace destroyed cards with potentially better cards.  As with Tarot Merchant / Tycoon, these vouchers will limit the amount of Jokers and consumables appearing in the shop as a result.
+<a href="https://balatrowiki.org/w/Magic_Trick"><img src="https://github.com/user-attachments/assets/dc8cfb7f-a9a2-47cc-b261-9b0cdf284a19" alt="MagicTrick" width="25" /></a> Magic Trick, <a href="https://balatrowiki.org/w/Illusion"><img src="https://github.com/user-attachments/assets/cc429acd-e1a1-40a0-a1de-032936524281" alt="Illusion" width="25" /></a> Illusion
+* Replenish destroyed cards if need be by making playing cards available in the shop.  Illusion can help replace destroyed cards with potentially better cards.  As with Tarot Merchant / Tycoon, these vouchers will limit the amount of Jokers and consumables appearing in the shop as a result.
 
 ### Consumables
 
-* <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man: Use a Hanged Man to unconditionally get $8 right away for two cards destroyed at once.
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+* Use a Hanged Man to unconditionally get $8 right away for two cards destroyed at once.
 
-* <a href="https://balatrowiki.org/w/Familiar"><img src="https://github.com/user-attachments/assets/62d79cd2-bcc0-412b-af69-8e7326044eff" alt="Familiar" width="25" /></a> Familiar, <a href="https://balatrowiki.org/w/Grim"><img src="https://github.com/user-attachments/assets/cac6c4d8-00ce-4bf5-af26-86903b8ed4cc" alt="Grim" width="25" /></a> Grim, <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation: Use a Familiar, Grim, or Incantation for an instant $4.
+<a href="https://balatrowiki.org/w/Familiar"><img src="https://github.com/user-attachments/assets/62d79cd2-bcc0-412b-af69-8e7326044eff" alt="Familiar" width="25" /></a> Familiar, <a href="https://balatrowiki.org/w/Grim"><img src="https://github.com/user-attachments/assets/cac6c4d8-00ce-4bf5-af26-86903b8ed4cc" alt="Grim" width="25" /></a> Grim, <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation
+* Use a Familiar, Grim, or Incantation for an instant $4.
 
-* <a href="https://balatrowiki.org/w/Immolate"><img src="https://github.com/user-attachments/assets/6bd2b315-775b-444f-890c-b3eea01caeda" alt="Immolate" width="25" /></a> Immolate: 5 cards destroyed will net $20 plus another $20 from Dart Board for a whopping $40 gain!
+<a href="https://balatrowiki.org/w/Immolate"><img src="https://github.com/user-attachments/assets/6bd2b315-775b-444f-890c-b3eea01caeda" alt="Immolate" width="25" /></a> Immolate
+* 5 cards destroyed will net $20 plus another $20 from Dart Board for a whopping $40 gain!
 
 ## Anti-Synergies
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Blue_Joker"><img src="https://github.com/user-attachments/assets/747d8e07-7a21-4c58-845c-86ab7c5d41bd" alt="BlueJoker" width="25" /></a> Blue Joker: The more cards are destroyed, the less effective Blue Joker becomes in scoring.
+<a href="https://balatrowiki.org/w/Blue_Joker"><img src="https://github.com/user-attachments/assets/747d8e07-7a21-4c58-845c-86ab7c5d41bd" alt="BlueJoker" width="25" /></a> Blue Joker
+* The more cards are destroyed, the less effective Blue Joker becomes in scoring.
 
 ## Trivia
 
