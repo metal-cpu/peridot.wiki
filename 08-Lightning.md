@@ -36,7 +36,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 ### Poker Hands
 
 * Full House, Two Pair, Straight, and Flush are the best early game, as they give additional opportunity for Enhanced and/or Edition cards to activate their effects first. Additionally, all of these except Two Pair have relatively high starting raw Mult stats, enabling more benefit from Lightning's XMult early on.
-* Straight, Four of a Kind, and Secret Hands are the best late game, as the high base Mult from Saturn, Mars, and the Secret Hand Planet cards far outscale any +Mult effects.
+* Straight, Four of a Kind, and Secret Hands (Five-of-a-Kind, Flush Five, Flush House) are the best late game, as the high base Mult from Saturn, Mars, and the Secret Hand Planet cards far outscale any +Mult effects.
 
 ### Jokers
 
