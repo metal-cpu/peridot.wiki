@@ -14,7 +14,7 @@
 
 ## Strategy
 
-As the player keeps playing 7s in the deck, Slot Machine will prove valuable.  It is worth it to get this Joker since a Spectral card from Slot Machine, when playing any deck other than Ghost Deck, can be very powerful.
+As the player keeps playing 7s in the deck, Slot Machine will prove valuable.
 
 The overall function of Slot Machine is, for every 7 played, to do _only one_ of the following:
   * 1 out of 4 chance (25%) for:
