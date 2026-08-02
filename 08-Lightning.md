@@ -16,7 +16,7 @@ If the deck will contain only non-rank cards, such as Stone cards, Lightning wil
 
 ## Strategy
 
-It's generally better to place a card of the chosen scoring rank on the rightmost side of the poker hand so that they activate later (unless paired with Hanging Chad). This is because of the sequence scoring activation. By having Lightning activate its X2 Mult later, Jokers that give +Mult from played scoring cards, the Holographic edition, and/or the Mult enhancement from playing cards will contribute to the Mult of the score before it's doubled by Lightning.
+Place a card of the chosen scoring rank on the rightmost side of the poker hand so that they activate later (unless paired with Hanging Chad where instead the card will be positioned first). This is because of the sequence scoring activation. By having Lightning activate its X2 Mult later, Jokers that give +Mult from played scoring cards, the Holographic edition, and/or the Mult enhancement from playing cards will contribute to the Mult of the score before it's doubled by Lightning.
 
 Deck-fixing is key to long-term use and strength of Lightning.  With removal of ranks from the deck, the likelihood of Lightning landing on the preferred rank increases.
 
