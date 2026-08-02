@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/20-Sea-Lion"><img src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" alt="Sea Lion" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/8e58fa65-0ea5-469d-9e54-677d3af18638" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki"><img src="https://github.com/user-attachments/assets/e4b00131-c97e-43ec-bb42-03df12d8e760" alt="Peridot Jokers Wiki Home Page" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/20-Sea-Lion"><img src="https://github.com/user-attachments/assets/880b8a9e-155a-47cf-8a8c-8a8819bbfb52" alt="Sea Lion" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/8e58fa65-0ea5-469d-9e54-677d3af18638" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki"><img src="https://github.com/user-attachments/assets/e4b00131-c97e-43ec-bb42-03df12d8e760" alt="Peridot Jokers Wiki Home Page" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
