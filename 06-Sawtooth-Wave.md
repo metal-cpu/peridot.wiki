@@ -44,7 +44,7 @@ Be familiar with the ranks currently in the deck when having Sawtooth.  Consider
 * The extra hand size increases likelihood of Sawtooth rank appearing.
 
 <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
-* Trading Card can help towards trimming off all of a particular lower-rank. 
+* Trading Card can help towards trimming off all of a particular rank. 
 
 ### Booster Packs
 
