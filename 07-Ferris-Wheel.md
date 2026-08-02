@@ -36,7 +36,7 @@ Ferris Wheel together with Paredolia will completely open up and trigger on any 
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Paredolia"><img src="https://github.com/user-attachments/assets/0f037407-5748-4a38-bbb0-0f31145ea8db" alt="Paredolia" width="25" /></a> Paredolia
-* Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up on subsequent rounds to increase the scope of ranks it can choose for Mult gain, from 2 to Ace.
+* Since Paredolia will make every ranked card in the deck a face card, Ferris Wheel will open up to _all ranks_ for Mult gain.
 
 <a href="https://balatrowiki.org/w/Photograph"><img src="https://github.com/user-attachments/assets/0e11f60f-487c-41f8-933d-a7d17be8842f" alt="Photograph" width="25" /></a> Photograph
 * Place the Ferris Wheel card at the end of the hand to get Photograph's X2 Mult trigger.
