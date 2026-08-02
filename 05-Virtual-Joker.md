@@ -16,7 +16,7 @@
 
 The +25 Chips on top of the +5 Mult gives lots of bang for the money in early blinds.  From mid-blind and onwards, the +25 Chips becomes less relevant, and the +5 Mult becomes more important to scoring when paired with certain XMult Jokers.
 
-The poker hands to play while keeping as many 5s as possible in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
+The poker hands to play while keeping as many 5s as possible in hand are High Card, Pair, Two-Pair, Three-of-a-Kind, Four-of-a-Kind.  But hands such as Straights, Flushes, and Full Houses, combined with discard availability and effectiveness, can make drawing 5s more challenging.
 
 Apply red seals to 5s as early as possible.  Then turn those 5s into steels and golds to take advantage of their triggers for scoring more Chips and Mult.
 
