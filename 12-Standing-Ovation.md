@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" alt="Peridot" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/a26c255a-bbec-467e-8d3e-ea7592ac75b6" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" alt="Peridot" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/a26c255a-bbec-467e-8d3e-ea7592ac75b6" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/13-Dart-Board"><img src="https://github.com/user-attachments/assets/8aa0e1bc-3ead-481f-846a-6a877ab41739" alt="Dart Board" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
