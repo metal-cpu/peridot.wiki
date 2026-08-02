@@ -28,7 +28,7 @@ The general benefits for playing Balatro with the **Peridot Jokers** mod:
 
 The 21 Peridot Jokers are evenly divided by rarity: 7 Common, 7 Uncommon, and 7 Rare.  There are none of either the Legendary type or some custom-designed version in this mod.
 
-Here are brief descriptions of the rarities:
+Here are brief descriptions of the rarities covered by the 21 Jokers of the  Peridot Jokers mod:
 * Common Jokers have a 70% chance of appearing in the shop and typically are general in their overall usage without requiring much deck coordination.
 * Uncommon Jokers have a 20% chance of appearing in the shop and typically may need minimal amounts of deck fixing or gameplay adjustments to work with their relative Joker effects.
 * Rare Jokers have a 5% chance of appearing in the shop and typically will need a particular deck build or have the deck built around them in order to fully take advantage of their immense scoring potential.
