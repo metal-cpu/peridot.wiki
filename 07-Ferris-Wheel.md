@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/06-Sawtooth-Wave"><img src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" alt="Sawtooth Wave" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/9dd34b38-2d41-46be-a7f9-621096573900" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/06-Sawtooth-Wave"><img src="https://github.com/user-attachments/assets/e253f446-d298-43dd-873c-be4fa845299a" alt="Sawtooth Wave" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/9dd34b38-2d41-46be-a7f9-621096573900" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/08-Lightning"><img src="https://github.com/user-attachments/assets/ddad3b7f-1970-4151-bb00-428260263126" alt="Lightning" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
