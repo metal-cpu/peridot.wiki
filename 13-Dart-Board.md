@@ -23,7 +23,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 ### Decks
 
 <a href="https://balatrowiki.org/w/Ghost_Deck"><img src="https://github.com/user-attachments/assets/a71f6595-0e29-42b9-a0cb-af521652f427" alt="GhostDeck" width="25" /></a> Ghost Deck
-* Easier access to Spectral cards can help Dart Board earn the player money.
+* Ghost Deck will give the player easier access to Spectral cards which destroy cards.
 
 <a href="https://balatrowiki.org/w/Zodiac_Deck"><img src="https://github.com/user-attachments/assets/093a9bc0-45b6-49cb-8f01-c9665e6a48b1" alt="ZodiacDeck" width="25" /></a> Zodiac Deck
 * Zodiac Deck may make desirable Tarot cards appear frequently in the shop, such as Hanged Man and Justice.
