@@ -1,5 +1,5 @@
 <table><tr><td>
-<a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2dc11f66-6a15-427c-85a3-346a9315554d" alt="Slot Machine" width="25" /></a> </td><td> <img src="https://github.com/user-attachments/assets/f2ed90aa-f285-45b5-b137-1a74219745c8" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" alt="Peridot" width="25" /></a>
+<a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2dc11f66-6a15-427c-85a3-346a9315554d" alt="Slot Machine" width="25" /></a><br><<< </td><td> <img src="https://github.com/user-attachments/assets/f2ed90aa-f285-45b5-b137-1a74219745c8" width="35" /> </td><td> <a href="https://github.com/metal-cpu/peridot/wiki/11-Peridot"><img src="https://github.com/user-attachments/assets/5c2c38f9-53c4-4ad8-964a-0e87d945fb78" alt="Peridot" width="25" /></a><br>>>>
 </td>
 </tr>
 </table>
