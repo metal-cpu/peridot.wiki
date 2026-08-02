@@ -68,7 +68,7 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 * Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
 
 <a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet
-* An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
+* An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored and Lightning is on one of those face cards. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult.
 
 ### Consumables
 
