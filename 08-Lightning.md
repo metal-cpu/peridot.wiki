@@ -24,11 +24,14 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Decks
 
-* <a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck: The +1 discard will allow the player one more opportunity to find a Lightning card.
+<a href="https://balatrowiki.org/w/Red_Deck"><img src="https://github.com/user-attachments/assets/03a20a1e-aeb3-4470-ab95-e889545e0d8c" alt="RedDeck" width="25" /></a> Red Deck
+* The +1 discard will allow the player one more opportunity to find a Lightning card.
 
-* <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck: The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
+<a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
+* The lack of face cards removes them from the pool of ranks Lightning has to choose from every round.
 
-* <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck: An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
+<a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
+* An Erratic Deck seed can allow a slight increase in Lightning triggers if given a deck with one or more missing ranks, or those with a rank or two with so few cards that trimming them with a few Hanged Man can effectively reduce rank choices for Lightning.
 
 ### Poker Hands
 
@@ -37,44 +40,58 @@ Deck-fixing is key to long-term use and strength of Lightning.  With removal of 
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad: Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. As an example, if the first scored card in hand is an Ace, the Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace.
+<a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad
+* Together with Lightning, these are one of the most reliable duos in the game, with a powerful early game combo that has the potential to stay relevant in the late game. As an example, if the first scored card in hand is an Ace, the Lightning/Chad pair will guarantee X8 Mult and +22 Chips on their own if Lightning is on Ace.
 
-* <a href="https://balatrowiki.org/w/Wrathful_Joker"><img src="https://github.com/user-attachments/assets/9bf46d13-c6fc-4d6a-9dec-d1bf3308f832" alt="Wrathful" width="25" /></a> Wrathful Joker, <a href="https://balatrowiki.org/w/Fibonacci"><img src="https://github.com/user-attachments/assets/8687e31d-a6e8-4536-b48a-0b3f0017acce" alt="Fibonacci" width="25" /></a> Fibonacci, <a href="https://balatrowiki.org/w/Walkie_Talkie"><img src="https://github.com/user-attachments/assets/28f09f3d-8bce-42a0-b593-4aa22aa1b82c" alt="WalkieTalkie" width="25" /></a> Walkie Talkie: These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
+<a href="https://balatrowiki.org/w/Wrathful_Joker"><img src="https://github.com/user-attachments/assets/9bf46d13-c6fc-4d6a-9dec-d1bf3308f832" alt="Wrathful" width="25" /></a> Wrathful Joker, <a href="https://balatrowiki.org/w/Fibonacci"><img src="https://github.com/user-attachments/assets/8687e31d-a6e8-4536-b48a-0b3f0017acce" alt="Fibonacci" width="25" /></a> Fibonacci, <a href="https://balatrowiki.org/w/Walkie_Talkie"><img src="https://github.com/user-attachments/assets/28f09f3d-8bce-42a0-b593-4aa22aa1b82c" alt="WalkieTalkie" width="25" /></a> Walkie Talkie
+* These and other Jokers that give +Mult when cards are scored are one of the few ways to add Mult before Lightning activates, and can provide high scores early game if the +Mult cards are placed before the first Lightning card.
 
-* <a href="https://balatrowiki.org/w/Sock_and_Buskin"><img src="https://github.com/user-attachments/assets/afb34c0a-4dfa-4991-ae17-295984ce6568" alt="SockBuskin" width="25" /></a> Sock and Buskin: Only if Lighting in on a face card, retriggering the chosen face card will double Lightning's effect. This combo is most effective when the player has stacked up many Glass cards and/or Polychrome face cards, as they can shoot the Mult value way higher even after Lightning is done triggering.
+<a href="https://balatrowiki.org/w/Sock_and_Buskin"><img src="https://github.com/user-attachments/assets/afb34c0a-4dfa-4991-ae17-295984ce6568" alt="SockBuskin" width="25" /></a> Sock and Buskin
+* Only if Lighting in on a face card, retriggering the chosen face card will double Lightning's effect. This combo is most effective when the player has stacked up many Glass cards and/or Polychrome face cards, as they can shoot the Mult value way higher even after Lightning is done triggering.
 
-* <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer: These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
+<a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/5569c738-2210-4208-9a43-6989c4ca47a9" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer
+* These two are generally more effective in bolstering this Joker, but instead of unconditionally applying the retrigger effect to Lightning cards, they are either conditional (Dusk) or temporary (Seltzer). They allow for 'when scored' effects of cards (ex. Scholar, Mult cards, and Holographic cards) to trigger twice before Lightning quadruples the Mult at the time the chosen rank gets scored, leading to an overall higher score.
 
-* <a href="https://balatrowiki.org/w/The_Idol"><img src="https://github.com/user-attachments/assets/6b72a702-96f3-4750-b022-6ad12cf7ba0a" alt="Idol" width="25" /></a> The Idol, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight: Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double or potentially more than double the rate at which this Joker skyrockets the score.
+<a href="https://balatrowiki.org/w/The_Idol"><img src="https://github.com/user-attachments/assets/6b72a702-96f3-4750-b022-6ad12cf7ba0a" alt="Idol" width="25" /></a> The Idol, <a href="https://github.com/metal-cpu/peridot/wiki/18-Flashlight"><img src="https://github.com/user-attachments/assets/4ecab055-1017-43dc-bba6-82b0738db532" alt="Flashlight" width="25" /></a> Flashlight
+* Providing X2 Mult (or a variable XMult) when a card of a specific rank and suit is scored, it can double or potentially more than double the rate at which this Joker skyrockets the score.
 
-* <a href="https://balatrowiki.org/w/Ancient_Joker"><img src="https://github.com/user-attachments/assets/80e63e38-ef40-412b-acf5-1e75b37ec202" alt="Ancient" width="25" /></a> Ancient Joker: Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
+<a href="https://balatrowiki.org/w/Ancient_Joker"><img src="https://github.com/user-attachments/assets/80e63e38-ef40-412b-acf5-1e75b37ec202" alt="Ancient" width="25" /></a> Ancient Joker
+* Ancient Joker gives X1.5 when cards played match the suit that Ancient Joker targets in that round, effectively making the first played Lightning card give X3 Mult when triggered. Though, due to Ancient Joker being based on random suits and not the specific cards in the deck, it can be less consistent in the later antes or when the deck is sufficiently fixed through Tarot cards like Strength and Death. The Lovers can also be useful with this Joker, allowing it to always trigger.
 
-* <a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy: Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
+<a href="https://balatrowiki.org/w/Merry_Andy"><img src="https://github.com/user-attachments/assets/a52e3bc3-d15a-4245-8fbe-9900645a5710" alt="MerryAndy" width="25" /></a> Merry Andy
+* Though with the -1 hand size penalty, the +3 discards more than makes up for it to make Lightning card scoring way more frequent.
 
-* <a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard: The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
+<a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard
+* The additional +1 discard, especially strengthened by yet another from Red Deck, can give an extra chance at drawing the rank Lightning is on.
 
-* <a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash: Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
+<a href="https://balatrowiki.org/w/Splash"><img src="https://github.com/user-attachments/assets/7f9f6ad2-03aa-4e7c-af66-c2890dbd8de4" alt="Splash" width="25" /></a> Splash
+* Can help with activating Lightning if the played hand does not contain any scoring Lightning cards. For example, a Four-of-a-Kind with 8, 8, 8, 8, 3.
 
-* <a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet: An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
-
+<a href="https://balatrowiki.org/w/Triboulet"><img src="https://github.com/user-attachments/assets/1c8b5d42-c581-4956-9bc2-47e76b86889c" alt="Triboulet" width="25" /></a> Triboulet
+* An exceedingly rare Legendary Joker that gives X2 Mult when a King or Queen is scored. Pairing this with one of the aforementioned retrigger Jokers makes for an absurd amount of Mult when Lightning is on King or Queen.
 
 ### Consumables
 
-* <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength: Making more of one or a couple of ranks while removing entirely some others will reduce the amount of ranks Lightning will need to choose from.
+<a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death, <a href="https://balatrowiki.org/w/Strength"><img src="https://github.com/user-attachments/assets/3b932e3c-7c95-4def-b9b7-2d864d333444" alt="Strength" width="25" /></a> Strength
+* Making more of one or a couple of ranks while removing entirely some others will reduce the amount of ranks Lightning will need to choose from.
 
-* <a href="https://balatrowiki.org/w/Ouija"><img src="https://github.com/user-attachments/assets/d9b347c4-c57e-4a82-90e4-58ee9dc7a73f" alt="Ouija" width="25" /></a> Ouija: If the hand size hit can be taken without issue, more of a single rank is a good thing for Lightning.
+<a href="https://balatrowiki.org/w/Ouija"><img src="https://github.com/user-attachments/assets/d9b347c4-c57e-4a82-90e4-58ee9dc7a73f" alt="Ouija" width="25" /></a> Ouija
+* If the hand size hit can be taken without issue, more of a single rank is a good thing for Lightning.
 
 ## Anti-Synergies
 
 ### Jokers
 
-* <a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/e9788976-a1f8-400e-96ff-3ca5d9fbccaa" alt="GreenJoker" width="25" /></a> Green Joker: Green Joker will disincentivize players for using discards to find the Lightning rank.
+<a href="https://balatrowiki.org/w/Green_Joker"><img src="https://github.com/user-attachments/assets/e9788976-a1f8-400e-96ff-3ca5d9fbccaa" alt="GreenJoker" width="25" /></a> Green Joker
+* Green Joker will disincentivize players for using discards to find the Lightning rank.
 
-* <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour, <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage: The -1 hand penalty will make playing Lightning cards more infrequent.
+<a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour, <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage
+* The -1 hand penalty will make playing Lightning cards more infrequent.
 
 ### Blinds
 
-* <a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water: With no discards, this Joker may make finding the Lightning card difficult.
+<a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water
+* With no discards, this Joker may make finding the Lightning card difficult.
 
 ## Trivia
 
