@@ -43,7 +43,7 @@ The X2 Mult trigger from Call is sufficient enough to get through many blinds wi
 * A Wild Queen will first trigger its Mult before Call's XMult.
 
 <a href="https://balatrowiki.org/w/Juggler"><img src="https://github.com/user-attachments/assets/90687c29-f0e2-41bb-a7c3-95accdc86091" alt="Juggler" width="25" /></a> Juggler, <a href="https://balatrowiki.org/w/Troubadour"><img src="https://github.com/user-attachments/assets/268590aa-4a45-4240-86b3-c9e65fbcc20e" alt="Troubadour" width="25" /></a> Troubadour
-* These Jokers can allow an extra card to be dealt, increasing the chances of a Wild card from the deck to be drawn, if the deck contains one or many Wild cards.
+* These Jokers can allow an extra card to be dealt, increasing the chances of a Wild card from the deck to be drawn if the deck contains one or many Wild cards.
 
 <a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
 * Tarot-generating Jokers can provide deck-fixing tools such as Death and Hanged Man to trim the deck to make Wild cards easier to draw after a discard or played hand.
