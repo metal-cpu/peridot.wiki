@@ -46,7 +46,7 @@ The X2 Mult trigger from Call is sufficient enough to get through many blinds wi
 * These Jokers can allow an extra card to be dealt, increasing the chances of a Wild card from the deck to be drawn if the deck contains one or many Wild cards.
 
 <a href="https://balatrowiki.org/w/Vagabond"><img src="https://github.com/user-attachments/assets/c63585ea-9ad5-43b8-8adf-1aa235b28740" alt="Vagabond" width="25" /></a> Vagabond, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
-* Tarot-generating Jokers can provide deck-fixing tools such as Death and Hanged Man to trim the deck to make Wild cards easier to draw after a discard or played hand.
+* Tarot-generating Jokers can provide deck-fixing tools such as Death and Hanged Man to trim the deck and make Wild cards easier to draw after a discard or played hand.
 
 <a href="https://balatrowiki.org/w/Trading_Card"><img src="https://github.com/user-attachments/assets/6d6fd71f-c450-494f-aa1e-7fe1bf9d0520" alt="TradingCard" width="25" /></a> Trading Card
 * Can help trim the deck so that Wild cards can be reliably drawn without much expense.
