@@ -71,7 +71,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 
 ### Consumables
 
-<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
 * Use a Hanged Man to unconditionally get $8 right away for two cards destroyed at once.
 
 <a href="https://balatrowiki.org/w/Familiar"><img src="https://github.com/user-attachments/assets/62d79cd2-bcc0-412b-af69-8e7326044eff" alt="Familiar" width="25" /></a> Familiar, <a href="https://balatrowiki.org/w/Grim"><img src="https://github.com/user-attachments/assets/cac6c4d8-00ce-4bf5-af26-86903b8ed4cc" alt="Grim" width="25" /></a> Grim, <a href="https://balatrowiki.org/w/Incantation"><img src="https://github.com/user-attachments/assets/214418bb-db4f-4193-9b34-c5e4eec75589" alt="Incantation" width="25" /></a> Incantation
