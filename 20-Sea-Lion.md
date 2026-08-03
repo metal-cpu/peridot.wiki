@@ -14,7 +14,7 @@
 
 ## Strategy
 
-Once the player has at least one playing card with a seal (or undoubtedly if playing on Ghost Deck), Sea Lion can be the go-to source of really good XMult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and the player will have a strong High Card build in the works.
+Once the player has at least one playing card with a seal (or undoubtedly if playing on Ghost Deck), Sea Lion can be the go-to source of really good XMult and set-up focus for the whole game.  Pair with Hanging Chad with at least one card with a Red Seal, and the player will have a strong High Card build in the works in very short time.
 
 Apply seals to particular ranks for versatility.  Put Blue or Red Seals on: 5s if with Virtual Joker, Queens if with Shoot The Moon, or Kings if with Baron.  This way when with mutiple sealed cards, the player can play one for the Sea Lion trigger while leaving the others held in hand for their Joker's respective effects to trigger.  Put Gold seals on other high-rank cards, while Purple seals can go to lower-ranks or those where the player doesn't mind discarding on a regular basis in the current run.
 
