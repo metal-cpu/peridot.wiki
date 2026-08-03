@@ -28,7 +28,7 @@ Five-card hands benefit with having the card with the seal positioned last in th
 * This deck will make Deja Vu, Medium, Talisman, and Trance more easily available for making cards with seals.
 
 <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
-* The reduced amount of cards in the deck will allow any sealed card to appear more frequently and with less work.
+* The reduced amount of cards in the deck can allow any newly-added or converted card with any seal to appear more frequently and with less work.
 
 ### Poker Hands
 
