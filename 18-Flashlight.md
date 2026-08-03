@@ -33,7 +33,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 * Having essentially two of each card can make finding the card Flashlight is on easier.
 
 <a href="https://balatrowiki.org/w/Plasma_Deck"><img src="https://github.com/user-attachments/assets/e51891b3-7c00-41ab-b8d0-bfcdc81c612e" alt="PlasmaDeck" width="25" /></a> Plasma Deck
-* Because of the potential outscaling of Mult over Chips in the long run, Plasma Deck can help make the result score much higher.
+* Because of the potential outscaling of Mult over Chips in the long run, Plasma Deck can help make scoring high easier.
 
 <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
 * The most favorable decks that can come out of Erratic are those that completely lack a rank or two.
