@@ -62,7 +62,7 @@ The side effect of this build is there will be hardly any Gold cards to keep hel
 
 ### Consumables
 
-<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> Devil
+<a href="https://balatrowiki.org/w/The_Devil"><img src="https://github.com/user-attachments/assets/6313ae8d-2173-461c-b687-20789f7dd464" alt="Devil" width="25" /></a> The Devil
 * Buy them as soon as they appear in the shop.  Keep one and a Fool card if possible before the next blind begins.
 
 ## Anti-Synergies
