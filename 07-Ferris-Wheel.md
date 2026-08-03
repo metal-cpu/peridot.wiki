@@ -12,7 +12,7 @@
 
 **Ferris Wheel** is a Common Additive Mult Joker that gains +1 Mult per hand played with a randomly-determined scoring face card.  Face card changes every round.
 
-If the deck will not contain any face cards, Ferris Wheel will default to Jacks.
+If the deck will not contain any face cards, Ferris Wheel will default to Kings.
 
 ## Strategy
 
