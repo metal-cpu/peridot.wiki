@@ -27,7 +27,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Decks
 
 <a href="https://balatrowiki.org/w/Abandoned_Deck"><img src="https://github.com/user-attachments/assets/25910493-5925-4616-9adf-ab538cb01735" alt="AbDeck" width="25" /></a> Abandoned Deck
-* Though no 100% guarantee, the 40 cards in deck will ensure the Flashlight card is found without hopefully expending all the discards.
+* The 40 cards in the deck will ensure the Flashlight card is found without hopefully too much discards.
 
 <a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
 * Having essentially two of each card can make finding the card Flashlight is on easier.
