@@ -38,7 +38,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Blueprint"><img src="https://github.com/user-attachments/assets/a68628f1-86b8-48dc-848e-f7bb545b52e1" alt="Blueprint" width="25" /></a> Blueprint, <a href="https://balatrowiki.org/w/Brainstorm"><img src="https://github.com/user-attachments/assets/ffe84e89-ad86-442d-a04e-aa3ef0a122cc" alt="Brainstorm" width="25" /></a> Brainstorm
-* The copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra consumable slot from Crystal Ball. 
+* The Copy Jokers can make more Spectral cards after a Boss Blind is defeated.  Ideal with the extra consumable slot from Crystal Ball. 
 
 <a href="https://balatrowiki.org/w/Driver%27s_License"><img src="https://github.com/user-attachments/assets/51471309-a9f2-49d8-9bae-f827b0eb2e50" alt="DriversLicense" width="25" /></a> Driver's License, <a href="https://balatrowiki.org/w/Vampire"><img src="https://github.com/user-attachments/assets/24183a1a-5168-4ece-8e1c-40f2e4a41e54" alt="Vampire" width="25" /></a> Vampire
 * These Jokers can turn any cards with editions and/or enhancements from certain Spectral cards into XMult growth and a powerful endgame strategy.
