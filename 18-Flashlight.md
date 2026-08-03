@@ -59,10 +59,10 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 * Carry a suit-changing Tarot to a blind to help reduce the expense towards getting the card needed for Flashlight.
 
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
-* Convert a card into what Flashlight is currently on and have at least one extra Flashlight trigger.
+* Convert a card into what Flashlight is currently on and have one extra Flashlight trigger available on the same hand.
 
 <a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
-* Trim out ranks to have less of them for Flashlight to randomly choose from after every round.
+* Trim out the deck so that Flashlight can more easily find the randomized rank and suit card.
 
 ### Blinds
 
