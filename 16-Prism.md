@@ -55,7 +55,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 ### Vouchers
 
 <a href="https://balatrowiki.org/w/Crystal_Ball"><img src="https://github.com/user-attachments/assets/a1899681-3ea4-4b88-9169-7f46df16cadd" alt="CrystalBall" width="25" /></a> Crystal Ball
-* The extra consumable slot can be very essential to ensure Prism triggers the Spectral card.
+* The extra consumable slot can be very essential to ensure that Prism triggers the Spectral card at the end of a Boss Blind.
 
 <a href="https://balatrowiki.org/w/Hieroglyph"><img src="https://github.com/user-attachments/assets/e2cfb76e-4f71-438f-a80d-3ce6b52b23c3" alt="Hieroglyph" width="25" /></a> Hieroglyph, <a href="https://balatrowiki.org/w/Petroglyph"><img src="https://github.com/user-attachments/assets/e51ef780-8f9c-4f11-9b5a-ec1e410350e1" alt="Petroglyph" width="25" /></a> Petroglyph
 * The extra antes each offer will guarantee Prism will trigger more times, but care must be taken since these vouchers reduce hands and discards, respectively.
