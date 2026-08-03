@@ -12,6 +12,8 @@
 
 **Chameleon** is a Rare Multiplicative Mult Joker which adds X0.1 Mult for every scorable card in your full deck with a randomly-determined suit. Suit changes every hand.  Starts with X1 Mult.
 
+If the deck will be composed entirely of non-suit cards (i.e. Stone cards), then Chameleon will default to Spades.
+
 ## Strategy
 
 Chameleon is a unique Joker in that, given typically no suits are debuffed, it will guarantee XMult per hand without requiring much sophisticated setup or deck-fixing.  And this Joker can also benefit from "deck-bloating" (adding cards to the deck without much hesitation) almost as well as deck-fixing (where one suit is actively being changed to another or being completely removed from the deck for intensely strengthening a suit).
