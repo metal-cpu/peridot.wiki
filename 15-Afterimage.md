@@ -61,7 +61,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 * All Planet and Tarot cards can benefit from Afterimage.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
-* Have a Deja Vu around to apply a red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
+* Have a Deja Vu around to apply a Red seal to a card imbued with an Enhancement such as Steel or Gold by way of Afterimage's Negative Fools.
 
 ## Anti-Synergies
 
