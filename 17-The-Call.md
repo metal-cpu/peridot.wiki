@@ -72,7 +72,7 @@ The X2 Mult trigger from Call is sufficient enough to get through many blinds wi
 * A very powerful deck-fixing tool to reduce the total amount of cards in the deck for making the desired Wild cards appear more frequent.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
-* A red seal Wild card will retrigger when held for more X2 Mult triggers.
+* A Red seal Wild card will retrigger when held for more X2 Mult triggers.
 
 <a href="https://balatrowiki.org/w/Cryptid"><img src="https://github.com/user-attachments/assets/9ec65757-5f64-425a-a7e4-e6e8bd97c0bc" alt="Cryptid" width="25" /></a> Cryptid
 * Copy any of the existing Wild cards to make more.
