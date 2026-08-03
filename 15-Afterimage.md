@@ -43,7 +43,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 * Add three extra hands, offsetting the -1 hand penalty of this Joker at the cost of no discards.
 
 <a href="https://balatrowiki.org/w/Drunkard"><img src="https://github.com/user-attachments/assets/37df0d36-00c5-455a-95a2-749be860905f" alt="Drunkard" width="25" /></a> Drunkard
-* The extra discard can somewhat help offset the hand size penalty by affording the player one more chance at seeing more cards.
+* The extra discard will offset the hand size penalty.
 
 <a href="https://balatrowiki.org/w/8_Ball"><img src="https://github.com/user-attachments/assets/de7b25d9-1a3a-422c-b6df-e51b70d84f0c" alt="8Ball" width="25" /></a> 8 Ball, <a href="https://balatrowiki.org/w/Cartomancer"><img src="https://github.com/user-attachments/assets/26c53db2-d563-47ce-8b79-51858ca7e310" alt="Cartomancer" width="25" /></a> Cartomancer, <a href="https://github.com/metal-cpu/peridot/wiki/09-Slot-Machine"><img src="https://github.com/user-attachments/assets/2816c07e-3d88-4f6e-8fb1-e5f170a92721" alt="SlotMachine" width="25" /></a> Slot Machine
 * Planet- and Tarot-generating Jokers such as these Jokers will offer more choices sooner for what to use the Negative Fool on.
