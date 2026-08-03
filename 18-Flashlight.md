@@ -82,7 +82,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Blinds
 
 <a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water
-* Starting with 0 discards means only having a couple of junk hands to play towards finding the chosen card. 
+* Starting with 0 discards means dramatically less chances to find the card Flashlight is on. 
 
 ## Trivia
 
