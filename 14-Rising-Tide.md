@@ -14,7 +14,7 @@
 
 ## Strategy
 
-Consistently playing the same hands will result in an accumulative Mult that can be accessed by or scored across all played poker hands.  This can be useful late-game where the player can pivot to a different scoring strategy yet still benefit from whatever amount of Mult that Rising Tide has accumulated.
+Consistently playing the same hands will result in an accumulative Mult that can be accessed by or scored across all played poker hands.  This can be useful late-game where the player can pivot to a different scoring strategy yet still benefit from the Mult that Rising Tide has accumulated by that point.
 
 Also, the effect is retroactive, meaning players immediately benefit from all the accumulated Mult before buying this Joker.
 
