@@ -12,6 +12,8 @@
 
 **Tangent Line** is a Common Additive Chips Joker which gains +5 Chips if the next played poker hand is not the previous hand.
 
+If the deck is composed entirely of non-rank cards (i.e. Stone cards), then Tangent Line will default to High Card as the previous hand.
+
 ## Strategy
 
 Pick two different card hands to play every other hand, and Tangent Line will play well for most of the blinds.  The card hands which are among the most easy to draw per hand are the lower-tier, such as High Card, Pair, Two-Pair, and Three-of-a-Kind. The easiest way to tell which card hand was played last is to take a peek at the Joker description window (by hovering the cursor/mouse over Tangent Line).
