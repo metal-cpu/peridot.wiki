@@ -68,7 +68,7 @@ The X2 Mult trigger from Call is sufficient enough to get through many blinds wi
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
 * Convert some non-Wild card into a Wild card for more scoring potential.
 
-<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> Hanged Man
+<a href="https://balatrowiki.org/w/The_Hanged_Man"><img src="https://github.com/user-attachments/assets/36a4bb47-78c0-41b3-9a9d-81ab257e6563" alt="HangedMan" width="25" /></a> The Hanged Man
 * A very powerful deck-fixing tool to reduce the total amount of cards in the deck for making the desired Wild cards appear more frequent.
 
 <a href="https://balatrowiki.org/w/Deja_Vu"><img src="https://github.com/user-attachments/assets/c635f477-d98a-4176-a4de-c84fd9f3b4b9" alt="DejaVu" width="25" /></a> Deja Vu
