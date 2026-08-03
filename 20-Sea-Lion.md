@@ -48,7 +48,7 @@ Five-card hands benefit with having the card with the seal positioned last in th
 ### Vouchers
 
 <a href="https://balatrowiki.org/w/Omen_Globe"><img src="https://github.com/user-attachments/assets/6a7a9de2-daa3-459d-be46-81bfa97c99b7" alt="OmenGlobe" width="25" /></a> Omen Globe
-* Spectral cards appearing in booster packs can contain Deja Vu, Medium, Talisman, and Trance cards..
+* Spectral cards appearing in booster packs can contain Deja Vu, Medium, Talisman, and Trance cards.
 
 ### Consumables
 
