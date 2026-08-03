@@ -14,7 +14,7 @@
 
 ## Strategy
 
-The sooner the player gets Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  Then, Flashlight will shine bright (....pun intended!) as it soars in XMult beyond X2 Mult.
+The sooner the player gets Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  As the player continues triggering Flashlight, its XMult will soar beyond X2 and will guarantee one-shotting all blinds up to ante 8.
 
 Retrigger Jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such Jokers will help too.
 
