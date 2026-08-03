@@ -67,7 +67,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 * With 1 or 2 extra total shop items per reroll, the desired Tarot cards will likely increase in appearance without too much effort.
 
 <a href="https://balatrowiki.org/w/Magic_Trick"><img src="https://github.com/user-attachments/assets/dc8cfb7f-a9a2-47cc-b261-9b0cdf284a19" alt="MagicTrick" width="25" /></a> Magic Trick, <a href="https://balatrowiki.org/w/Illusion"><img src="https://github.com/user-attachments/assets/cc429acd-e1a1-40a0-a1de-032936524281" alt="Illusion" width="25" /></a> Illusion
-* Replenish destroyed cards if need be by making playing cards available in the shop.  Illusion can help replace destroyed cards with potentially better cards.  As with Tarot Merchant / Tycoon, these vouchers will limit the amount of Jokers and consumables appearing in the shop as a result.
+* Replenish destroyed cards by making playing cards available in the shop.  Illusion can help replace destroyed cards with potentially better cards.  As with Tarot Merchant / Tycoon, these vouchers will limit the amount of Jokers and consumables appearing in the shop as a result.
 
 ### Consumables
 
