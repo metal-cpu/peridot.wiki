@@ -50,7 +50,7 @@ Any unneeded Spectral cards can be sold for $2 for a tiny amount of money genera
 * Enhancement-type Jokers such as these will benefit from Prism's Spectral card creations such as Familiar, Grim, and Incantation.
 
 <a href="https://balatrowiki.org/w/Perkeo"><img src="https://github.com/user-attachments/assets/620dfe88-3a14-4968-9ffd-811e7d779263" alt="Perkeo" width="25" /></a> Perkeo
-* Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve play if copying a desirable Spectral card to some high quantity can guarantee easy Blind victories.
+* Can create a copy of a Spectral card created by Prism.  This has the potential to dramatically improve play if copying a desirable Spectral card to some high quantity.
 
 ### Vouchers
 
