@@ -12,6 +12,8 @@
 
 **Flashlight** is a Rare Multiplicative Mult Joker which makes each played [rank] of [suit] gain X0.1 Mult and score accumulated XMult.  Starts with X1 Mult. Card is randomly determined every round.
 
+If the deck will be composed entirely of non-rank and non-suit cards (i.e. Stone cards), then Flashlight will default to Ace of Spades.
+
 ## Strategy
 
 The sooner the player gets Flashlight, the better.  Flashlight starts weak but gets on-par with Idol by the 10th trigger (X2 Mult).  As the player continues triggering Flashlight, its XMult will soar beyond X2 and will guarantee one-shotting all blinds up to ante 8.
