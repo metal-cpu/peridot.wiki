@@ -12,6 +12,8 @@
 
 **Standing Ovation** is an Uncommon Retriggering Joker that retriggers all played cards of a randomly-determined suit.  Suit changes every round.
 
+If the deck will be composed entirely of non-suit cards (i.e. Stone cards), then Standing Ovation will default to Spades.
+
 ## Strategy
 
 Try to enhance or apply editions to at least a couple of cards from all of the available suits.  This way the retriggers will help increase the frequency of higher score and allow Standing Ovation to be useful for the long-term.
