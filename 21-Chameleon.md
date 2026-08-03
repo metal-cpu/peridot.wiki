@@ -37,7 +37,7 @@ Be aware that Chameleon will throttle all the way down to X1 Mult if the suit it
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Smeared_Joker"><img src="https://github.com/user-attachments/assets/5da17065-ffc5-4c46-9929-1fe1cb9a0bef" alt="SmearedJoker" width="25" /></a> Smeared Joker
-* Chameleon will register each individual suit as a combination of two suits' worth of cards and give X3.6 Mult.
+* Chameleon will register each individual suit as a combination of two suits' worth of cards and give X3.6 Mult on an unmodified deck.
 
 <a href="https://balatrowiki.org/w/Certificate"><img src="https://github.com/user-attachments/assets/93eaac3f-2177-43f0-95e9-73efac5a4eff" alt="Certificate" width="25" /></a> Certificate
 * More cards added to the deck means stronger XMult hits on certain suits.
