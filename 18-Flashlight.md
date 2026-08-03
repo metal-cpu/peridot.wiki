@@ -56,7 +56,7 @@ Adding Smeared Joker can help a bit by cuting down the use of discards and junk 
 ### Consumables
 
 <a href="https://balatrowiki.org/w/The_Star"><img src="https://github.com/user-attachments/assets/002510c1-4626-4a49-99e6-7163dc98e59f" alt="Star" width="25" /></a> The Star, <a href="https://balatrowiki.org/w/The_Moon"><img src="https://github.com/user-attachments/assets/2d4d44c7-1857-47d4-b032-ceee6f3708fe" alt="Moon" width="25" /></a> The Moon, <a href="https://balatrowiki.org/w/The_Sun"><img src="https://github.com/user-attachments/assets/7a8c782e-f4b7-4cfc-99be-7befb0e62fe3" alt="Sun" width="25" /></a> The Sun, <a href="https://balatrowiki.org/w/The_World"><img src="https://github.com/user-attachments/assets/11c7e5e5-af4c-4d36-877a-4fe15d26df27" alt="World" width="25" /></a> The World
-* Carry a suit-changing Tarot to the blind to help reduce the expense towards getting the card needed for Flashlight.
+* Carry a suit-changing Tarot to a blind to help reduce the expense towards getting the card needed for Flashlight.
 
 <a href="https://balatrowiki.org/w/Death"><img src="https://github.com/user-attachments/assets/a5a2fb44-eb70-4c23-8ceb-8a32a73f80e5" alt="Death" width="25" /></a> Death
 * Convert a card into what Flashlight is currently on and have at least one extra Flashlight trigger.
