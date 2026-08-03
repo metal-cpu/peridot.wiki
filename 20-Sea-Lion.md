@@ -37,7 +37,7 @@ Five-card hands benefit with having the card with the seal positioned last in th
 ### Jokers
 
 <a href="https://balatrowiki.org/w/Hanging_Chad"><img src="https://github.com/user-attachments/assets/d4fd5407-2920-4ab3-b0ff-656cc72b5c0f" alt="HangingChad" width="25" /></a> Hanging Chad
-* The playing card in the first position of the playing hand must be with a seal for it to be triggered twice more for powerful scoring potential.
+* The playing card in the first position of the playing hand must be with a seal for major scoring.
 
 <a href="https://balatrowiki.org/w/Dusk"><img src="https://github.com/user-attachments/assets/52380cb2-a3da-447d-8de5-67e3e49c6f87" alt="Dusk" width="25" /></a> Dusk, <a href="https://balatrowiki.org/w/Seltzer"><img src="https://github.com/user-attachments/assets/f2fc471e-3619-453b-8d87-f49634c143d9" alt="Seltzer" width="25" /></a> Seltzer, <a href="https://github.com/metal-cpu/peridot/wiki/12-Standing-Ovation"><img src="https://github.com/user-attachments/assets/6e778da6-0c3b-42e4-96d1-d66687d0289f" alt="StandingOvation" width="25" /></a> Standing Ovation
 * Jokers that retrigger on scoring cards such as these can also retrigger Sea Lion.
