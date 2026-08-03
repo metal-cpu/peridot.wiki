@@ -25,7 +25,7 @@ Be aware that Chameleon will throttle all the way down to X1 Mult if the suit it
 ### Decks
 
 <a href="https://balatrowiki.org/w/Checkered_Deck"><img src="https://github.com/user-attachments/assets/570b8b4e-6836-4aae-b6b1-67b093811abd" alt="CheckDeck" width="25" /></a> Checkered Deck
-* Since Chameleon will only switch between Hearts and Spades per hand, XMult will be higher at X3.6 instead of X2.3 on a normal deck.
+* On Checkered Deck, Chameleon will only switch between Hearts and Spades per hand.  As a result, XMult will be higher at X3.6 instead of X2.3 on a normal deck.
 
 <a href="https://balatrowiki.org/w/Erratic_Deck"><img src="https://github.com/user-attachments/assets/08afba6a-e648-4122-8dbf-b23eb5a206ec" alt="ErratDeck" width="25" /></a> Erratic Deck
 * May have a tremendous imbalance of suits that would make playing Chameleon on certain suits a target strategy.
