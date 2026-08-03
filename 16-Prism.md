@@ -14,11 +14,11 @@
 
 ## Strategy
 
-A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one consumable slot open can be quite powerful.  And a Prism essentially pays for itself after 3 antes.
+A guaranteed Spectral card without any more conditions other than beating a Boss Blind and having one consumable slot open is very powerful.  And a Prism essentially pays for itself after 3 antes.
 
 This Joker is ideal when either playing on Anaglyph Deck or with Throwback.  Since those Jokers encourage skipping blinds, the player will get to Boss Blinds quicker and will make Prism trigger sooner.
 
-The player can wait until the player has some scoring setup with at least 3 Jokers in place before adding a Prism.  Consider a Prism with some edition (Foil, Holographic, preferably Polychrome) to add to an available Joker slot.  A Negative Prism should be an insta-grab.
+The player can wait until there is some scoring setup with at least 3 Jokers in place before adding a Prism.  Consider a Prism with some edition (Foil, Holographic, preferably Polychrome) to add to an available Joker slot.  A Negative Prism should be an insta-grab.
 
 Any unneeded Spectral cards can be sold for $2 for a tiny amount of money generation every now and then.
 
