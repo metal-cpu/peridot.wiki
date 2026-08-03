@@ -16,7 +16,7 @@
 
 Have at least a couple of Gold cards in the deck before acquiring Golden Eagle.  This way the player should be guaranteed one played Gold card per round to help Golden Eagle grow and slowly build the deck to have lots more Gold cards via Devil Tarot cards and Standard Packs.
 
-A tremendously powerful scoring setup guaranteed to clear ante 8 easily with Golden Eagle is the following:
+A tremendously powerful scoring setup guaranteed to clear many blinds and up to ante 8 easily with Golden Eagle is the following:
 
   *  [Splash] [Paredolia] [Midas Mask*] [Golden Eagle*] [Vampire*+] 
      * \* means these Jokers must be positioned in that very order from left to right.
