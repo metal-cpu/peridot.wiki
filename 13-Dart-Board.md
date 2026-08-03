@@ -50,7 +50,7 @@ A destroyed playing card without any enhancement or editions at $4 per destroyed
 * Where Trading Card alone gives $3, together with Dart Board the player will make $7 total per destroyed card.
 
 <a href="https://balatrowiki.org/w/Canio"><img src="https://github.com/user-attachments/assets/c5736593-6a73-4173-b834-2ee414d7c129" alt="Canio" width="25" /></a> Canio
-* Destroying a face card both powers up Canio and gives some money.
+* Destroying a face card both powers up Canio and gives $4.
 
 <a href="https://github.com/metal-cpu/peridot/wiki/15-Afterimage"><img src="https://github.com/user-attachments/assets/7bf906f6-90aa-4449-915d-c0c5dfac1969" alt="Afterimage" width="25" /></a> Afterimage
 * Use up all the saved Negative Fools to jolt up the number of Glass cards in the deck with Justice, or get a huge windfall of money by Fool'ing a Hanged Man especially in lower antes.
