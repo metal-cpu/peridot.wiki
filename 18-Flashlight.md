@@ -18,7 +18,7 @@ The sooner the player gets Flashlight, the better.  Flashlight starts weak but g
 
 Retrigger Jokers are a must with Flashlight, as they will help grow Flashlight quickly.  Hanging Chad will be ideal, but Standing Ovation, Sock and Buskin, and other such Jokers will help too.
 
-Occasionally, the card Flashlight is on will bottom-deck (i.e. not draw even after using all discards and junk hand plays).  Be prepared for such by having other Jokers around or strengthening the deck and poker hands.
+Occasionally, the card Flashlight is on will bottom-deck (i.e. not draw even after using all discards and junk hand plays).  Be prepared for such by having other Jokers around or strengthening the deck and poker hands as an alternative winning strategy.
 
 Adding Smeared Joker can help a bit by cuting down the use of discards and junk hand plays for finding what Flashlight is on.
 
