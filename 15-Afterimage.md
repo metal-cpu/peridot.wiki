@@ -102,7 +102,7 @@ Though probably the most powerful Joker among the entire Peridot Jokers mod, Aft
 ### Blinds
 
 <a href="https://balatrowiki.org/w/The_Water"><img src="https://github.com/user-attachments/assets/bd00c9e4-fe19-4a30-8c7b-9a1cf602925e" alt="TheWater" width="25" /></a> The Water
-* The 0 discards may great limit options for building a decent poker hand with Afterimage.
+* The 0 discards may greatly limit options for building a decent poker hand with Afterimage.
 
 ## Trivia
 
